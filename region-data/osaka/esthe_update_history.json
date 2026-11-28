@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-11-29",
+    "fetchedAt": "2026-11-28T17:31:46.553Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-11-28",
     "fetchedAt": "2026-11-27T18:51:45.580Z",
     "added": [
@@ -389,21 +397,6 @@
     "added": [],
     "removed": [
       "フラワー/長堀橋駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-10-29",
-    "fetchedAt": "2026-10-28T15:52:31.527Z",
-    "added": [
-      "CARNET（カルネ）/堺筋本町駅6番出口",
-      "Dearest（ディアレスト）/十三駅西出口",
-      "Nico/西中島南方駅1番出口",
-      "誘惑の夜/西中島南方駅"
-    ],
-    "removed": [
-      "麗（Rei）/布施駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

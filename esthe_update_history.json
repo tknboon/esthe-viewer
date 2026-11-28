@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-11-29",
+    "fetchedAt": "2026-11-28T17:20:53.365Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-11-28",
     "fetchedAt": "2026-11-27T18:40:25.935Z",
     "added": [
@@ -579,24 +587,6 @@
       "LAVANDA/小幡駅",
       "アイリス/北岡崎駅",
       "金百合/茶屋ヶ坂駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-10-28",
-    "fetchedAt": "2026-10-27T15:06:19.938Z",
-    "added": [
-      "DIAMANT/小幡駅",
-      "LAVANDA/小幡駅",
-      "隠れスペース/江南駅",
-      "夜の恋/柴田駅"
-    ],
-    "removed": [
-      "Second House（セカンドハウス）/豊田駅",
-      "うるる/江南駅",
-      "八月（はちがつ）/大高駅",
-      "癒しサロン/柴田駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
