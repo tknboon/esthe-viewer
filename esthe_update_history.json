@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-11-30",
+    "fetchedAt": "2026-11-29T17:24:48.855Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-11-29",
     "fetchedAt": "2026-11-28T17:20:53.365Z",
     "added": [],
@@ -567,26 +575,6 @@
     "removed": [
       "パクパクチューチュー/一社駅",
       "凛（りん）/平針駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-10-29",
-    "fetchedAt": "2026-10-28T15:42:50.598Z",
-    "added": [
-      "KIN・YURI/茶屋ヶ坂駅",
-      "君の彼女（きみ の かのじょ）/小幡駅",
-      "台北楽園/三河安城駅",
-      "美嬢ランド（びじょう らんど）/小幡駅",
-      "姫華～HIMEKA～/西春駅西口"
-    ],
-    "removed": [
-      "DIAMANT/小幡駅",
-      "Emmi（エミ）/高畑駅",
-      "LAVANDA/小幡駅",
-      "アイリス/北岡崎駅",
-      "金百合/茶屋ヶ坂駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-11-30",
+    "fetchedAt": "2026-11-29T17:28:27.439Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-11-29",
     "fetchedAt": "2026-11-28T17:23:50.939Z",
     "added": [],
@@ -447,22 +455,6 @@
       "Merci/東高円寺駅",
       "ベトナム-SEXY BABY/浅草駅",
       "癒しの心/大山駅南口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-10-30",
-    "fetchedAt": "2026-10-29T15:53:01.815Z",
-    "added": [
-      "Blanc～ブラン～/池袋駅",
-      "COCORO/神田駅東口",
-      "Minuet（ミヌエット）/池袋駅",
-      "S・アロマ/中野駅北口"
-    ],
-    "removed": [
-      "YOU Eden/赤坂駅2番出口",
-      "キュキュラ/門前仲町駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
