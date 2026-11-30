@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAt": "2026-11-29T17:37:49.576Z",
+  "checkedAt": "2026-11-30T22:06:55.394Z",
   "sourceUrls": [
     "https://www.esthe-ranking.jp/osakakita/asian/",
     "https://www.esthe-ranking.jp/tenma/asian/",
@@ -15,10 +15,10 @@
     "https://www.esthe-ranking.jp/esaka/asian/",
     "https://www.esthe-ranking.jp/sakai/asian/"
   ],
-  "matchedStoreCount": 259,
-  "matchedLinkCount": 265,
-  "detailPageCount": 265,
-  "detailedStoreCount": 265,
+  "matchedStoreCount": 260,
+  "matchedLinkCount": 266,
+  "detailPageCount": 266,
+  "detailedStoreCount": 266,
   "reportPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\osaka\\esthe_ranking_report.md",
   "snapshotPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\osaka\\esthe_ranking_snapshot.json",
   "failureLogPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\osaka\\esthe_ranking_failure.log"
