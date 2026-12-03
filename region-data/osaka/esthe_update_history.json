@@ -1,5 +1,17 @@
 [
   {
+    "dayKey": "2026-12-03",
+    "fetchedAt": "2026-12-03T11:09:29.089Z",
+    "added": [
+      "Organicスパ/長田駅",
+      "Sweet Kiss/新大阪駅・南方駅・淡路駅",
+      "恋人の吻/なかもず駅"
+    ],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-02",
     "fetchedAt": "2026-12-02T06:46:02.711Z",
     "added": [
@@ -417,16 +429,6 @@
       "泡姫/野田駅",
       "蜜恋spa/江坂駅",
       "夢（ゆめ）/吉田駅2番出口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-02",
-    "fetchedAt": "2026-11-01T15:55:44.684Z",
-    "added": [],
-    "removed": [
-      "泡ピーチ/堺駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
