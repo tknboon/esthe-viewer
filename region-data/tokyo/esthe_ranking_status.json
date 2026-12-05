@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAt": "2026-12-04T17:45:36.523Z",
+  "checkedAt": "2026-12-05T17:47:21.361Z",
   "sourceUrls": [
     "https://www.esthe-ranking.jp/haijima/asian/",
     "https://www.esthe-ranking.jp/kumegawa/asian/",
@@ -50,10 +50,10 @@
     "https://www.esthe-ranking.jp/kamata/asian/",
     "https://www.esthe-ranking.jp/tachikawa/asian/"
   ],
-  "matchedStoreCount": 906,
-  "matchedLinkCount": 1010,
-  "detailPageCount": 1010,
-  "detailedStoreCount": 1010,
+  "matchedStoreCount": 905,
+  "matchedLinkCount": 1009,
+  "detailPageCount": 1009,
+  "detailedStoreCount": 1009,
   "reportPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\tokyo\\esthe_ranking_report.md",
   "snapshotPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\tokyo\\esthe_ranking_snapshot.json",
   "failureLogPath": "D:\\a\\esthe-viewer\\esthe-viewer\\region-data\\tokyo\\esthe_ranking_failure.log"
