@@ -1,5 +1,16 @@
 [
   {
+    "dayKey": "2026-12-07",
+    "fetchedAt": "2026-12-06T17:41:23.545Z",
+    "added": [],
+    "removed": [
+      "Relife/板橋駅",
+      "チューリップ/大森駅東口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-06",
     "fetchedAt": "2026-12-05T17:47:21.361Z",
     "added": [],
@@ -453,24 +464,6 @@
     ],
     "removed": [
       "水蓮 SUIREN/大久保駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-05",
-    "fetchedAt": "2026-11-04T16:52:20.970Z",
-    "added": [
-      "AURA（オーラ）/門前仲町駅1番出口",
-      "エンゼルガーデン ～Angel Garden～/上石神井駅南口",
-      "秘密の彼女（ひみつのかのじょ）/大塚駅"
-    ],
-    "removed": [
-      "LINO（りの）/湯島駅4番出口",
-      "うらら/亀有駅",
-      "リラキュート/西巣鴨駅A3出口30秒",
-      "熱い恋愛/水天宮前駅",
-      "和（なごみ）/蒲田駅西口2分"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
