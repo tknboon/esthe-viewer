@@ -1,5 +1,17 @@
 [
   {
+    "dayKey": "2026-12-08",
+    "fetchedAt": "2026-12-07T22:31:44.929Z",
+    "added": [
+      "Girl’s-ガールズ/国分寺駅",
+      "よいまち/千歳烏山駅北口",
+      "花火/上野駅中央口"
+    ],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-07",
     "fetchedAt": "2026-12-06T17:41:23.545Z",
     "added": [],
@@ -450,20 +462,6 @@
     "removed": [
       "アイス/国分寺駅",
       "小野猫（ショウイェマオ）/飯田橋駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-06",
-    "fetchedAt": "2026-11-05T17:07:10.238Z",
-    "added": [
-      "きららメンズスパ/浅草駅5番出口",
-      "楽の香り/尾久駅",
-      "最高の癒し/池袋駅"
-    ],
-    "removed": [
-      "水蓮 SUIREN/大久保駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
