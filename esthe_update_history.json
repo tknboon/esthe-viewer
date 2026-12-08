@@ -1,5 +1,20 @@
 [
   {
+    "dayKey": "2026-12-09",
+    "fetchedAt": "2026-12-08T21:07:18.542Z",
+    "added": [
+      "Honey Flash（ハニーフラッシュ）/愛知大学前駅",
+      "秘密のデート/栄駅",
+      "玫瑰（バラ）/勝川駅"
+    ],
+    "removed": [
+      "HeartのA（ハートのエース）/愛知大学前駅",
+      "玫瑰/勝川駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-08",
     "fetchedAt": "2026-12-07T22:27:45.803Z",
     "added": [
@@ -541,28 +556,6 @@
     "added": [],
     "removed": [
       "ぴんくのぴいち/日進駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-07",
-    "fetchedAt": "2026-11-06T16:34:31.843Z",
-    "added": [
-      "All in one/小牧口駅",
-      "Mimi Kiss/平針駅・原駅",
-      "フィリピンの恋人/小牧口駅・小牧駅",
-      "花鳥風月/西春駅",
-      "韓国美人/鶴舞駅",
-      "気分爽快/日進駅",
-      "手の誘惑/甚目寺駅",
-      "素晴らしいRoom/小牧口駅",
-      "魔法のしずく/前後駅",
-      "緑の雫/小牧口駅"
-    ],
-    "removed": [
-      "桃桃/植田駅・平針駅",
-      "秘めの恋人/喜多山駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

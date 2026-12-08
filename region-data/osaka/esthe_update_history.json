@@ -1,5 +1,19 @@
 [
   {
+    "dayKey": "2026-12-09",
+    "fetchedAt": "2026-12-08T21:20:58.341Z",
+    "added": [
+      "バブル・Honey/布施駅",
+      "台湾 ・リカ/高槻市駅"
+    ],
+    "removed": [
+      "バブル・羽衣姬/布施駅",
+      "びしょ濡れ悪魔/西中島南方駅1番出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-08",
     "fetchedAt": "2026-12-07T22:41:37.449Z",
     "added": [
@@ -353,21 +367,6 @@
     "added": [],
     "removed": [
       "未来～Mirai～/西中島南方駅1番出口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-07",
-    "fetchedAt": "2026-11-06T16:44:31.605Z",
-    "added": [
-      "リラクゼーション ピーチ/布施駅",
-      "初恋/門真市駅",
-      "水蜜桃/天神橋筋六丁目駅13番口"
-    ],
-    "removed": [
-      "ハッピーベイビー/天神橋筋六丁目駅",
-      "濡れピーチ（ぬれピーチ）/江坂駅8番出口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

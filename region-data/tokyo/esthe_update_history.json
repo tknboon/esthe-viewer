@@ -1,5 +1,20 @@
 [
   {
+    "dayKey": "2026-12-09",
+    "fetchedAt": "2026-12-08T21:11:10.032Z",
+    "added": [
+      "Relife/板橋駅",
+      "薫（かおる）/荻窪駅西口",
+      "癒し/ひばりヶ丘駅北口",
+      "曜（よう）/三軒茶屋駅"
+    ],
+    "removed": [
+      "銘の癒/三軒茶屋駅南口A"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-08",
     "fetchedAt": "2026-12-07T22:31:44.929Z",
     "added": [
@@ -449,19 +464,6 @@
     "added": [],
     "removed": [
       "20代（にじゅうだい）/九段下駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-07",
-    "fetchedAt": "2026-11-06T16:37:09.466Z",
-    "added": [
-      "sexy girl/飯田橋駅"
-    ],
-    "removed": [
-      "アイス/国分寺駅",
-      "小野猫（ショウイェマオ）/飯田橋駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
