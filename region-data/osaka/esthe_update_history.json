@@ -1,5 +1,18 @@
 [
   {
+    "dayKey": "2026-12-10",
+    "fetchedAt": "2026-12-10T00:05:42.556Z",
+    "added": [
+      "水仙/堺筋本町駅3号口"
+    ],
+    "removed": [
+      "Organicスパ/長田駅",
+      "あんあん姫/西中島南方駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-09",
     "fetchedAt": "2026-12-08T21:20:58.341Z",
     "added": [
@@ -357,16 +370,6 @@
     "added": [],
     "removed": [
       "スイートガール/西中島南方駅1番出口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-08",
-    "fetchedAt": "2026-11-07T15:33:53.385Z",
-    "added": [],
-    "removed": [
-      "未来～Mirai～/西中島南方駅1番出口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

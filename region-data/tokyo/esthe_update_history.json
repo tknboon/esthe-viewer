@@ -1,5 +1,22 @@
 [
   {
+    "dayKey": "2026-12-10",
+    "fetchedAt": "2026-12-09T23:55:58.115Z",
+    "added": [
+      "憩い/赤羽駅東口",
+      "水の華/高円寺駅南口"
+    ],
+    "removed": [
+      "ラメール/神田駅東口",
+      "元気モリモリ/神田駅東口",
+      "台湾さくら/御徒町駅北口",
+      "姫BABY/町田駅北口",
+      "夕月/町屋駅1番出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-09",
     "fetchedAt": "2026-12-08T21:11:10.032Z",
     "added": [
@@ -454,16 +471,6 @@
     "added": [],
     "removed": [
       "暖安/ひばりヶ丘駅北口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-08",
-    "fetchedAt": "2026-11-07T15:26:26.821Z",
-    "added": [],
-    "removed": [
-      "20代（にじゅうだい）/九段下駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

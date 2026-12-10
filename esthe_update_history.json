@@ -1,5 +1,26 @@
 [
   {
+    "dayKey": "2026-12-10",
+    "fetchedAt": "2026-12-09T23:52:09.986Z",
+    "added": [
+      "Cherry櫻桃/豊橋駅",
+      "forever/西尾駅西口",
+      "Mellow Rose（メロウローズ）/金山駅",
+      "New Relax Time/春日井駅",
+      "ちょっと 甘い/三河安城駅",
+      "ピンポイント～Pinpoint/山口駅"
+    ],
+    "removed": [
+      "Merry Christmas/豊橋駅",
+      "Romance～ロマンス～/平針駅",
+      "Sweet Baby（スウィートベイビー）/尾張横須賀駅",
+      "秘密の楽園/東海通駅",
+      "癒し姬/桜井駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-09",
     "fetchedAt": "2026-12-08T21:07:18.542Z",
     "added": [
@@ -547,16 +568,6 @@
     "fetchedAt": "2026-11-08T15:45:54.422Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-08",
-    "fetchedAt": "2026-11-07T15:23:47.536Z",
-    "added": [],
-    "removed": [
-      "ぴんくのぴいち/日進駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
