@@ -1,5 +1,22 @@
 [
   {
+    "dayKey": "2026-12-11",
+    "fetchedAt": "2026-12-11T02:18:07.919Z",
+    "added": [
+      "Fugetsu（フウゲツ）/青山駅",
+      "Kiss you/豊川稲荷駅",
+      "Romance～ロマンス～/平針駅",
+      "馨/蒲郡駅",
+      "澜叙私享（らんじょ）/柴田駅"
+    ],
+    "removed": [
+      "月光恋人/蒲郡駅",
+      "澪（みお）/豊橋駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-10",
     "fetchedAt": "2026-12-09T23:52:09.986Z",
     "added": [
@@ -560,14 +577,6 @@
       "Utopia～ユートピア～/江南駅",
       "極楽Heaven/大門駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-09",
-    "fetchedAt": "2026-11-08T15:45:54.422Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

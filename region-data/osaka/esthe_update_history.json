@@ -1,5 +1,16 @@
 [
   {
+    "dayKey": "2026-12-11",
+    "fetchedAt": "2026-12-11T02:30:52.954Z",
+    "added": [
+      "MomoSun/西中島南方駅1番出口",
+      "いちご/京橋駅北口"
+    ],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-10",
     "fetchedAt": "2026-12-10T00:05:42.556Z",
     "added": [
@@ -361,16 +372,6 @@
     "fetchedAt": "2026-11-09T19:39:52.372Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-09",
-    "fetchedAt": "2026-11-08T15:57:15.588Z",
-    "added": [],
-    "removed": [
-      "スイートガール/西中島南方駅1番出口"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

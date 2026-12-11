@@ -1,5 +1,24 @@
 [
   {
+    "dayKey": "2026-12-11",
+    "fetchedAt": "2026-12-11T02:21:48.907Z",
+    "added": [
+      "Royal Honey（ロイヤルハニー）/湯島駅4号番口",
+      "スズラン/千歳烏山駅西口",
+      "ミルクキャンディ/府中駅南口",
+      "桜色の午後/鶯谷駅",
+      "台湾夢の天使/蒲田駅",
+      "蜜恋SPA/西葛西駅南口"
+    ],
+    "removed": [
+      "Eminal beauty/目黒駅西口",
+      "チーズケーキ/国分寺駅北口",
+      "プリンセス/西葛西駅南口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-10",
     "fetchedAt": "2026-12-09T23:55:58.115Z",
     "added": [
@@ -461,16 +480,6 @@
     ],
     "removed": [
       "木蘭美いじ～MuLan SPA～/千歳船橋駅南口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-09",
-    "fetchedAt": "2026-11-08T15:48:55.225Z",
-    "added": [],
-    "removed": [
-      "暖安/ひばりヶ丘駅北口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
