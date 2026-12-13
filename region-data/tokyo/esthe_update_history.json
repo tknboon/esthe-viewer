@@ -1,5 +1,19 @@
 [
   {
+    "dayKey": "2026-12-13",
+    "fetchedAt": "2026-12-13T00:55:08.332Z",
+    "added": [
+      "ラブチュー/大山駅南口",
+      "ラメール/神田駅東口",
+      "元気モリモリ/神田駅東口",
+      "台湾さくら/御徒町駅北口",
+      "夕月/町屋駅1番出口"
+    ],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-11",
     "fetchedAt": "2026-12-11T02:21:48.907Z",
     "added": [
@@ -468,18 +482,6 @@
     "removed": [
       "Bubble（バブル）/石神井公園駅西口",
       "幸せの時間/新橋駅日比谷口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-10",
-    "fetchedAt": "2026-11-09T19:31:21.355Z",
-    "added": [
-      "極上の癒し ベトナム/武蔵関駅南口"
-    ],
-    "removed": [
-      "木蘭美いじ～MuLan SPA～/千歳船橋駅南口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

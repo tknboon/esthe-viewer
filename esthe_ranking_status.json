@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAt": "2026-12-11T02:18:07.919Z",
+  "checkedAt": "2026-12-13T00:51:09.385Z",
   "sourceUrls": [
     "https://www.esthe-ranking.jp/nagoya/asian/",
     "https://www.esthe-ranking.jp/sakae/asian/",
@@ -21,10 +21,10 @@
     "https://www.esthe-ranking.jp/chita/asian/",
     "https://www.esthe-ranking.jp/toyohashi/asian/"
   ],
-  "matchedStoreCount": 916,
-  "matchedLinkCount": 951,
-  "detailPageCount": 951,
-  "detailedStoreCount": 951,
+  "matchedStoreCount": 920,
+  "matchedLinkCount": 955,
+  "detailPageCount": 955,
+  "detailedStoreCount": 955,
   "reportPath": "D:\\a\\esthe-viewer\\esthe-viewer\\esthe_ranking_report.md",
   "snapshotPath": "D:\\a\\esthe-viewer\\esthe-viewer\\esthe_ranking_snapshot.json",
   "failureLogPath": "D:\\a\\esthe-viewer\\esthe-viewer\\esthe_ranking_failure.log"

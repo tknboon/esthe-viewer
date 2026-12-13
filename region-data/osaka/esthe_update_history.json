@@ -1,5 +1,17 @@
 [
   {
+    "dayKey": "2026-12-13",
+    "fetchedAt": "2026-12-13T01:05:03.861Z",
+    "added": [
+      "激安の恋基地/西田辺駅4番出口"
+    ],
+    "removed": [
+      "ピンクウサギ/西中島南方駅2番出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-11",
     "fetchedAt": "2026-12-11T02:30:52.954Z",
     "added": [
@@ -364,14 +376,6 @@
     "removed": [
       "スケVガール/日本橋駅7番出口"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-10",
-    "fetchedAt": "2026-11-09T19:39:52.372Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
