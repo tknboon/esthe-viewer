@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-14",
+    "fetchedAt": "2026-12-14T00:32:38.471Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-13",
     "fetchedAt": "2026-12-13T00:55:08.332Z",
     "added": [
@@ -466,23 +474,6 @@
     "fetchedAt": "2026-11-11T16:55:25.805Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-11",
-    "fetchedAt": "2026-11-10T16:48:36.357Z",
-    "added": [
-      "Chérie Belle（シェリーベル）/仲御徒町駅",
-      "Fairy（フエアリー）/中野駅北口",
-      "MULAN マッサージ/千歳船橋駅",
-      "ゆい/尾久駅",
-      "楽天国/大井町駅"
-    ],
-    "removed": [
-      "Bubble（バブル）/石神井公園駅西口",
-      "幸せの時間/新橋駅日比谷口"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

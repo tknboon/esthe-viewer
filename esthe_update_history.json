@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-14",
+    "fetchedAt": "2026-12-14T00:29:24.785Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-13",
     "fetchedAt": "2026-12-13T00:51:09.385Z",
     "added": [
@@ -567,20 +575,6 @@
     ],
     "removed": [
       "ドキドキ信号/前後駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-11",
-    "fetchedAt": "2026-11-10T16:46:02.952Z",
-    "added": [
-      "おもてなし/東海通駅",
-      "癒し姬/桜井駅"
-    ],
-    "removed": [
-      "ももち/蒲郡駅",
-      "黑玫瑰/新清洲駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

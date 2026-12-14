@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-14",
+    "fetchedAt": "2026-12-14T00:40:47.393Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-13",
     "fetchedAt": "2026-12-13T01:05:03.861Z",
     "added": [
@@ -365,16 +373,6 @@
     ],
     "removed": [
       "日本人マナー世界No1天満店/天満駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-11",
-    "fetchedAt": "2026-11-10T16:55:52.338Z",
-    "added": [],
-    "removed": [
-      "スケVガール/日本橋駅7番出口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
