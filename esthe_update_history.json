@@ -1,5 +1,24 @@
 [
   {
+    "dayKey": "2026-12-15",
+    "fetchedAt": "2026-12-15T06:04:19.427Z",
+    "added": [
+      "ウマウマ女子/黒川駅",
+      "マイペース/千種駅",
+      "幸せな部屋/金山駅",
+      "桜咲く/東海通駅",
+      "星ぞら/知立駅",
+      "芳香（ほうか）/三河豊田駅",
+      "恋MOMO（こいもも）/大曽根駅・森下駅・黒川駅"
+    ],
+    "removed": [
+      "にゃんにゃん/三河豊田駅",
+      "中国館/青山駅・太田川駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-14",
     "fetchedAt": "2026-12-14T00:29:24.785Z",
     "added": [],
@@ -563,18 +582,6 @@
       "ラバーズ/東岡崎駅",
       "夢/蟹江駅",
       "癒しの恋/北岡崎駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-12",
-    "fetchedAt": "2026-11-11T16:51:57.657Z",
-    "added": [
-      "シオサイ～shiosai/東海通駅"
-    ],
-    "removed": [
-      "ドキドキ信号/前後駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []

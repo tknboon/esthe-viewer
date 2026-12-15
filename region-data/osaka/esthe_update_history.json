@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2026-12-15",
+    "fetchedAt": "2026-12-15T06:19:59.229Z",
+    "added": [],
+    "removed": [
+      "いっぶく/高槻市駅・江坂駅・高槻駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-14",
     "fetchedAt": "2026-12-14T00:40:47.393Z",
     "added": [],
@@ -360,19 +370,6 @@
     ],
     "removed": [
       "Grace（グレイス）/堺東駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-12",
-    "fetchedAt": "2026-11-11T17:04:56.014Z",
-    "added": [
-      "セクシーBaby/天満駅",
-      "めぐり愛/江坂駅"
-    ],
-    "removed": [
-      "日本人マナー世界No1天満店/天満駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
