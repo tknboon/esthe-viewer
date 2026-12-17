@@ -1,40 +1,40 @@
 # esthe-ranking toyota monitor
 
-- checked_at: 2026-12-16T19:16:07.183Z
+- checked_at: 2026-12-17T15:36:26.074Z
 - sources: https://www.esthe-ranking.jp/nagoya/asian/, https://www.esthe-ranking.jp/sakae/asian/, https://www.esthe-ranking.jp/shinsakae/asian/, https://www.esthe-ranking.jp/kanayama/asian/, https://www.esthe-ranking.jp/kurokawa/asian/, https://www.esthe-ranking.jp/hoshigaoka/asian/, https://www.esthe-ranking.jp/moriyama/asian/, https://www.esthe-ranking.jp/otai/asian/, https://www.esthe-ranking.jp/tokaidori/asian/, https://www.esthe-ranking.jp/kasadera/asian/, https://www.esthe-ranking.jp/toyota/asian/, https://www.esthe-ranking.jp/horita/asian/, https://www.esthe-ranking.jp/tsurumai/asian/, https://www.esthe-ranking.jp/showa/asian/, https://www.esthe-ranking.jp/komaki/asian/, https://www.esthe-ranking.jp/owari/asian/, https://www.esthe-ranking.jp/chita/asian/, https://www.esthe-ranking.jp/toyohashi/asian/
 - title: 【2026年12月最新】名古屋・名駅・納屋橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】栄エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】新栄町・千種・今池エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】金山・熱田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】黒川・大曽根エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】星ヶ丘・藤が丘エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】守山・小幡エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】小田井・比良エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】東海通・高畑エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】笠寺・柴田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】西三河・豊田・岡崎エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】堀田・新瑞橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】大須・鶴舞エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】名古屋・昭和区・天白区エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】小牧・春日井エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】尾張・一宮エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】知多・大府・半田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】東三河・豊橋・豊川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-- count_text: https://www.esthe-ranking.jp/nagoya/asian/=42件 | https://www.esthe-ranking.jp/sakae/asian/=30件 | https://www.esthe-ranking.jp/shinsakae/asian/=39件 | https://www.esthe-ranking.jp/kanayama/asian/=36件 | https://www.esthe-ranking.jp/kurokawa/asian/=26件 | https://www.esthe-ranking.jp/hoshigaoka/asian/=25件 | https://www.esthe-ranking.jp/moriyama/asian/=20件 | https://www.esthe-ranking.jp/otai/asian/=18件 | https://www.esthe-ranking.jp/tokaidori/asian/=46件 | https://www.esthe-ranking.jp/kasadera/asian/=37件 | https://www.esthe-ranking.jp/toyota/asian/=185件 | https://www.esthe-ranking.jp/horita/asian/=32件 | https://www.esthe-ranking.jp/tsurumai/asian/=10件 | https://www.esthe-ranking.jp/showa/asian/=25件 | https://www.esthe-ranking.jp/komaki/asian/=111件 | https://www.esthe-ranking.jp/owari/asian/=116件 | https://www.esthe-ranking.jp/chita/asian/=93件 | https://www.esthe-ranking.jp/toyohashi/asian/=67件
-- matched_store_count: 925
-- matched_link_count: 958
-- detail_page_count: 958
-- detailed_store_count: 958
+- count_text: https://www.esthe-ranking.jp/nagoya/asian/=44件 | https://www.esthe-ranking.jp/sakae/asian/=31件 | https://www.esthe-ranking.jp/shinsakae/asian/=40件 | https://www.esthe-ranking.jp/kanayama/asian/=37件 | https://www.esthe-ranking.jp/kurokawa/asian/=28件 | https://www.esthe-ranking.jp/hoshigaoka/asian/=25件 | https://www.esthe-ranking.jp/moriyama/asian/=20件 | https://www.esthe-ranking.jp/otai/asian/=20件 | https://www.esthe-ranking.jp/tokaidori/asian/=46件 | https://www.esthe-ranking.jp/kasadera/asian/=38件 | https://www.esthe-ranking.jp/toyota/asian/=190件 | https://www.esthe-ranking.jp/horita/asian/=31件 | https://www.esthe-ranking.jp/tsurumai/asian/=10件 | https://www.esthe-ranking.jp/showa/asian/=27件 | https://www.esthe-ranking.jp/komaki/asian/=114件 | https://www.esthe-ranking.jp/owari/asian/=117件 | https://www.esthe-ranking.jp/chita/asian/=95件 | https://www.esthe-ranking.jp/toyohashi/asian/=68件
+- matched_store_count: 944
+- matched_link_count: 981
+- detail_page_count: 981
+- detailed_store_count: 981
 
 ## Source Summaries
 - url: https://www.esthe-ranking.jp/nagoya/asian/
   - title: 【2026年12月最新】名古屋・名駅・納屋橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 42件
-  - matched_store_count: 42
-  - matched_link_count: 42
+  - count_text: 44件
+  - matched_store_count: 44
+  - matched_link_count: 44
 - url: https://www.esthe-ranking.jp/sakae/asian/
   - title: 【2026年12月最新】栄エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 30件
-  - matched_store_count: 30
-  - matched_link_count: 30
+  - count_text: 31件
+  - matched_store_count: 31
+  - matched_link_count: 31
 - url: https://www.esthe-ranking.jp/shinsakae/asian/
   - title: 【2026年12月最新】新栄町・千種・今池エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 39件
-  - matched_store_count: 39
-  - matched_link_count: 39
+  - count_text: 40件
+  - matched_store_count: 40
+  - matched_link_count: 40
 - url: https://www.esthe-ranking.jp/kanayama/asian/
   - title: 【2026年12月最新】金山・熱田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 36件
-  - matched_store_count: 36
-  - matched_link_count: 36
+  - count_text: 37件
+  - matched_store_count: 37
+  - matched_link_count: 37
 - url: https://www.esthe-ranking.jp/kurokawa/asian/
   - title: 【2026年12月最新】黒川・大曽根エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 26件
-  - matched_store_count: 26
-  - matched_link_count: 26
+  - count_text: 28件
+  - matched_store_count: 28
+  - matched_link_count: 28
 - url: https://www.esthe-ranking.jp/hoshigaoka/asian/
   - title: 【2026年12月最新】星ヶ丘・藤が丘エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 25件
@@ -47,9 +47,9 @@
   - matched_link_count: 20
 - url: https://www.esthe-ranking.jp/otai/asian/
   - title: 【2026年12月最新】小田井・比良エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 18件
-  - matched_store_count: 18
-  - matched_link_count: 18
+  - count_text: 20件
+  - matched_store_count: 20
+  - matched_link_count: 20
 - url: https://www.esthe-ranking.jp/tokaidori/asian/
   - title: 【2026年12月最新】東海通・高畑エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 46件
@@ -57,19 +57,19 @@
   - matched_link_count: 46
 - url: https://www.esthe-ranking.jp/kasadera/asian/
   - title: 【2026年12月最新】笠寺・柴田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 37件
-  - matched_store_count: 37
-  - matched_link_count: 37
+  - count_text: 38件
+  - matched_store_count: 38
+  - matched_link_count: 38
 - url: https://www.esthe-ranking.jp/toyota/asian/
   - title: 【2026年12月最新】西三河・豊田・岡崎エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 185件
-  - matched_store_count: 183
-  - matched_link_count: 185
+  - count_text: 190件
+  - matched_store_count: 188
+  - matched_link_count: 190
 - url: https://www.esthe-ranking.jp/horita/asian/
   - title: 【2026年12月最新】堀田・新瑞橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 32件
-  - matched_store_count: 32
-  - matched_link_count: 32
+  - count_text: 31件
+  - matched_store_count: 31
+  - matched_link_count: 31
 - url: https://www.esthe-ranking.jp/tsurumai/asian/
   - title: 【2026年12月最新】大須・鶴舞エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 10件
@@ -77,38 +77,58 @@
   - matched_link_count: 10
 - url: https://www.esthe-ranking.jp/showa/asian/
   - title: 【2026年12月最新】名古屋・昭和区・天白区エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 25件
-  - matched_store_count: 25
-  - matched_link_count: 25
+  - count_text: 27件
+  - matched_store_count: 27
+  - matched_link_count: 27
 - url: https://www.esthe-ranking.jp/komaki/asian/
   - title: 【2026年12月最新】小牧・春日井エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 111件
-  - matched_store_count: 111
-  - matched_link_count: 111
+  - count_text: 114件
+  - matched_store_count: 114
+  - matched_link_count: 114
 - url: https://www.esthe-ranking.jp/owari/asian/
   - title: 【2026年12月最新】尾張・一宮エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 116件
-  - matched_store_count: 113
-  - matched_link_count: 116
+  - count_text: 117件
+  - matched_store_count: 114
+  - matched_link_count: 117
 - url: https://www.esthe-ranking.jp/chita/asian/
   - title: 【2026年12月最新】知多・大府・半田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 93件
-  - matched_store_count: 93
-  - matched_link_count: 93
+  - count_text: 95件
+  - matched_store_count: 95
+  - matched_link_count: 95
 - url: https://www.esthe-ranking.jp/toyohashi/asian/
   - title: 【2026年12月最新】東三河・豊橋・豊川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 67件
-  - matched_store_count: 66
-  - matched_link_count: 67
+  - count_text: 68件
+  - matched_store_count: 67
+  - matched_link_count: 68
 
 ## Added
-- Melt Kiss（メルトキス）/今池駅・新栄町駅
+- Eterna（エテルナ）/一ツ木駅
+- Maison de Ribbon（メゾンドリボン）/青山駅
+- Mist（ミスト）/江南駅・津島駅・今伊勢駅・名鉄一宮駅
+- Noble（ノーブル）/日進駅
+- いちバラ/塩釜口駅
+- エリム/西岡崎駅
+- しんゆ/浄心駅
+- ぬるぬるパニック/岡崎駅
+- ノリノリのお姉さん/刈谷駅
+- ピカピカ/金山駅南口
+- マイペース/千種駅
+- やわらぎの手/日進駅
+- 愛の小屋/高蔵寺駅
+- 隠れbaby/近鉄八田駅
+- 甘いマロン/名古屋駅
+- 十分甘い/平針駅
+- 春奈（はるな）/小田井駅
+- 魅惑の精霊/栄駅
+- 夢っ娘/有松駅
 
 ## Removed
-- マイペース/千種駅
+- none
 
 ## Changed
-- none
+- 掲載件数表示: https://www.esthe-ranking.jp/nagoya/asian/=42件 | https://www.esthe-ranking.jp/sakae/asian/=30件 | https://www.esthe-ranking.jp/shinsakae/asian/=39件 | https://www.esthe-ranking.jp/kanayama/asian/=36件 | https://www.esthe-ranking.jp/kurokawa/asian/=26件 | https://www.esthe-ranking.jp/hoshigaoka/asian/=25件 | https://www.esthe-ranking.jp/moriyama/asian/=20件 | https://www.esthe-ranking.jp/otai/asian/=18件 | https://www.esthe-ranking.jp/tokaidori/asian/=46件 | https://www.esthe-ranking.jp/kasadera/asian/=37件 | https://www.esthe-ranking.jp/toyota/asian/=185件 | https://www.esthe-ranking.jp/horita/asian/=32件 | https://www.esthe-ranking.jp/tsurumai/asian/=10件 | https://www.esthe-ranking.jp/showa/asian/=25件 | https://www.esthe-ranking.jp/komaki/asian/=111件 | https://www.esthe-ranking.jp/owari/asian/=116件 | https://www.esthe-ranking.jp/chita/asian/=93件 | https://www.esthe-ranking.jp/toyohashi/asian/=67件 -> https://www.esthe-ranking.jp/nagoya/asian/=44件 | https://www.esthe-ranking.jp/sakae/asian/=31件 | https://www.esthe-ranking.jp/shinsakae/asian/=40件 | https://www.esthe-ranking.jp/kanayama/asian/=37件 | https://www.esthe-ranking.jp/kurokawa/asian/=28件 | https://www.esthe-ranking.jp/hoshigaoka/asian/=25件 | https://www.esthe-ranking.jp/moriyama/asian/=20件 | https://www.esthe-ranking.jp/otai/asian/=20件 | https://www.esthe-ranking.jp/tokaidori/asian/=46件 | https://www.esthe-ranking.jp/kasadera/asian/=38件 | https://www.esthe-ranking.jp/toyota/asian/=190件 | https://www.esthe-ranking.jp/horita/asian/=31件 | https://www.esthe-ranking.jp/tsurumai/asian/=10件 | https://www.esthe-ranking.jp/showa/asian/=27件 | https://www.esthe-ranking.jp/komaki/asian/=114件 | https://www.esthe-ranking.jp/owari/asian/=117件 | https://www.esthe-ranking.jp/chita/asian/=95件 | https://www.esthe-ranking.jp/toyohashi/asian/=68件
+- 店舗リンク数: 958 -> 981
+- 詳細取得件数: 958 -> 981
 
 ## Current Stores
 - ～豊田来来～おいでん
@@ -162,6 +182,7 @@
 - Eden Touch エデンタッチ
 - Eden（エデン）
 - Enjoy Room
+- Eterna（エテルナ）
 - Eternity（エタニティ） 豊橋店
 - Eternity（エタニティ） 豊田店
 - E感じ
@@ -219,6 +240,7 @@
 - LURE TOUCH（ルアータッチ）
 - Lush~ラッシュ
 - Luxe Doll（リュクスドール）
+- Maison de Ribbon（メゾンドリボン）
 - marron（マロン）
 - Mellia（メリア）
 - Mellow Grotto（メロウグロット）
@@ -229,6 +251,7 @@
 - Milky（ミルキー）
 - Mimi Kiss
 - Miss You Tonight
+- Mist（ミスト）
 - Mitsubatch（ミツバチ）
 - MK5
 - momoランド
@@ -242,6 +265,7 @@
 - New Relax Time
 - Nice Feelings（ナイスフィーリングス）
 - Nightbeauty
+- Noble（ノーブル）
 - NO定義（ノーテイギ）
 - Only love（オンリーラブ）
 - Only one（オンリーワン）
@@ -323,6 +347,7 @@
 - いちごミルク
 - いちごみるく
 - いちご娘
+- いちバラ
 - イチャラブ
 - いとしのレディ
 - いろは
@@ -333,6 +358,7 @@
 - エグゼスパ
 - エフル
 - エモいねー
+- エリム
 - エンジェル
 - オカエリ
 - オトナ空間
@@ -383,6 +409,7 @@
 - シャーロット姫
 - ジョウイ
 - シルク
+- しんゆ
 - スイートハウス
 - スイートヒーリング
 - スイート憩い〜
@@ -432,11 +459,13 @@
 - にゃん
 - にゃんにゃんタイム
 - ぬくもり
+- ぬるぬるパニック
 - ねぇウチくる!?
 - ネコミミッコ
 - ねこも～みん
 - ねこ娘
 - ネット彼女
+- ノリノリのお姉さん
 - ハーピー
 - パインパイン
 - パオパオ
@@ -463,6 +492,7 @@
 - パンドラ
 - ヒーリング
 - ヒーリングエンジェルズ
+- ピカピカ
 - ひかる
 - ひだまり
 - ひといき
@@ -505,6 +535,7 @@
 - ぽわぽわ
 - ほわり
 - ボンボン
+- マイペース
 - マイメード
 - マシュマロ
 - ましゅまろ
@@ -533,6 +564,7 @@
 - もみ楽
 - ももいろ
 - モモノイロ
+- やわらぎの手
 - やんちゃ姫
 - ゆめらく夢
 - ゆゆ
@@ -581,6 +613,7 @@
 - 愛のナースコール
 - 愛の軌跡
 - 愛の胸騒ぎ
+- 愛の小屋
 - 愛の天使
 - 愛の夜月
 - 愛の誘惑
@@ -591,6 +624,7 @@
 - 葵
 - 一期一会
 - 一目惚れ
+- 隠れbaby
 - 隠れスペース
 - 縁
 - 縁（えん）
@@ -641,6 +675,7 @@
 - 甘々のギャル
 - 甘いハート
 - 甘いピーチ
+- 甘いマロン
 - 甘い誘惑
 - 甘い恋人
 - 甘えん坊
@@ -733,10 +768,12 @@
 - 手の誘惑
 - 手もみ ぽかぽか
 - 秋のロマン
+- 十分甘い
 - 柔肌の癒し
 - 淑女の手
 - 熟女の誘惑
 - 出会い
+- 春奈（はるな）
 - 春爛漫
 - 純な少女
 - 純情美人
@@ -914,6 +951,7 @@
 - 魅惑の乙女
 - 魅惑の宿屋
 - 魅惑の女王
+- 魅惑の精霊
 - 魅惑の吐息（みわくのといき）
 - 魅惑新着（みわくしんちゃく）
 - 蜜のアトリエ
@@ -927,6 +965,7 @@
 - 蜜夜美人
 - 夢～Dream〜
 - 夢ごこち
+- 夢っ娘
 - 夢の家
 - 夢の媚薬
 - 夢まくら

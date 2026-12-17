@@ -1,9 +1,9 @@
 # esthe-ranking osaka monitor
 
-- checked_at: 2026-12-16T19:30:19.456Z
+- checked_at: 2026-12-17T15:47:12.079Z
 - sources: https://www.esthe-ranking.jp/osakakita/asian/, https://www.esthe-ranking.jp/tenma/asian/, https://www.esthe-ranking.jp/honmachi/asian/, https://www.esthe-ranking.jp/shinsaibashi/asian/, https://www.esthe-ranking.jp/osakaminami/asian/, https://www.esthe-ranking.jp/tanikyu/asian/, https://www.esthe-ranking.jp/higashiosaka/asian/, https://www.esthe-ranking.jp/kyobashi/asian/, https://www.esthe-ranking.jp/juso/asian/, https://www.esthe-ranking.jp/nishinakajima/asian/, https://www.esthe-ranking.jp/esaka/asian/, https://www.esthe-ranking.jp/sakai/asian/
 - title: 【2026年12月最新】大阪キタ・梅田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】天満・南森町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】本町・堺筋本町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】心斎橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】難波・日本橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】谷町九丁目エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】東大阪・八尾エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】京橋・守口エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】十三・西淀川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】西中島・新大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】江坂・豊中エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】堺・南大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-- count_text: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=43件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=49件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件
+- count_text: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=44件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=48件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件
 - matched_store_count: 261
 - matched_link_count: 267
 - detail_page_count: 267
@@ -32,9 +32,9 @@
   - matched_link_count: 4
 - url: https://www.esthe-ranking.jp/osakaminami/asian/
   - title: 【2026年12月最新】難波・日本橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 43件
-  - matched_store_count: 43
-  - matched_link_count: 43
+  - count_text: 44件
+  - matched_store_count: 44
+  - matched_link_count: 44
 - url: https://www.esthe-ranking.jp/tanikyu/asian/
   - title: 【2026年12月最新】谷町九丁目エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 18件
@@ -57,9 +57,9 @@
   - matched_link_count: 11
 - url: https://www.esthe-ranking.jp/nishinakajima/asian/
   - title: 【2026年12月最新】西中島・新大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 49件
-  - matched_store_count: 49
-  - matched_link_count: 49
+  - count_text: 48件
+  - matched_store_count: 48
+  - matched_link_count: 48
 - url: https://www.esthe-ranking.jp/esaka/asian/
   - title: 【2026年12月最新】江坂・豊中エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 19件
@@ -72,15 +72,13 @@
   - matched_link_count: 27
 
 ## Added
-- none
+- Hello先生/日本橋駅7番出口
 
 ## Removed
-- 水蜜桃/天神橋筋六丁目駅13番口
+- きもちすぎて滅/西中島南方駅1番出口
 
 ## Changed
-- 掲載件数表示: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=13件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=43件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=49件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件 -> https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=43件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=49件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件
-- 店舗リンク数: 268 -> 267
-- 詳細取得件数: 268 -> 267
+- 掲載件数表示: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=43件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=49件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件 -> https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=44件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=24件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=48件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件
 
 ## Current Stores
 - 20代Baby
@@ -100,6 +98,7 @@
 - Dearest（ディアレスト）
 - feeling-フィーリング- 堺東ルーム
 - happy（ハッピー）
+- Hello先生
 - Iris（アイリス）
 - Lala Kiss（ララキス）
 - LOVE
@@ -148,7 +147,6 @@
 - エンジェル
 - オモチャ
 - カルナ
-- きもちすぎて滅
 - キュートベビー
 - キラキラ
 - キラキラガールズ

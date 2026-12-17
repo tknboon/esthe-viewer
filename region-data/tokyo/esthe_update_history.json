@@ -1,5 +1,29 @@
 [
   {
+    "dayKey": "2026-12-18",
+    "fetchedAt": "2026-12-17T15:39:51.358Z",
+    "added": [
+      "La Douceur （ラ・ドゥスール） 極上メンズエステ/恵比寿駅西口",
+      "Love Sea/東十条駅北口",
+      "MIRABELLE/吉祥寺駅南口",
+      "sakura/水天宮前駅A5出口",
+      "Selene（セレネ）/門前仲町駅",
+      "ハナミズキ/秋葉原駅昭和通り口",
+      "台北楽園/立川駅南口",
+      "悠和（ゆうわ）/馬喰町駅C1出口"
+    ],
+    "removed": [
+      "Aroma Palace/竹ノ塚駅",
+      "CANDY（キャンディ）/水天宮前駅A5出口",
+      "初恋の出会い（はつこいのであい）/赤羽駅",
+      "美少女/尾久駅",
+      "美人ランド（びじんランド）/上野駅",
+      "魅惑の女/上野駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-17",
     "fetchedAt": "2026-12-16T19:20:17.571Z",
     "added": [],
@@ -466,17 +490,6 @@
     "dayKey": "2026-11-15",
     "fetchedAt": "2026-11-14T15:34:19.058Z",
     "added": [],
-    "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-14",
-    "fetchedAt": "2026-11-13T16:58:29.893Z",
-    "added": [
-      "イチゴ/中野駅北口",
-      "夢の恋/町田駅東口"
-    ],
     "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
