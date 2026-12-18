@@ -1,5 +1,21 @@
 [
   {
+    "dayKey": "2026-12-19",
+    "fetchedAt": "2026-12-18T15:39:01.752Z",
+    "added": [
+      "COCORO（こころ）/大久保駅北口",
+      "Honey Girl （ハニーガール）/立川駅",
+      "甘美な夜/蒲田駅・蓮沼駅",
+      "初恋の出会い（はつこいのであい）/赤羽駅",
+      "美人ランド（びじんランド）/上野駅"
+    ],
+    "removed": [
+      "むちむちお姉ちゃん/蒲田駅・蓮沼駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-18",
     "fetchedAt": "2026-12-17T15:39:51.358Z",
     "added": [
@@ -481,14 +497,6 @@
   {
     "dayKey": "2026-11-16",
     "fetchedAt": "2026-11-15T16:06:11.583Z",
-    "added": [],
-    "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-15",
-    "fetchedAt": "2026-11-14T15:34:19.058Z",
     "added": [],
     "removed": [],
     "suppressedAdded": [],

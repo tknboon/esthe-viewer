@@ -1,5 +1,22 @@
 [
   {
+    "dayKey": "2026-12-19",
+    "fetchedAt": "2026-12-18T15:34:42.563Z",
+    "added": [
+      "Love max/伏見駅",
+      "コ・コ・ロ/安城駅",
+      "ブラジル美女～めっちゃ可愛い～/青山駅",
+      "私のごほうび/栄駅12番出口",
+      "冬の恋人/下地駅・豊橋駅・二川駅・南栄駅・三河大塚駅",
+      "癒しサロン/江南駅"
+    ],
+    "removed": [
+      "ピンククローバー/米野木駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-18",
     "fetchedAt": "2026-12-17T15:36:26.074Z",
     "added": [
@@ -566,14 +583,6 @@
   {
     "dayKey": "2026-11-16",
     "fetchedAt": "2026-11-15T16:02:59.095Z",
-    "added": [],
-    "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-15",
-    "fetchedAt": "2026-11-14T15:31:10.511Z",
     "added": [],
     "removed": [],
     "suppressedAdded": [],
