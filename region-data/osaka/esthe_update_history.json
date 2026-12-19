@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-20",
+    "fetchedAt": "2026-12-19T15:03:29.074Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-19",
     "fetchedAt": "2026-12-18T15:48:32.394Z",
     "added": [
@@ -351,14 +359,6 @@
   {
     "dayKey": "2026-11-17",
     "fetchedAt": "2026-11-16T19:24:51.481Z",
-    "added": [],
-    "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-16",
-    "fetchedAt": "2026-11-15T16:14:35.580Z",
     "added": [],
     "removed": [],
     "suppressedAdded": [],
