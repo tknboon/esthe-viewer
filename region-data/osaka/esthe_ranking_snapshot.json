@@ -99,7 +99,7 @@
       "matchedLinkCount": 27
     }
   ],
-  "fetchedAt": "2026-12-19T15:03:29.074Z",
+  "fetchedAt": "2026-12-20T15:13:01.167Z",
   "pageTitle": "【2026年12月最新】大阪キタ・梅田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】天満・南森町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】本町・堺筋本町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】心斎橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】難波・日本橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】谷町九丁目エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】東大阪・八尾エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】京橋・守口エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】十三・西淀川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】西中島・新大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】江坂・豊中エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】堺・南大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング",
   "countText": "https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=12件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=44件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=25件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=11件 | https://www.esthe-ranking.jp/nishinakajima/asian/=48件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=27件",
   "storeNames": [
@@ -660,6 +660,28 @@
       "detailLoaded": true
     },
     {
+      "name": "キラキラガールズ",
+      "station": "梅田駅M14番出口",
+      "hours": "11:00～LAST",
+      "phone": "090-5982-5198",
+      "listingUrl": "https://www.esthe-ranking.jp/osakakita/shop-detail/0e52467f-b3e2-4388-a5cd-a32bbcbed245/",
+      "address": "34.70208801437416, 135.50425842691857",
+      "latitude": "34.70208801437416",
+      "longitude": "135.50425842691857",
+      "note": "セブン-イレブン 梅田神山西店に着きましたら、ご連絡ください",
+      "officialUrl": "http://pink-crystal.xin-dki.online/",
+      "roomLocations": [
+        {
+          "label": "梅田駅M14番出口",
+          "address": "",
+          "latitude": "34.70208801437416",
+          "longitude": "135.50425842691857",
+          "note": "セブン-イレブン 梅田神山西店に着きましたら、ご連絡ください"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "ちゅうちゅうエステ",
       "station": "梅田駅",
       "hours": "24時間営業",
@@ -682,23 +704,23 @@
       "detailLoaded": true
     },
     {
-      "name": "キラキラガールズ",
-      "station": "梅田駅M14番出口",
-      "hours": "11:00～LAST",
-      "phone": "090-5982-5198",
-      "listingUrl": "https://www.esthe-ranking.jp/osakakita/shop-detail/0e52467f-b3e2-4388-a5cd-a32bbcbed245/",
-      "address": "34.70208801437416, 135.50425842691857",
-      "latitude": "34.70208801437416",
-      "longitude": "135.50425842691857",
-      "note": "セブン-イレブン 梅田神山西店に着きましたら、ご連絡ください",
-      "officialUrl": "http://pink-crystal.xin-dki.online/",
+      "name": "ローズマリー",
+      "station": "梅田駅泉の広場M10",
+      "hours": "12:00～24:00",
+      "phone": "06-6363-7868",
+      "listingUrl": "https://www.esthe-ranking.jp/osakakita/shop-detail/f7f82eee-27e3-43fc-8afa-10e68a20e8ae/",
+      "address": "大阪府大阪市北区堂山町4-4",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "http://www.roseume.com/",
       "roomLocations": [
         {
-          "label": "梅田駅M14番出口",
-          "address": "",
-          "latitude": "34.70208801437416",
-          "longitude": "135.50425842691857",
-          "note": "セブン-イレブン 梅田神山西店に着きましたら、ご連絡ください"
+          "label": "梅田駅泉の広場M10",
+          "address": "大阪府大阪市北区堂山町4-4",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -743,28 +765,6 @@
           "latitude": "",
           "longitude": "",
           "note": "梅田駅泉の広場Ｍ14出口 に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "ローズマリー",
-      "station": "梅田駅泉の広場M10",
-      "hours": "12:00～24:00",
-      "phone": "06-6363-7868",
-      "listingUrl": "https://www.esthe-ranking.jp/osakakita/shop-detail/f7f82eee-27e3-43fc-8afa-10e68a20e8ae/",
-      "address": "大阪府大阪市北区堂山町4-4",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "http://www.roseume.com/",
-      "roomLocations": [
-        {
-          "label": "梅田駅泉の広場M10",
-          "address": "大阪府大阪市北区堂山町4-4",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -958,28 +958,6 @@
       "detailLoaded": true
     },
     {
-      "name": "夜姬",
-      "station": "天神橋筋六丁目駅13番出口",
-      "hours": "11:00～翌 02:00",
-      "phone": "090-4837-8495",
-      "listingUrl": "https://www.esthe-ranking.jp/tenma/shop-detail/29eb9367-8479-465c-8ec7-ef61c6877c70/",
-      "address": "34.70978124699267, 135.5104205404494",
-      "latitude": "34.70978124699267",
-      "longitude": "135.5104205404494",
-      "note": "天神橋筋六丁目駅10番出口/13番出口徒歩2分",
-      "officialUrl": "https://yoruhime.iest.in/",
-      "roomLocations": [
-        {
-          "label": "天神橋筋六丁目駅13番出口",
-          "address": "大阪府大阪市北区浪花町１４",
-          "latitude": "34.70978124699267",
-          "longitude": "135.5104205404494",
-          "note": "天神橋筋六丁目駅10番出口/13番出口徒歩2分"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "Cute（キュート）",
       "station": "扇町駅・天神橋筋六丁目駅",
       "hours": "11:00～翌 02:00",
@@ -1004,6 +982,28 @@
           "latitude": "",
           "longitude": "",
           "note": ""
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "夜姬",
+      "station": "天神橋筋六丁目駅13番出口",
+      "hours": "11:00～翌 02:00",
+      "phone": "090-4837-8495",
+      "listingUrl": "https://www.esthe-ranking.jp/tenma/shop-detail/29eb9367-8479-465c-8ec7-ef61c6877c70/",
+      "address": "34.70978124699267, 135.5104205404494",
+      "latitude": "34.70978124699267",
+      "longitude": "135.5104205404494",
+      "note": "天神橋筋六丁目駅10番出口/13番出口徒歩2分",
+      "officialUrl": "https://yoruhime.iest.in/",
+      "roomLocations": [
+        {
+          "label": "天神橋筋六丁目駅13番出口",
+          "address": "大阪府大阪市北区浪花町１４",
+          "latitude": "34.70978124699267",
+          "longitude": "135.5104205404494",
+          "note": "天神橋筋六丁目駅10番出口/13番出口徒歩2分"
         }
       ],
       "detailLoaded": true
@@ -1196,28 +1196,6 @@
       "detailLoaded": true
     },
     {
-      "name": "アジアン・キュート",
-      "station": "本町駅28番出口",
-      "hours": "11:00～LAST",
-      "phone": "080-2860-2759",
-      "listingUrl": "https://www.esthe-ranking.jp/honmachi/shop-detail/ee2aead3-d248-449c-b801-df84ef9f91e8/",
-      "address": "34.684683517580005, 135.49647069675842",
-      "latitude": "34.684683517580005",
-      "longitude": "135.49647069675842",
-      "note": "本町駅28番出口",
-      "officialUrl": "https://shop2.es-johokan.com/asian-cute/",
-      "roomLocations": [
-        {
-          "label": "本町駅28番出口",
-          "address": "大阪市西区靱本町１丁目１０でお電話を",
-          "latitude": "34.684683517580005",
-          "longitude": "135.49647069675842",
-          "note": "アクセス欄に緯度経度と住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "甘いツボ蜜",
       "station": "堺筋本町駅",
       "hours": "11:00～翌 02:00",
@@ -1235,6 +1213,28 @@
           "latitude": "",
           "longitude": "",
           "note": "堺筋本町駅に着きましたらお電話ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "アジアン・キュート",
+      "station": "本町駅28番出口",
+      "hours": "11:00～LAST",
+      "phone": "080-2860-2759",
+      "listingUrl": "https://www.esthe-ranking.jp/honmachi/shop-detail/ee2aead3-d248-449c-b801-df84ef9f91e8/",
+      "address": "34.684683517580005, 135.49647069675842",
+      "latitude": "34.684683517580005",
+      "longitude": "135.49647069675842",
+      "note": "本町駅28番出口",
+      "officialUrl": "https://shop2.es-johokan.com/asian-cute/",
+      "roomLocations": [
+        {
+          "label": "本町駅28番出口",
+          "address": "大阪市西区靱本町１丁目１０でお電話を",
+          "latitude": "34.684683517580005",
+          "longitude": "135.49647069675842",
+          "note": "アクセス欄に緯度経度と住所あり"
         }
       ],
       "detailLoaded": true
@@ -1372,28 +1372,6 @@
       "detailLoaded": true
     },
     {
-      "name": "Your Room（ユアルーム）",
-      "station": "堺筋本町駅3号出口",
-      "hours": "12:00～翌 01:30",
-      "phone": "090-9256-9198",
-      "listingUrl": "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/",
-      "address": "大阪市中央区久太郎町１丁目",
-      "latitude": "",
-      "longitude": "",
-      "note": "徒歩１分 ご案内いたします。",
-      "officialUrl": "http://yourroom-osaka.com/",
-      "roomLocations": [
-        {
-          "label": "堺筋本町駅3号出口",
-          "address": "大阪市中央区久太郎町１丁目",
-          "latitude": "",
-          "longitude": "",
-          "note": "徒歩１分 ご案内いたします。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "Mar（マール）",
       "station": "堺筋本町駅3号出口",
       "hours": "12:00～LAST",
@@ -1411,6 +1389,28 @@
           "latitude": "",
           "longitude": "",
           "note": ""
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "Your Room（ユアルーム）",
+      "station": "堺筋本町駅3号出口",
+      "hours": "12:00～翌 01:30",
+      "phone": "090-9256-9198",
+      "listingUrl": "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/",
+      "address": "大阪市中央区久太郎町１丁目",
+      "latitude": "",
+      "longitude": "",
+      "note": "徒歩１分 ご案内いたします。",
+      "officialUrl": "http://yourroom-osaka.com/",
+      "roomLocations": [
+        {
+          "label": "堺筋本町駅3号出口",
+          "address": "大阪市中央区久太郎町１丁目",
+          "latitude": "",
+          "longitude": "",
+          "note": "徒歩１分 ご案内いたします。"
         }
       ],
       "detailLoaded": true
@@ -1636,6 +1636,28 @@
       "detailLoaded": true
     },
     {
+      "name": "丸美（まるみ）",
+      "station": "日本橋駅8番出口",
+      "hours": "24時間営業",
+      "phone": "070-4172-4116",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/",
+      "address": "大阪府大阪市中央区高津３丁目２−３２",
+      "latitude": "",
+      "longitude": "",
+      "note": "日本橋駅8番出口に着きましたらお電話ください。/スタッフが詳しい道順をご説明いたします。",
+      "officialUrl": "http://fhz.bdh-esute.asia/",
+      "roomLocations": [
+        {
+          "label": "日本橋駅8番出口",
+          "address": "大阪府大阪市中央区高津３丁目２−３２",
+          "latitude": "",
+          "longitude": "",
+          "note": "日本橋駅8番出口に着きましたらお電話ください。/スタッフが詳しい道順をご説明いたします。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "ホワイトローズ",
       "station": "日本橋駅7番出口",
       "hours": "12:00～LAST",
@@ -1653,28 +1675,6 @@
           "latitude": "",
           "longitude": "",
           "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "蘭スパ",
-      "station": "なんば駅",
-      "hours": "11:00～翌 03:00",
-      "phone": "06-6211-2343",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/356d02f8-1cb1-4fd3-9637-2fac5bc19eec/",
-      "address": "大阪府大阪市中央区千日前１丁目９−１２",
-      "latitude": "",
-      "longitude": "",
-      "note": "近鉄/なんば駅から徒歩約3分/日本橋駅から249m",
-      "officialUrl": "http://lan.ssi-esute.asia/",
-      "roomLocations": [
-        {
-          "label": "なんば駅",
-          "address": "大阪府大阪市中央区千日前１丁目９−１２",
-          "latitude": "",
-          "longitude": "",
-          "note": "近鉄/なんば駅から徒歩約3分/日本橋駅から249m"
         }
       ],
       "detailLoaded": true
@@ -1702,28 +1702,6 @@
       "detailLoaded": true
     },
     {
-      "name": "丸美（まるみ）",
-      "station": "日本橋駅8番出口",
-      "hours": "24時間営業",
-      "phone": "070-4172-4116",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/",
-      "address": "大阪府大阪市中央区高津３丁目２−３２",
-      "latitude": "",
-      "longitude": "",
-      "note": "日本橋駅8番出口に着きましたらお電話ください。/スタッフが詳しい道順をご説明いたします。",
-      "officialUrl": "http://fhz.bdh-esute.asia/",
-      "roomLocations": [
-        {
-          "label": "日本橋駅8番出口",
-          "address": "大阪府大阪市中央区高津３丁目２−３２",
-          "latitude": "",
-          "longitude": "",
-          "note": "日本橋駅8番出口に着きましたらお電話ください。/スタッフが詳しい道順をご説明いたします。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "one by one（ワンバイワン）",
       "station": "日本橋駅8番出口",
       "hours": "24時間営業",
@@ -1746,45 +1724,45 @@
       "detailLoaded": true
     },
     {
-      "name": "Peach Pie",
-      "station": "新今宮駅東口",
-      "hours": "11:00～LAST",
-      "phone": "080-1933-8674",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/a8861cc0-a570-4ed3-8454-4b95b867c999/",
-      "address": "34.649448097302134, 135.50366066480242",
-      "latitude": "34.649448097302134",
-      "longitude": "135.50366066480242",
-      "note": "アクセス欄に緯度経度と住所あり",
-      "officialUrl": "https://shop2.es-johokan.com/peach-pie/",
+      "name": "蘭スパ",
+      "station": "なんば駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "06-6211-2343",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/356d02f8-1cb1-4fd3-9637-2fac5bc19eec/",
+      "address": "大阪府大阪市中央区千日前１丁目９−１２",
+      "latitude": "",
+      "longitude": "",
+      "note": "近鉄/なんば駅から徒歩約3分/日本橋駅から249m",
+      "officialUrl": "http://lan.ssi-esute.asia/",
       "roomLocations": [
         {
-          "label": "新今宮駅東口",
-          "address": "",
-          "latitude": "34.649448097302134",
-          "longitude": "135.50366066480242",
-          "note": "アクセス欄は緯度経度のみ"
+          "label": "なんば駅",
+          "address": "大阪府大阪市中央区千日前１丁目９−１２",
+          "latitude": "",
+          "longitude": "",
+          "note": "近鉄/なんば駅から徒歩約3分/日本橋駅から249m"
         }
       ],
       "detailLoaded": true
     },
     {
-      "name": "夜の秘密",
-      "station": "なんば駅",
-      "hours": "24時間営業",
-      "phone": "090-2199-9692",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/",
-      "address": "大阪府大阪市中央区道頓堀２丁目１−１",
-      "latitude": "",
-      "longitude": "",
-      "note": "吉野家 御堂筋難波店 に着きましたら、ご連絡ください。",
-      "officialUrl": "http://secrets.xin-huf.online/",
+      "name": "ベトナム姫ちゃん",
+      "station": "近鉄日本橋駅5番出口",
+      "hours": "11:00～翌 02:00",
+      "phone": "080-2877-4181",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/12e5c1da-743f-45bf-a145-3005d12ee686/",
+      "address": "34.666541166161736, 135.50674691698237",
+      "latitude": "34.666541166161736",
+      "longitude": "135.50674691698237",
+      "note": "近鉄日本橋駅⑤番出口 に着きましたら、ご連絡ください",
+      "officialUrl": "http://princess.xin-uel.online/",
       "roomLocations": [
         {
-          "label": "なんば駅",
-          "address": "大阪府大阪市中央区道頓堀２丁目１−１",
-          "latitude": "",
-          "longitude": "",
-          "note": "吉野家 御堂筋難波店 に着きましたら、ご連絡ください。"
+          "label": "近鉄日本橋駅5番出口",
+          "address": "",
+          "latitude": "34.666541166161736",
+          "longitude": "135.50674691698237",
+          "note": "近鉄日本橋駅⑤番出口 に着きましたら、ご連絡ください"
         }
       ],
       "detailLoaded": true
@@ -1812,23 +1790,45 @@
       "detailLoaded": true
     },
     {
-      "name": "ベトナム姫ちゃん",
-      "station": "近鉄日本橋駅5番出口",
-      "hours": "11:00～翌 02:00",
-      "phone": "080-2877-4181",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/12e5c1da-743f-45bf-a145-3005d12ee686/",
-      "address": "34.666541166161736, 135.50674691698237",
-      "latitude": "34.666541166161736",
-      "longitude": "135.50674691698237",
-      "note": "近鉄日本橋駅⑤番出口 に着きましたら、ご連絡ください",
-      "officialUrl": "http://princess.xin-uel.online/",
+      "name": "夜の秘密",
+      "station": "なんば駅",
+      "hours": "24時間営業",
+      "phone": "090-2199-9692",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/",
+      "address": "大阪府大阪市中央区道頓堀２丁目１−１",
+      "latitude": "",
+      "longitude": "",
+      "note": "吉野家 御堂筋難波店 に着きましたら、ご連絡ください。",
+      "officialUrl": "http://secrets.xin-huf.online/",
       "roomLocations": [
         {
-          "label": "近鉄日本橋駅5番出口",
+          "label": "なんば駅",
+          "address": "大阪府大阪市中央区道頓堀２丁目１−１",
+          "latitude": "",
+          "longitude": "",
+          "note": "吉野家 御堂筋難波店 に着きましたら、ご連絡ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "Peach Pie",
+      "station": "新今宮駅東口",
+      "hours": "11:00～LAST",
+      "phone": "080-1933-8674",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/a8861cc0-a570-4ed3-8454-4b95b867c999/",
+      "address": "34.649448097302134, 135.50366066480242",
+      "latitude": "34.649448097302134",
+      "longitude": "135.50366066480242",
+      "note": "アクセス欄に緯度経度と住所あり",
+      "officialUrl": "https://shop2.es-johokan.com/peach-pie/",
+      "roomLocations": [
+        {
+          "label": "新今宮駅東口",
           "address": "",
-          "latitude": "34.666541166161736",
-          "longitude": "135.50674691698237",
-          "note": "近鉄日本橋駅⑤番出口 に着きましたら、ご連絡ください"
+          "latitude": "34.649448097302134",
+          "longitude": "135.50366066480242",
+          "note": "アクセス欄は緯度経度のみ"
         }
       ],
       "detailLoaded": true
@@ -2074,34 +2074,6 @@
       "detailLoaded": true
     },
     {
-      "name": "濡れ濡れ魔女",
-      "station": "難波駅東出口",
-      "hours": "11:00～翌 02:00",
-      "phone": "080-2469-9935",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/56999bc0-bbbb-42cc-a4d2-0841ea424ce4/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "https://www.nurenuremajyo184.info/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "恋人デートエステ",
-      "station": "大国町駅4番出口",
-      "hours": "11:00～LAST",
-      "phone": "070-3603-4418",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/99675ace-7cca-44eb-81ef-1b4c4348d298/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "大国町駅4番出口徒歩1分",
-      "officialUrl": "https://www.koibitodetodaiko184.info/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "濡れ濡れSPA",
       "station": "日本橋駅7番出口",
       "hours": "12:00～翌 05:00",
@@ -2112,20 +2084,6 @@
       "longitude": "",
       "note": "日本橋駅7番出口",
       "officialUrl": "https://www.nurenurespa184.info/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "BlueSpa（ブルースパ）",
-      "station": "日本橋駅2番出口",
-      "hours": "14:00～LAST",
-      "phone": "090-3711-1117",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "日本橋駅2番出口徒歩2分",
-      "officialUrl": "https://www.bluespa184.info/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -2144,6 +2102,20 @@
       "detailLoaded": true
     },
     {
+      "name": "濡れ濡れ魔女",
+      "station": "難波駅東出口",
+      "hours": "11:00～翌 02:00",
+      "phone": "080-2469-9935",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/56999bc0-bbbb-42cc-a4d2-0841ea424ce4/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "https://www.nurenuremajyo184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
       "name": "美人SPA",
       "station": "日本橋駅7番出口",
       "hours": "11:00～翌 05:00",
@@ -2154,6 +2126,34 @@
       "longitude": "",
       "note": "日本橋駅7番出口",
       "officialUrl": "https://www.bijinspaniho184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "恋人デートエステ",
+      "station": "大国町駅4番出口",
+      "hours": "11:00～LAST",
+      "phone": "070-3603-4418",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/99675ace-7cca-44eb-81ef-1b4c4348d298/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "大国町駅4番出口徒歩1分",
+      "officialUrl": "https://www.koibitodetodaiko184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "BlueSpa（ブルースパ）",
+      "station": "日本橋駅2番出口",
+      "hours": "14:00～LAST",
+      "phone": "090-3711-1117",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "日本橋駅2番出口徒歩2分",
+      "officialUrl": "https://www.bluespa184.info/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -2186,34 +2186,6 @@
       "detailLoaded": true
     },
     {
-      "name": "サパ",
-      "station": "なんば駅14番口",
-      "hours": "11:00～翌 02:00",
-      "phone": "06-6214-2468",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/d1fdcac8-ba33-4987-bb47-7d2a9e9ca877/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "なんば駅14番口",
-      "officialUrl": "https://www.kansai-es.com/sapa/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "桜色リフレ（さくらいろリフレ）",
-      "station": "動物園前駅9番",
-      "hours": "11:00～LAST",
-      "phone": "080-1271-3083",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/5b69173f-4e0f-4e01-9182-45b6ef452f54/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "動物園前駅9番徒歩5分",
-      "officialUrl": "http://yinghua.sh-hahagfd.tokyo/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "美獣（びじゅう）",
       "station": "日本橋駅2番出口",
       "hours": "10:00～22:00",
@@ -2224,20 +2196,6 @@
       "longitude": "",
       "note": "日本橋駅2番出口",
       "officialUrl": "https://shop2.es-johokan.com/biju/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "ハーモニー～harmony～",
-      "station": "なんば駅31番出口",
-      "hours": "12:00～LAST",
-      "phone": "090-1607-8739",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/a74e310a-96fe-45d0-8783-fa4a4deb67c5/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "なんば駅31番出口徒歩1分",
-      "officialUrl": "https://shop2.es-johokan.com/harmony-n/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -2266,6 +2224,62 @@
       "longitude": "",
       "note": "日本橋駅8番出口",
       "officialUrl": "https://www.purinpurin184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "ミナミ",
+      "station": "日本橋駅5番出口",
+      "hours": "12:00～LAST",
+      "phone": "080-9609-5066",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/bf6208e4-d799-4797-a5fd-179c6ceb0b46/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "日本橋駅5番出口徒歩2分",
+      "officialUrl": "http://minamimassage.loveyaku.com/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "サパ",
+      "station": "なんば駅14番口",
+      "hours": "11:00～翌 02:00",
+      "phone": "06-6214-2468",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/d1fdcac8-ba33-4987-bb47-7d2a9e9ca877/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "なんば駅14番口",
+      "officialUrl": "https://www.kansai-es.com/sapa/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "桜色リフレ（さくらいろリフレ）",
+      "station": "動物園前駅9番",
+      "hours": "11:00～LAST",
+      "phone": "080-1271-3083",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/5b69173f-4e0f-4e01-9182-45b6ef452f54/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "動物園前駅9番徒歩5分",
+      "officialUrl": "http://yinghua.sh-hahagfd.tokyo/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "ハーモニー～harmony～",
+      "station": "なんば駅31番出口",
+      "hours": "12:00～LAST",
+      "phone": "090-1607-8739",
+      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/a74e310a-96fe-45d0-8783-fa4a4deb67c5/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "なんば駅31番出口徒歩1分",
+      "officialUrl": "https://shop2.es-johokan.com/harmony-n/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -2340,20 +2354,6 @@
       "detailLoaded": true
     },
     {
-      "name": "ミナミ",
-      "station": "日本橋駅5番出口",
-      "hours": "12:00～LAST",
-      "phone": "080-9609-5066",
-      "listingUrl": "https://www.esthe-ranking.jp/osakaminami/shop-detail/bf6208e4-d799-4797-a5fd-179c6ceb0b46/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "日本橋駅5番出口徒歩2分",
-      "officialUrl": "http://minamimassage.loveyaku.com/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "艶女美人（えんじょびじん）",
       "station": "難波駅5番出口",
       "hours": "12:00～LAST",
@@ -2399,28 +2399,6 @@
           "latitude": "",
           "longitude": "",
           "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "Come on（カモン）",
-      "station": "谷町九丁目駅1番出口",
-      "hours": "12:00～翌 03:00",
-      "phone": "080-4288-9081",
-      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/",
-      "address": "34.666611053440384, 135.51244446087554",
-      "latitude": "34.666611053440384",
-      "longitude": "135.51244446087554",
-      "note": "谷町九丁目駅1番出口",
-      "officialUrl": "https://www.comon184.info/",
-      "roomLocations": [
-        {
-          "label": "谷町九丁目駅1番出口",
-          "address": "大阪府大阪市天王寺区生玉町11-29",
-          "latitude": "34.666611053440384",
-          "longitude": "135.51244446087554",
-          "note": "アクセス欄に緯度経度と住所あり"
         }
       ],
       "detailLoaded": true
@@ -2491,6 +2469,72 @@
       "detailLoaded": true
     },
     {
+      "name": "Come on（カモン）",
+      "station": "谷町九丁目駅1番出口",
+      "hours": "12:00～翌 03:00",
+      "phone": "080-4288-9081",
+      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/",
+      "address": "34.666611053440384, 135.51244446087554",
+      "latitude": "34.666611053440384",
+      "longitude": "135.51244446087554",
+      "note": "谷町九丁目駅1番出口",
+      "officialUrl": "https://www.comon184.info/",
+      "roomLocations": [
+        {
+          "label": "谷町九丁目駅1番出口",
+          "address": "大阪府大阪市天王寺区生玉町11-29",
+          "latitude": "34.666611053440384",
+          "longitude": "135.51244446087554",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "ピクシー",
+      "station": "鶴橋駅西口",
+      "hours": "11:00～翌 02:00",
+      "phone": "050-1785-4434",
+      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/9c1494e8-41a5-43a1-b30f-47a870f829b7/",
+      "address": "34.66358012038444, 135.5294940512635",
+      "latitude": "34.66358012038444",
+      "longitude": "135.5294940512635",
+      "note": "アクセス欄に緯度経度と住所あり",
+      "officialUrl": "https://domino-pikushi.navi.mn/",
+      "roomLocations": [
+        {
+          "label": "鶴橋駅西口",
+          "address": "「大阪市天王寺区東上町 7-3 U-ro鶴橋駅前」に着いたらお電話ください。",
+          "latitude": "34.66358012038444",
+          "longitude": "135.5294940512635",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "美姬",
+      "station": "玉造駅3番出口",
+      "hours": "12:00～24:30",
+      "phone": "090-3194-6436",
+      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/d6e9ca94-24c3-43b2-a6a8-425e4f044652/",
+      "address": "大阪府大阪市中央区玉造１丁目６−２４",
+      "latitude": "",
+      "longitude": "",
+      "note": "玉造駅3番出口徒歩1分",
+      "officialUrl": "https://bihime-tmtskr.iest.in/",
+      "roomLocations": [
+        {
+          "label": "玉造駅3番出口",
+          "address": "大阪府大阪市中央区玉造１丁目６−２４",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "Lumina Spa",
       "station": "鶴橋駅・天王寺駅",
       "hours": "12:00～翌 02:00",
@@ -2542,50 +2586,6 @@
       "detailLoaded": true
     },
     {
-      "name": "雪灯（ゆきともし）",
-      "station": "松虫駅",
-      "hours": "11:00～翌 03:00",
-      "phone": "070-9235-3674",
-      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/aa5d8df8-f8f8-49e8-9a13-58c41bca3360/",
-      "address": "34.63684683686725, 135.5100494370579",
-      "latitude": "34.63684683686725",
-      "longitude": "135.5100494370579",
-      "note": "地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://yukitomosho.xin-huk.online/",
-      "roomLocations": [
-        {
-          "label": "松虫駅",
-          "address": "",
-          "latitude": "34.63684683686725",
-          "longitude": "135.5100494370579",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "美姬",
-      "station": "玉造駅3番出口",
-      "hours": "12:00～24:30",
-      "phone": "090-3194-6436",
-      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/d6e9ca94-24c3-43b2-a6a8-425e4f044652/",
-      "address": "大阪府大阪市中央区玉造１丁目６−２４",
-      "latitude": "",
-      "longitude": "",
-      "note": "玉造駅3番出口徒歩1分",
-      "officialUrl": "https://bihime-tmtskr.iest.in/",
-      "roomLocations": [
-        {
-          "label": "玉造駅3番出口",
-          "address": "大阪府大阪市中央区玉造１丁目６−２４",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "頑張ろYes",
       "station": "天王寺駅",
       "hours": "12:00～翌 01:00",
@@ -2608,23 +2608,23 @@
       "detailLoaded": true
     },
     {
-      "name": "ピクシー",
-      "station": "鶴橋駅西口",
-      "hours": "11:00～翌 02:00",
-      "phone": "050-1785-4434",
-      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/9c1494e8-41a5-43a1-b30f-47a870f829b7/",
-      "address": "34.66358012038444, 135.5294940512635",
-      "latitude": "34.66358012038444",
-      "longitude": "135.5294940512635",
-      "note": "アクセス欄に緯度経度と住所あり",
-      "officialUrl": "https://domino-pikushi.navi.mn/",
+      "name": "雪灯（ゆきともし）",
+      "station": "松虫駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "070-9235-3674",
+      "listingUrl": "https://www.esthe-ranking.jp/tanikyu/shop-detail/aa5d8df8-f8f8-49e8-9a13-58c41bca3360/",
+      "address": "34.63684683686725, 135.5100494370579",
+      "latitude": "34.63684683686725",
+      "longitude": "135.5100494370579",
+      "note": "地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://yukitomosho.xin-huk.online/",
       "roomLocations": [
         {
-          "label": "鶴橋駅西口",
-          "address": "「大阪市天王寺区東上町 7-3 U-ro鶴橋駅前」に着いたらお電話ください。",
-          "latitude": "34.66358012038444",
-          "longitude": "135.5294940512635",
-          "note": "アクセス欄に緯度経度と住所あり"
+          "label": "松虫駅",
+          "address": "",
+          "latitude": "34.63684683686725",
+          "longitude": "135.5100494370579",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
         }
       ],
       "detailLoaded": true
@@ -2780,23 +2780,23 @@
       "detailLoaded": true
     },
     {
-      "name": "未來",
-      "station": "河内天美駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "080-6268-5858",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/3fa64377-b707-4667-824f-9849864f41f8/",
-      "address": "河内天美駅",
+      "name": "バブル・Honey",
+      "station": "布施駅",
+      "hours": "12:00～翌 02:00",
+      "phone": "070-5342-6777",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/55e31b20-28b1-45d2-81c3-c2689daed454/",
+      "address": "大阪府東大阪市足代新町10-14",
       "latitude": "",
       "longitude": "",
-      "note": "河内天美駅に着きましたらお電話ください。",
-      "officialUrl": "http://weilai.sh-buetfery.tokyo/",
+      "note": "地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://princess-kaguya.nak-esute.asia/",
       "roomLocations": [
         {
-          "label": "河内天美駅",
-          "address": "",
+          "label": "布施駅",
+          "address": "大阪府東大阪市足代新町10-14",
           "latitude": "",
           "longitude": "",
-          "note": "河内天美駅に着きましたらお電話ください。"
+          "note": "地図の位置に着きましたら、ご連絡ください。"
         }
       ],
       "detailLoaded": true
@@ -2852,6 +2852,225 @@
       "detailLoaded": true
     },
     {
+      "name": "鑫（しん）",
+      "station": "布施駅",
+      "hours": "11:00～翌 01:00",
+      "phone": "080-4393-8808",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/ff0c1203-d6be-421d-a250-42741b1777fa/",
+      "address": "34.662272, 135.563495",
+      "latitude": "34.662272",
+      "longitude": "135.563495",
+      "note": "布施駅から徒歩3分！クーポン有り♪心身共に潤うような充実した癒しをご提供いたします☆極上の美女セラピストたちによる癒しなら、リピートしたくなること間違いなし！",
+      "officialUrl": "http://source.sh-dsw.tokyo/",
+      "roomLocations": [
+        {
+          "label": "布施駅",
+          "address": "",
+          "latitude": "34.662272",
+          "longitude": "135.563495",
+          "note": "駐車場 お近くのコインパーキングをご利用下さい。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "花海",
+      "station": "布施駅",
+      "hours": "10:00～LAST",
+      "phone": "080-8491-9216",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/b1c76a38-fc39-430b-9088-16e929ccb6fc/",
+      "address": "34.66027964257666, 135.56259936045802",
+      "latitude": "34.66027964257666",
+      "longitude": "135.56259936045802",
+      "note": "布施駅徒歩5分",
+      "officialUrl": "http://flower.sh-hahagfd.tokyo/",
+      "roomLocations": [
+        {
+          "label": "布施駅",
+          "address": "",
+          "latitude": "34.66027964257666",
+          "longitude": "135.56259936045802",
+          "note": "アクセス欄は緯度経度のみ"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "未來",
+      "station": "河内天美駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "080-6268-5858",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/3fa64377-b707-4667-824f-9849864f41f8/",
+      "address": "河内天美駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "河内天美駅に着きましたらお電話ください。",
+      "officialUrl": "http://weilai.sh-buetfery.tokyo/",
+      "roomLocations": [
+        {
+          "label": "河内天美駅",
+          "address": "",
+          "latitude": "",
+          "longitude": "",
+          "note": "河内天美駅に着きましたらお電話ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "ミラージュ",
+      "station": "布施駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "090-8911-5786",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/6589718b-868e-4e81-a065-2cda21f55a31/",
+      "address": "34.66533903299021, 135.56034313829724",
+      "latitude": "34.66533903299021",
+      "longitude": "135.56034313829724",
+      "note": "アクセス欄に緯度経度と住所あり",
+      "officialUrl": "https://shop2.es-johokan.com/mirage-n/",
+      "roomLocations": [
+        {
+          "label": "布施駅",
+          "address": "東大阪市足代新町10-12 でお電話を",
+          "latitude": "34.66533903299021",
+          "longitude": "135.56034313829724",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "秋桜（Fall cherry tree）",
+      "station": "近鉄八尾駅西出口",
+      "hours": "12:00～翌 01:00",
+      "phone": "070-1807-1888",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/5e557136-a1e6-4fab-a66f-1759b91a6473/",
+      "address": "大阪府八尾市本町7-11-10",
+      "latitude": "",
+      "longitude": "",
+      "note": "近鉄八尾駅西出口徒歩2分",
+      "officialUrl": "https://fall-cherry-tree-yao.jimdofree.com/",
+      "roomLocations": [
+        {
+          "label": "近鉄八尾駅西出口",
+          "address": "大阪府八尾市本町7-11-10",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "Organicスパ",
+      "station": "長田駅",
+      "hours": "10:00～翌 02:00",
+      "phone": "070-9508-4350",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/cd4c1907-7407-4674-8ee8-04576d309d43/",
+      "address": "長田駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "大阪府東大阪市長田中2-21-2，地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://organic.xhh-tokyo.vip/",
+      "roomLocations": [
+        {
+          "label": "長田駅",
+          "address": "大阪府東大阪市長田中2-21-2，地図の位置に着きましたら、ご連絡ください。",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "癒しノ天使",
+      "station": "近鉄八尾駅西口",
+      "hours": "12:00～翌 01:00",
+      "phone": "080-9604-9988",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/2564bb53-4bc9-434c-b21d-25178eb05a47/",
+      "address": "大阪府八尾市北本町２丁目４−２",
+      "latitude": "",
+      "longitude": "",
+      "note": "近鉄八尾駅西口徒歩1分",
+      "officialUrl": "https://iyashitenshi.iest.in/",
+      "roomLocations": [
+        {
+          "label": "近鉄八尾駅西口",
+          "address": "大阪府八尾市北本町２丁目４−２",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "美女桜",
+      "station": "近鉄八尾駅・藤井寺駅・長田駅・高井田駅",
+      "hours": "12:00～翌 02:00",
+      "phone": "080-9458-7817",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/40b91fa0-3e0d-455c-b07a-ecad2a93642f/",
+      "address": "大阪府八尾市光町２丁目６０",
+      "latitude": "",
+      "longitude": "",
+      "note": "地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://beautiful-cherry-blossoms.oka888.space/",
+      "roomLocations": [
+        {
+          "label": "近鉄八尾駅",
+          "address": "大阪府八尾市光町２丁目６０",
+          "latitude": "",
+          "longitude": "",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        },
+        {
+          "label": "藤井寺駅",
+          "address": "",
+          "latitude": "34.572956130501844",
+          "longitude": "135.5964124958657",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        },
+        {
+          "label": "長田駅",
+          "address": "",
+          "latitude": "34.67842834015622",
+          "longitude": "135.59285435889612",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        },
+        {
+          "label": "高井田駅",
+          "address": "",
+          "latitude": "34.67847833710744",
+          "longitude": "135.5694123151307",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "水仙",
+      "station": "近鉄八尾駅",
+      "hours": "12:00～翌 02:00",
+      "phone": "090-5004-8703",
+      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/581f9873-47f7-40db-963a-a4ebfb3fcc48/",
+      "address": "大阪府八尾市本町５丁目４−１",
+      "latitude": "",
+      "longitude": "",
+      "note": "シティ八尾に着きましたらお電話ください。",
+      "officialUrl": "http://sh-shuixian.mloppdhy.tokyo/",
+      "roomLocations": [
+        {
+          "label": "近鉄八尾駅",
+          "address": "大阪府八尾市本町５丁目４−１",
+          "latitude": "",
+          "longitude": "",
+          "note": "シティ八尾に着きましたらお電話ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "愛の天使",
       "station": "長田駅1番出口",
       "hours": "11:00～翌 02:00",
@@ -2869,28 +3088,6 @@
           "latitude": "34.67821558949372",
           "longitude": "135.59093136816765",
           "note": "長田駅に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "バブル・Honey",
-      "station": "布施駅",
-      "hours": "12:00～翌 02:00",
-      "phone": "070-5342-6777",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/55e31b20-28b1-45d2-81c3-c2689daed454/",
-      "address": "大阪府東大阪市足代新町10-14",
-      "latitude": "",
-      "longitude": "",
-      "note": "地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://princess-kaguya.nak-esute.asia/",
-      "roomLocations": [
-        {
-          "label": "布施駅",
-          "address": "大阪府東大阪市足代新町10-14",
-          "latitude": "",
-          "longitude": "",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
         }
       ],
       "detailLoaded": true
@@ -2953,159 +3150,6 @@
       "detailLoaded": true
     },
     {
-      "name": "秋桜（Fall cherry tree）",
-      "station": "近鉄八尾駅西出口",
-      "hours": "12:00～翌 01:00",
-      "phone": "070-1807-1888",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/5e557136-a1e6-4fab-a66f-1759b91a6473/",
-      "address": "大阪府八尾市本町7-11-10",
-      "latitude": "",
-      "longitude": "",
-      "note": "近鉄八尾駅西出口徒歩2分",
-      "officialUrl": "https://fall-cherry-tree-yao.jimdofree.com/",
-      "roomLocations": [
-        {
-          "label": "近鉄八尾駅西出口",
-          "address": "大阪府八尾市本町7-11-10",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "美女桜",
-      "station": "近鉄八尾駅・藤井寺駅・長田駅・高井田駅",
-      "hours": "12:00～翌 02:00",
-      "phone": "080-9458-7817",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/40b91fa0-3e0d-455c-b07a-ecad2a93642f/",
-      "address": "大阪府八尾市光町２丁目６０",
-      "latitude": "",
-      "longitude": "",
-      "note": "地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://beautiful-cherry-blossoms.oka888.space/",
-      "roomLocations": [
-        {
-          "label": "近鉄八尾駅",
-          "address": "大阪府八尾市光町２丁目６０",
-          "latitude": "",
-          "longitude": "",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        },
-        {
-          "label": "藤井寺駅",
-          "address": "",
-          "latitude": "34.572956130501844",
-          "longitude": "135.5964124958657",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        },
-        {
-          "label": "長田駅",
-          "address": "",
-          "latitude": "34.67842834015622",
-          "longitude": "135.59285435889612",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        },
-        {
-          "label": "高井田駅",
-          "address": "",
-          "latitude": "34.67847833710744",
-          "longitude": "135.5694123151307",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "鑫（しん）",
-      "station": "布施駅",
-      "hours": "11:00～翌 01:00",
-      "phone": "080-4393-8808",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/ff0c1203-d6be-421d-a250-42741b1777fa/",
-      "address": "34.662272, 135.563495",
-      "latitude": "34.662272",
-      "longitude": "135.563495",
-      "note": "布施駅から徒歩3分！クーポン有り♪心身共に潤うような充実した癒しをご提供いたします☆極上の美女セラピストたちによる癒しなら、リピートしたくなること間違いなし！",
-      "officialUrl": "http://source.sh-dsw.tokyo/",
-      "roomLocations": [
-        {
-          "label": "布施駅",
-          "address": "",
-          "latitude": "34.662272",
-          "longitude": "135.563495",
-          "note": "駐車場 お近くのコインパーキングをご利用下さい。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "花海",
-      "station": "布施駅",
-      "hours": "10:00～LAST",
-      "phone": "080-8491-9216",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/b1c76a38-fc39-430b-9088-16e929ccb6fc/",
-      "address": "34.66027964257666, 135.56259936045802",
-      "latitude": "34.66027964257666",
-      "longitude": "135.56259936045802",
-      "note": "布施駅徒歩5分",
-      "officialUrl": "http://flower.sh-hahagfd.tokyo/",
-      "roomLocations": [
-        {
-          "label": "布施駅",
-          "address": "",
-          "latitude": "34.66027964257666",
-          "longitude": "135.56259936045802",
-          "note": "アクセス欄は緯度経度のみ"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "ミラージュ",
-      "station": "布施駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "090-8911-5786",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/6589718b-868e-4e81-a065-2cda21f55a31/",
-      "address": "34.66533903299021, 135.56034313829724",
-      "latitude": "34.66533903299021",
-      "longitude": "135.56034313829724",
-      "note": "アクセス欄に緯度経度と住所あり",
-      "officialUrl": "https://shop2.es-johokan.com/mirage-n/",
-      "roomLocations": [
-        {
-          "label": "布施駅",
-          "address": "東大阪市足代新町10-12 でお電話を",
-          "latitude": "34.66533903299021",
-          "longitude": "135.56034313829724",
-          "note": "アクセス欄に緯度経度と住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "癒しノ天使",
-      "station": "近鉄八尾駅西口",
-      "hours": "12:00～翌 01:00",
-      "phone": "080-9604-9988",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/2564bb53-4bc9-434c-b21d-25178eb05a47/",
-      "address": "大阪府八尾市北本町２丁目４−２",
-      "latitude": "",
-      "longitude": "",
-      "note": "近鉄八尾駅西口徒歩1分",
-      "officialUrl": "https://iyashitenshi.iest.in/",
-      "roomLocations": [
-        {
-          "label": "近鉄八尾駅西口",
-          "address": "大阪府八尾市北本町２丁目４−２",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "蜜糖女孩",
       "station": "近鉄八尾駅・布施駅・長田駅・吉田駅・高井田駅",
       "hours": "11:00～翌 02:00",
@@ -3151,50 +3195,6 @@
           "latitude": "",
           "longitude": "",
           "note": ""
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "水仙",
-      "station": "近鉄八尾駅",
-      "hours": "12:00～翌 02:00",
-      "phone": "090-5004-8703",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/581f9873-47f7-40db-963a-a4ebfb3fcc48/",
-      "address": "大阪府八尾市本町５丁目４−１",
-      "latitude": "",
-      "longitude": "",
-      "note": "シティ八尾に着きましたらお電話ください。",
-      "officialUrl": "http://sh-shuixian.mloppdhy.tokyo/",
-      "roomLocations": [
-        {
-          "label": "近鉄八尾駅",
-          "address": "大阪府八尾市本町５丁目４−１",
-          "latitude": "",
-          "longitude": "",
-          "note": "シティ八尾に着きましたらお電話ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "Organicスパ",
-      "station": "長田駅",
-      "hours": "10:00～翌 02:00",
-      "phone": "070-9508-4350",
-      "listingUrl": "https://www.esthe-ranking.jp/higashiosaka/shop-detail/cd4c1907-7407-4674-8ee8-04576d309d43/",
-      "address": "長田駅",
-      "latitude": "",
-      "longitude": "",
-      "note": "大阪府東大阪市長田中2-21-2，地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://organic.xhh-tokyo.vip/",
-      "roomLocations": [
-        {
-          "label": "長田駅",
-          "address": "大阪府東大阪市長田中2-21-2，地図の位置に着きましたら、ご連絡ください。",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -3426,6 +3426,28 @@
       "detailLoaded": true
     },
     {
+      "name": "ハッピールーム",
+      "station": "京橋駅1番出口",
+      "hours": "11:30～翌 01:00",
+      "phone": "070-9121-3982",
+      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/9101047c-f867-4a96-b00a-bcb940fc9af8/",
+      "address": "34.696834200647565, 135.52861124056523",
+      "latitude": "34.696834200647565",
+      "longitude": "135.52861124056523",
+      "note": "京橋駅1番出口",
+      "officialUrl": "https://www.happy184.info/",
+      "roomLocations": [
+        {
+          "label": "京橋駅1番出口",
+          "address": "大阪府大阪市都島区東野田町1丁目13-3から電話ください",
+          "latitude": "34.696834200647565",
+          "longitude": "135.52861124056523",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "極嬢",
       "station": "京橋駅・土居駅・枚方市駅",
       "hours": "12:00～翌 02:00",
@@ -3457,28 +3479,6 @@
           "latitude": "34.813395006453256",
           "longitude": "135.64832945012222",
           "note": "地図の位置に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "ハッピールーム",
-      "station": "京橋駅1番出口",
-      "hours": "11:30～翌 01:00",
-      "phone": "070-9121-3982",
-      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/9101047c-f867-4a96-b00a-bcb940fc9af8/",
-      "address": "34.696834200647565, 135.52861124056523",
-      "latitude": "34.696834200647565",
-      "longitude": "135.52861124056523",
-      "note": "京橋駅1番出口",
-      "officialUrl": "https://www.happy184.info/",
-      "roomLocations": [
-        {
-          "label": "京橋駅1番出口",
-          "address": "大阪府大阪市都島区東野田町1丁目13-3から電話ください",
-          "latitude": "34.696834200647565",
-          "longitude": "135.52861124056523",
-          "note": "アクセス欄に緯度経度と住所あり"
         }
       ],
       "detailLoaded": true
@@ -3541,6 +3541,28 @@
       "detailLoaded": true
     },
     {
+      "name": "可愛い恋人",
+      "station": "守口市駅",
+      "hours": "12:00～翌 01:00",
+      "phone": "090-2595-7999",
+      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/f622f9c5-1c15-4553-a41a-09961d1df2a6/",
+      "address": "守口市駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "守口市駅に着きましたらお電話ください。",
+      "officialUrl": "http://sh-lianren.wrjd23.tokyo/",
+      "roomLocations": [
+        {
+          "label": "守口市駅",
+          "address": "守口市駅",
+          "latitude": "",
+          "longitude": "",
+          "note": "守口市駅に着きましたらお電話ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "ぬるぬるパニック",
       "station": "京橋駅",
       "hours": "11:00～翌 02:00",
@@ -3558,28 +3580,6 @@
           "latitude": "",
           "longitude": "",
           "note": "京橋駅に着きましたらお電話ください。 駐車場あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "萌え萌え猫娘",
-      "station": "京橋駅",
-      "hours": "12:00～翌 02:30",
-      "phone": "070-9508-8350",
-      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/db30bf1a-cec3-4a67-a866-03a4c6ce5dea/",
-      "address": "34.69781678083622, 135.5326117374309",
-      "latitude": "34.69781678083622",
-      "longitude": "135.5326117374309",
-      "note": "アクセス欄に緯度経度と住所あり",
-      "officialUrl": "http://hduasd.nfh888.space/",
-      "roomLocations": [
-        {
-          "label": "京橋駅",
-          "address": "大阪府大阪市都島区東野田町２丁目４−１４から電話ください",
-          "latitude": "34.69781678083622",
-          "longitude": "135.5326117374309",
-          "note": "アクセス欄に緯度経度と住所あり"
         }
       ],
       "detailLoaded": true
@@ -3607,23 +3607,23 @@
       "detailLoaded": true
     },
     {
-      "name": "可愛い恋人",
-      "station": "守口市駅",
-      "hours": "12:00～翌 01:00",
-      "phone": "090-2595-7999",
-      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/f622f9c5-1c15-4553-a41a-09961d1df2a6/",
-      "address": "守口市駅",
-      "latitude": "",
-      "longitude": "",
-      "note": "守口市駅に着きましたらお電話ください。",
-      "officialUrl": "http://sh-lianren.wrjd23.tokyo/",
+      "name": "萌え萌え猫娘",
+      "station": "京橋駅",
+      "hours": "12:00～翌 02:30",
+      "phone": "070-9508-8350",
+      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/db30bf1a-cec3-4a67-a866-03a4c6ce5dea/",
+      "address": "34.69781678083622, 135.5326117374309",
+      "latitude": "34.69781678083622",
+      "longitude": "135.5326117374309",
+      "note": "アクセス欄に緯度経度と住所あり",
+      "officialUrl": "http://hduasd.nfh888.space/",
       "roomLocations": [
         {
-          "label": "守口市駅",
-          "address": "守口市駅",
-          "latitude": "",
-          "longitude": "",
-          "note": "守口市駅に着きましたらお電話ください。"
+          "label": "京橋駅",
+          "address": "大阪府大阪市都島区東野田町２丁目４−１４から電話ください",
+          "latitude": "34.69781678083622",
+          "longitude": "135.5326117374309",
+          "note": "アクセス欄に緯度経度と住所あり"
         }
       ],
       "detailLoaded": true
@@ -3686,6 +3686,28 @@
       "detailLoaded": true
     },
     {
+      "name": "いちご",
+      "station": "京橋駅北口",
+      "hours": "11:00～翌 01:00",
+      "phone": "090-9878-5823",
+      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/260ee220-684b-41bc-b62d-d8754a5872b6/",
+      "address": "34.699971349012024, 135.53427953124722",
+      "latitude": "34.699971349012024",
+      "longitude": "135.53427953124722",
+      "note": "上記の案内マップでの地図の位置加納内科に着きましたら、お電話ください。当店のスタッフがご案内させて頂きます。",
+      "officialUrl": "http://xn--ick8ab4c9gme.xyz/",
+      "roomLocations": [
+        {
+          "label": "京橋駅北口",
+          "address": "大阪府大阪市都島区東野田町5丁目7-12",
+          "latitude": "34.699971349012024",
+          "longitude": "135.53427953124722",
+          "note": "上記の案内マップでの地図の位置加納内科に着きましたら、お電話ください。当店のスタッフがご案内させて頂きます。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "COCORO",
       "station": "土居駅・大日駅・守口市駅・寝屋川市駅・枚方市駅・京橋駅",
       "hours": "11:00～翌 02:00",
@@ -3738,28 +3760,6 @@
           "latitude": "34.69709884709932",
           "longitude": "135.53236532207248",
           "note": "アクセス欄は緯度経度のみ"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "いちご",
-      "station": "京橋駅北口",
-      "hours": "11:00～翌 01:00",
-      "phone": "090-9878-5823",
-      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/260ee220-684b-41bc-b62d-d8754a5872b6/",
-      "address": "34.699971349012024, 135.53427953124722",
-      "latitude": "34.699971349012024",
-      "longitude": "135.53427953124722",
-      "note": "上記の案内マップでの地図の位置加納内科に着きましたら、お電話ください。当店のスタッフがご案内させて頂きます。",
-      "officialUrl": "http://xn--ick8ab4c9gme.xyz/",
-      "roomLocations": [
-        {
-          "label": "京橋駅北口",
-          "address": "大阪府大阪市都島区東野田町5丁目7-12",
-          "latitude": "34.699971349012024",
-          "longitude": "135.53427953124722",
-          "note": "上記の案内マップでの地図の位置加納内科に着きましたら、お電話ください。当店のスタッフがご案内させて頂きます。"
         }
       ],
       "detailLoaded": true
@@ -3964,20 +3964,6 @@
       "detailLoaded": true
     },
     {
-      "name": "ぬるぬるキャット",
-      "station": "京橋駅",
-      "hours": "11:00～翌 03:00",
-      "phone": "080-6902-0431",
-      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/1f6feec2-a7ff-42df-929b-87062494060f/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "京橋駅徒歩3分",
-      "officialUrl": "http://cat.sh-dlq1.tokyo/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "フェニックス",
       "station": "緑橋駅4番出口",
       "hours": "12:00～23:00",
@@ -4002,6 +3988,20 @@
       "longitude": "",
       "note": "守口市駅徒歩5分",
       "officialUrl": "https://milk-p.relaxjp.com/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "ぬるぬるキャット",
+      "station": "京橋駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "080-6902-0431",
+      "listingUrl": "https://www.esthe-ranking.jp/kyobashi/shop-detail/1f6feec2-a7ff-42df-929b-87062494060f/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "京橋駅徒歩3分",
+      "officialUrl": "http://cat.sh-dlq1.tokyo/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -4318,20 +4318,20 @@
       "detailLoaded": true
     },
     {
-      "name": "Iris（アイリス）",
+      "name": "月の光",
       "station": "西中島南方駅1番出口",
-      "hours": "12:00～LAST",
-      "phone": "06-6309-6050",
-      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/",
-      "address": "大阪府大阪市淀川区西中島3丁目14-17 サンワビル5階",
+      "hours": "12:00～翌 05:00",
+      "phone": "070-5434-4645",
+      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/96d9215d-99be-44a2-8b93-1d66743cbd23/",
+      "address": "大阪府大阪市淀川区西中島5丁目12-8",
       "latitude": "",
       "longitude": "",
-      "note": "西中島に新オープン・韓国式マッサージエステ・アイリス は、新大阪も近くのエリア高級個室メンズエステ。韓国式あかすり、蒸しタオルマッサージをきれいで優しい韓国女性が存分に癒してくれ、全国からの出張族にも大人気のお店です。",
-      "officialUrl": "http://www.iris184.info/",
+      "note": "西中島南方駅1番出口",
+      "officialUrl": "https://www.tukinohika184.info/",
       "roomLocations": [
         {
           "label": "西中島南方駅1番出口",
-          "address": "大阪府大阪市淀川区西中島3丁目14-17 サンワビル5階",
+          "address": "大阪府大阪市淀川区西中島5丁目12-8",
           "latitude": "",
           "longitude": "",
           "note": "アクセス欄に住所あり"
@@ -4362,20 +4362,20 @@
       "detailLoaded": true
     },
     {
-      "name": "月の光",
+      "name": "Iris（アイリス）",
       "station": "西中島南方駅1番出口",
-      "hours": "12:00～翌 05:00",
-      "phone": "070-5434-4645",
-      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/96d9215d-99be-44a2-8b93-1d66743cbd23/",
-      "address": "大阪府大阪市淀川区西中島5丁目12-8",
+      "hours": "12:00～LAST",
+      "phone": "06-6309-6050",
+      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/",
+      "address": "大阪府大阪市淀川区西中島3丁目14-17 サンワビル5階",
       "latitude": "",
       "longitude": "",
-      "note": "西中島南方駅1番出口",
-      "officialUrl": "https://www.tukinohika184.info/",
+      "note": "西中島に新オープン・韓国式マッサージエステ・アイリス は、新大阪も近くのエリア高級個室メンズエステ。韓国式あかすり、蒸しタオルマッサージをきれいで優しい韓国女性が存分に癒してくれ、全国からの出張族にも大人気のお店です。",
+      "officialUrl": "http://www.iris184.info/",
       "roomLocations": [
         {
           "label": "西中島南方駅1番出口",
-          "address": "大阪府大阪市淀川区西中島5丁目12-8",
+          "address": "大阪府大阪市淀川区西中島3丁目14-17 サンワビル5階",
           "latitude": "",
           "longitude": "",
           "note": "アクセス欄に住所あり"
@@ -4560,28 +4560,6 @@
       "detailLoaded": true
     },
     {
-      "name": "やわらぎの手",
-      "station": "新大阪駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "050-1726-8580",
-      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/e3db7911-c8fc-4717-af63-5f711c5a7c9c/",
-      "address": "新大阪駅",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "http://xianding.sh-151.anjuroyo.site/",
-      "roomLocations": [
-        {
-          "label": "新大阪駅",
-          "address": "",
-          "latitude": "",
-          "longitude": "",
-          "note": ""
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "Sweet Kiss",
       "station": "新大阪駅・南方駅・淡路駅",
       "hours": "12:00～翌 02:00",
@@ -4613,6 +4591,28 @@
           "latitude": "34.74059428898335",
           "longitude": "135.5192199367867",
           "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "やわらぎの手",
+      "station": "新大阪駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "050-1726-8580",
+      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/e3db7911-c8fc-4717-af63-5f711c5a7c9c/",
+      "address": "新大阪駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "http://xianding.sh-151.anjuroyo.site/",
+      "roomLocations": [
+        {
+          "label": "新大阪駅",
+          "address": "",
+          "latitude": "",
+          "longitude": "",
+          "note": ""
         }
       ],
       "detailLoaded": true
@@ -4771,20 +4771,6 @@
       "detailLoaded": true
     },
     {
-      "name": "秘密彼女",
-      "station": "新大阪駅",
-      "hours": "12:00～翌 03:00",
-      "phone": "090-4472-6014",
-      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "新大阪駅徒歩4分",
-      "officialUrl": "http://kiss.sh-tr.tokyo/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "stella（ステラ）",
       "station": "西中島南方駅1番出口",
       "hours": "11:00～LAST",
@@ -4795,6 +4781,20 @@
       "longitude": "",
       "note": "西中島南方駅1番出口",
       "officialUrl": "https://www.ningy184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "YOLU SPA",
+      "station": "新大阪駅",
+      "hours": "12:00～LAST",
+      "phone": "080-1380-5024",
+      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c32fa6a7-af09-457b-aea4-220e5f1a8b65/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "新大阪駅徒歩5分",
+      "officialUrl": "https://yoluspa.estheya.com/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -4827,6 +4827,20 @@
       "detailLoaded": true
     },
     {
+      "name": "秘密彼女",
+      "station": "新大阪駅",
+      "hours": "12:00～翌 03:00",
+      "phone": "090-4472-6014",
+      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "新大阪駅徒歩4分",
+      "officialUrl": "http://kiss.sh-tr.tokyo/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
       "name": "タイ古式マッサージ アノナ",
       "station": "西中島南方駅1番出口",
       "hours": "12:00～翌 02:00",
@@ -4851,20 +4865,6 @@
       "longitude": "",
       "note": "西中島南方駅1番出口",
       "officialUrl": "https://www.rirama184.info/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "YOLU SPA",
-      "station": "新大阪駅",
-      "hours": "12:00～LAST",
-      "phone": "080-1380-5024",
-      "listingUrl": "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c32fa6a7-af09-457b-aea4-220e5f1a8b65/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "新大阪駅徒歩5分",
-      "officialUrl": "https://yoluspa.estheya.com/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -5157,28 +5157,6 @@
       "detailLoaded": true
     },
     {
-      "name": "めぐり愛",
-      "station": "江坂駅",
-      "hours": "10:00～翌 02:00",
-      "phone": "090-1587-3341",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/dab42f67-0a55-46d4-a1d7-c6d2427aacdf/",
-      "address": "大阪府吹田市豊津町15-11",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "https://fateful-love.navi.mn/",
-      "roomLocations": [
-        {
-          "label": "江坂駅",
-          "address": "大阪府吹田市豊津町15-11",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "夜来香",
       "station": "高槻市駅",
       "hours": "12:00～翌 02:00",
@@ -5196,28 +5174,6 @@
           "latitude": "",
           "longitude": "",
           "note": "阪急高槻市駅より徒歩2分"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "Rose",
-      "station": "高槻市駅",
-      "hours": "24時間営業",
-      "phone": "070-1231-5883",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/",
-      "address": "大阪府高槻市城北町２丁目１１−３",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "http://meigui.sh-gyrbfwe.tokyo/",
-      "roomLocations": [
-        {
-          "label": "高槻市駅",
-          "address": "大阪府高槻市城北町２丁目１１−３",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -5245,6 +5201,28 @@
       "detailLoaded": true
     },
     {
+      "name": "めぐり愛",
+      "station": "江坂駅",
+      "hours": "10:00～翌 02:00",
+      "phone": "090-1587-3341",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/dab42f67-0a55-46d4-a1d7-c6d2427aacdf/",
+      "address": "大阪府吹田市豊津町15-11",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "https://fateful-love.navi.mn/",
+      "roomLocations": [
+        {
+          "label": "江坂駅",
+          "address": "大阪府吹田市豊津町15-11",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "夏の桃",
       "station": "江坂駅",
       "hours": "11:00～翌 02:00",
@@ -5267,23 +5245,23 @@
       "detailLoaded": true
     },
     {
-      "name": "楽しい時間（たのしいじかん）",
-      "station": "高槻市駅5番出口",
-      "hours": "11:00～翌 03:00",
-      "phone": "090-9705-9635",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/1dc0e6b4-7f57-430f-9c0a-59fbd8e5183b/",
-      "address": "大阪府高槻市城北町２丁目４−１",
+      "name": "Rose",
+      "station": "高槻市駅",
+      "hours": "24時間営業",
+      "phone": "070-1231-5883",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/",
+      "address": "大阪府高槻市城北町２丁目１１−３",
       "latitude": "",
       "longitude": "",
-      "note": "大阪府阪急高槻市駅(5番出口)に着いたらお電話下さい。",
-      "officialUrl": "http://tanoshii.sh-pdm.tokyo/",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "http://meigui.sh-gyrbfwe.tokyo/",
       "roomLocations": [
         {
-          "label": "高槻市駅5番出口",
-          "address": "大阪府高槻市城北町２丁目４−１",
+          "label": "高槻市駅",
+          "address": "大阪府高槻市城北町２丁目１１−３",
           "latitude": "",
           "longitude": "",
-          "note": "大阪府阪急高槻市駅(5番出口)に着いたらお電話下さい。"
+          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -5311,28 +5289,6 @@
       "detailLoaded": true
     },
     {
-      "name": "江坂学園",
-      "station": "江坂駅8番出口",
-      "hours": "11:00～翌 02:00",
-      "phone": "070-4174-5134",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/",
-      "address": "大阪府吹田市江の木町2-32",
-      "latitude": "",
-      "longitude": "",
-      "note": "江坂駅8番出口徒歩2分",
-      "officialUrl": "https://esaka.rankuens.com/",
-      "roomLocations": [
-        {
-          "label": "江坂駅8番出口",
-          "address": "大阪府吹田市江の木町2-32",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "天使の誘惑",
       "station": "江坂駅4番出口",
       "hours": "11:00～翌 02:00",
@@ -5355,23 +5311,45 @@
       "detailLoaded": true
     },
     {
-      "name": "ドキドキ美少女",
-      "station": "蛍池駅",
+      "name": "楽しい時間（たのしいじかん）",
+      "station": "高槻市駅5番出口",
       "hours": "11:00～翌 03:00",
-      "phone": "080-6080-6699",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/b4158ed9-146e-4e21-8706-a8dbdb81d345/",
-      "address": "大阪府豊中市螢池東町4丁目 3-15",
+      "phone": "090-9705-9635",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/1dc0e6b4-7f57-430f-9c0a-59fbd8e5183b/",
+      "address": "大阪府高槻市城北町２丁目４−１",
       "latitude": "",
       "longitude": "",
-      "note": "地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://heart-pounding.xin-huk.online/",
+      "note": "大阪府阪急高槻市駅(5番出口)に着いたらお電話下さい。",
+      "officialUrl": "http://tanoshii.sh-pdm.tokyo/",
       "roomLocations": [
         {
-          "label": "蛍池駅",
-          "address": "大阪府豊中市螢池東町4丁目 3-15",
+          "label": "高槻市駅5番出口",
+          "address": "大阪府高槻市城北町２丁目４−１",
           "latitude": "",
           "longitude": "",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
+          "note": "大阪府阪急高槻市駅(5番出口)に着いたらお電話下さい。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "江坂学園",
+      "station": "江坂駅8番出口",
+      "hours": "11:00～翌 02:00",
+      "phone": "070-4174-5134",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/",
+      "address": "大阪府吹田市江の木町2-32",
+      "latitude": "",
+      "longitude": "",
+      "note": "江坂駅8番出口徒歩2分",
+      "officialUrl": "https://esaka.rankuens.com/",
+      "roomLocations": [
+        {
+          "label": "江坂駅8番出口",
+          "address": "大阪府吹田市江の木町2-32",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -5449,6 +5427,28 @@
       "detailLoaded": true
     },
     {
+      "name": "ドキドキ美少女",
+      "station": "蛍池駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "080-6080-6699",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/b4158ed9-146e-4e21-8706-a8dbdb81d345/",
+      "address": "大阪府豊中市螢池東町4丁目 3-15",
+      "latitude": "",
+      "longitude": "",
+      "note": "地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://heart-pounding.xin-huk.online/",
+      "roomLocations": [
+        {
+          "label": "蛍池駅",
+          "address": "大阪府豊中市螢池東町4丁目 3-15",
+          "latitude": "",
+          "longitude": "",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "台湾 ・リカ",
       "station": "高槻市駅",
       "hours": "11:00～LAST",
@@ -5507,20 +5507,6 @@
       "detailLoaded": true
     },
     {
-      "name": "森の花（もりのはな）",
-      "station": "江坂駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "080-9166-2483",
-      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/",
-      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
-      "latitude": "",
-      "longitude": "",
-      "note": "江坂駅徒歩3分",
-      "officialUrl": "http://sh-forest.come0.work/",
-      "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
       "name": "ロシア美人",
       "station": "江坂駅8番出口",
       "hours": "12:00～翌 05:00",
@@ -5531,6 +5517,20 @@
       "longitude": "",
       "note": "江坂駅8番出口",
       "officialUrl": "https://www.rosiabijin184.info/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "森の花（もりのはな）",
+      "station": "江坂駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "080-9166-2483",
+      "listingUrl": "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/",
+      "address": "北海道・東北北海道 | 青森県 | 岩手県 | 宮城県 | 秋田県 | 山形県 | 福島県甲信越・北陸山梨県 | 長野県 | 新潟県 | 富山県 | 石川県 | 福井県関東東京都 | 神奈川県 | 千葉県 | 埼玉県 | 茨城県 | 栃木県 | 群馬県東海愛知県 | 静岡県 | 岐阜県 | 三重県関西大阪府 | 兵庫県 | 京都府 | 滋賀県 | 奈良県 | 和歌山県中国岡山県 | 広島県 | 島根県 | 鳥取県 | 山口県四国愛媛県 | 香川県 | 高知県 | 徳島県九州・沖縄福岡県 | 佐賀県 | 長崎県 | 熊本県 | 大分県 | 宮崎県 | 鹿児島県 | 沖縄県",
+      "latitude": "",
+      "longitude": "",
+      "note": "江坂駅徒歩3分",
+      "officialUrl": "http://sh-forest.come0.work/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -5546,28 +5546,6 @@
       "note": "江坂駅8番出口",
       "officialUrl": "http://kirakira.xin-oksi.online/",
       "roomLocations": [],
-      "detailLoaded": true
-    },
-    {
-      "name": "百合",
-      "station": "堺東駅",
-      "hours": "12:00～翌 03:00",
-      "phone": "090-3282-8666",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/50a20a2b-8f5b-495b-968c-eaa0b6d02038/",
-      "address": "大阪府堺市堺区一条通16-28",
-      "latitude": "",
-      "longitude": "",
-      "note": "堺東駅に着きましたらお電話ください",
-      "officialUrl": "http://sh-baihe.hljshishyu.tokyo/",
-      "roomLocations": [
-        {
-          "label": "堺東駅",
-          "address": "大阪府堺市堺区一条通16-28",
-          "latitude": "",
-          "longitude": "",
-          "note": "堺東駅に着きましたらお電話ください"
-        }
-      ],
       "detailLoaded": true
     },
     {
@@ -5621,23 +5599,23 @@
       "detailLoaded": true
     },
     {
-      "name": "LOVE",
-      "station": "長居駅",
-      "hours": "",
-      "phone": "06-6608-1118",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/",
-      "address": "34.61055925462145, 135.5135428621463",
-      "latitude": "34.61055925462145",
-      "longitude": "135.5135428621463",
-      "note": "アクセス欄に緯度経度と住所あり",
-      "officialUrl": "https://www.oil-massage-love.com/",
+      "name": "百合",
+      "station": "堺東駅",
+      "hours": "12:00～翌 03:00",
+      "phone": "090-3282-8666",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/50a20a2b-8f5b-495b-968c-eaa0b6d02038/",
+      "address": "大阪府堺市堺区一条通16-28",
+      "latitude": "",
+      "longitude": "",
+      "note": "堺東駅に着きましたらお電話ください",
+      "officialUrl": "http://sh-baihe.hljshishyu.tokyo/",
       "roomLocations": [
         {
-          "label": "長居駅",
-          "address": "大阪府大阪市住吉区長居東4-5-1 長居グランドハイツ301号室",
-          "latitude": "34.61055925462145",
-          "longitude": "135.5135428621463",
-          "note": "アクセス欄に緯度経度と住所あり"
+          "label": "堺東駅",
+          "address": "大阪府堺市堺区一条通16-28",
+          "latitude": "",
+          "longitude": "",
+          "note": "堺東駅に着きましたらお電話ください"
         }
       ],
       "detailLoaded": true
@@ -5665,6 +5643,72 @@
       "detailLoaded": true
     },
     {
+      "name": "ひまわり",
+      "station": "長居駅2番出口",
+      "hours": "12:00～24:00",
+      "phone": "090-8535-3636",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/31a21028-0b24-4cd5-8cae-7d88e6cbd02d/",
+      "address": "大阪府大阪市住吉区長居東",
+      "latitude": "",
+      "longitude": "",
+      "note": "長居駅に着きましたら、ご連絡ください。",
+      "officialUrl": "http://jnis.dlp-esute.asia/",
+      "roomLocations": [
+        {
+          "label": "長居駅2番出口",
+          "address": "大阪府大阪市住吉区長居東",
+          "latitude": "",
+          "longitude": "",
+          "note": "長居駅に着きましたら、ご連絡ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "LOVE",
+      "station": "長居駅",
+      "hours": "",
+      "phone": "06-6608-1118",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/",
+      "address": "34.61055925462145, 135.5135428621463",
+      "latitude": "34.61055925462145",
+      "longitude": "135.5135428621463",
+      "note": "アクセス欄に緯度経度と住所あり",
+      "officialUrl": "https://www.oil-massage-love.com/",
+      "roomLocations": [
+        {
+          "label": "長居駅",
+          "address": "大阪府大阪市住吉区長居東4-5-1 長居グランドハイツ301号室",
+          "latitude": "34.61055925462145",
+          "longitude": "135.5135428621463",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "半熟ピーチ",
+      "station": "なかもず駅",
+      "hours": "11:00～24:00",
+      "phone": "080-7893-4088",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/804ec155-33cc-42c6-82a8-2bc10892a882/",
+      "address": "34.55781047134332, 135.5047999630563",
+      "latitude": "34.55781047134332",
+      "longitude": "135.5047999630563",
+      "note": "堺市北区中百舌鳥町2-9タイムズなかもず第7に着きましたらお電話ください。",
+      "officialUrl": "http://banshu.sh-gzs.tokyo/",
+      "roomLocations": [
+        {
+          "label": "なかもず駅",
+          "address": "堺市北区中百舌鳥町2-9タイムズなかもず第7に着きましたらお電話ください。",
+          "latitude": "34.55781047134332",
+          "longitude": "135.5047999630563",
+          "note": "アクセス欄に緯度経度と住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "Rose（ローズ）",
       "station": "堺駅南口",
       "hours": "12:00～翌 05:00",
@@ -5687,23 +5731,59 @@
       "detailLoaded": true
     },
     {
-      "name": "Angel baby",
+      "name": "愛人（あいじん）",
       "station": "堺駅",
-      "hours": "11:00～翌 03:00",
-      "phone": "080-9896-6699",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/",
-      "address": "34.57994510195848, 135.46870779526662",
-      "latitude": "34.57994510195848",
-      "longitude": "135.46870779526662",
-      "note": "地図の位置に着きましたら、ご連絡ください。",
-      "officialUrl": "http://angel-baby.xin-huk.online/",
+      "hours": "11:00～翌 02:00",
+      "phone": "050-6876-3404",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/0bf0f6b9-74a2-4117-859a-48579a47c7c3/",
+      "address": "大阪府堺市堺区栄橋町2丁2-17",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "http://lover.sh.kohimiluku.xyz/",
       "roomLocations": [
         {
           "label": "堺駅",
+          "address": "大阪府堺市堺区栄橋町2丁2-17",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "トパーズ",
+      "station": "なかもず駅・三国ケ丘駅・堺駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "050-6882-8254",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/",
+      "address": "なかもず駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "近くに着いたらお電話ください。",
+      "officialUrl": "https://aromaest.jp/arcody/",
+      "roomLocations": [
+        {
+          "label": "なかもず駅",
           "address": "",
-          "latitude": "34.57994510195848",
-          "longitude": "135.46870779526662",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
+          "latitude": "",
+          "longitude": "",
+          "note": ""
+        },
+        {
+          "label": "三国ケ丘駅",
+          "address": "",
+          "latitude": "34.56460756102574",
+          "longitude": "135.5000663509224",
+          "note": "近くに着いたらお電話ください。"
+        },
+        {
+          "label": "堺駅",
+          "address": "",
+          "latitude": "",
+          "longitude": "",
+          "note": ""
         }
       ],
       "detailLoaded": true
@@ -5746,108 +5826,6 @@
           "address": "大阪府堺市堺区栄橋町１丁１−１５",
           "latitude": "34.57972590620681",
           "longitude": "135.46864604789846",
-          "note": "地図の位置に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "ひまわり",
-      "station": "長居駅2番出口",
-      "hours": "12:00～24:00",
-      "phone": "090-8535-3636",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/31a21028-0b24-4cd5-8cae-7d88e6cbd02d/",
-      "address": "大阪府大阪市住吉区長居東",
-      "latitude": "",
-      "longitude": "",
-      "note": "長居駅に着きましたら、ご連絡ください。",
-      "officialUrl": "http://jnis.dlp-esute.asia/",
-      "roomLocations": [
-        {
-          "label": "長居駅2番出口",
-          "address": "大阪府大阪市住吉区長居東",
-          "latitude": "",
-          "longitude": "",
-          "note": "長居駅に着きましたら、ご連絡ください。"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "トパーズ",
-      "station": "なかもず駅・三国ケ丘駅・堺駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "050-6882-8254",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/",
-      "address": "なかもず駅",
-      "latitude": "",
-      "longitude": "",
-      "note": "近くに着いたらお電話ください。",
-      "officialUrl": "https://aromaest.jp/arcody/",
-      "roomLocations": [
-        {
-          "label": "なかもず駅",
-          "address": "",
-          "latitude": "",
-          "longitude": "",
-          "note": ""
-        },
-        {
-          "label": "三国ケ丘駅",
-          "address": "",
-          "latitude": "34.56460756102574",
-          "longitude": "135.5000663509224",
-          "note": "近くに着いたらお電話ください。"
-        },
-        {
-          "label": "堺駅",
-          "address": "",
-          "latitude": "",
-          "longitude": "",
-          "note": ""
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "半熟ピーチ",
-      "station": "なかもず駅",
-      "hours": "11:00～24:00",
-      "phone": "080-7893-4088",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/804ec155-33cc-42c6-82a8-2bc10892a882/",
-      "address": "34.55781047134332, 135.5047999630563",
-      "latitude": "34.55781047134332",
-      "longitude": "135.5047999630563",
-      "note": "堺市北区中百舌鳥町2-9タイムズなかもず第7に着きましたらお電話ください。",
-      "officialUrl": "http://banshu.sh-gzs.tokyo/",
-      "roomLocations": [
-        {
-          "label": "なかもず駅",
-          "address": "堺市北区中百舌鳥町2-9タイムズなかもず第7に着きましたらお電話ください。",
-          "latitude": "34.55781047134332",
-          "longitude": "135.5047999630563",
-          "note": "アクセス欄に緯度経度と住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "SEXY極楽癒し",
-      "station": "なかもず駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "090-8222-6699",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/e3e984f1-b8d0-443e-a77e-63fe951ed59d/",
-      "address": "34.55705729723803, 135.50721347483275",
-      "latitude": "34.55705729723803",
-      "longitude": "135.50721347483275",
-      "note": "当店は繁華街の中心に位置しており、アクセスがとても良いです。バス停やタクシー乗り場も近く、どんな手段でも簡単に来店できます。スタッフは笑顔で接客し、細やかなケアを行います。疲れた身体と心を癒す最高のマッサージ体験をお待ちしています。",
-      "officialUrl": "http://paradise-healing.xin-fnd.online/",
-      "roomLocations": [
-        {
-          "label": "なかもず駅",
-          "address": "",
-          "latitude": "34.55705729723803",
-          "longitude": "135.50721347483275",
           "note": "地図の位置に着きましたら、ご連絡ください。"
         }
       ],
@@ -5897,6 +5875,28 @@
       "detailLoaded": true
     },
     {
+      "name": "恋人の吻",
+      "station": "なかもず駅",
+      "hours": "11:00～翌 02:00",
+      "phone": "050-1807-7868",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/",
+      "address": "中百舌鳥駅",
+      "latitude": "",
+      "longitude": "",
+      "note": "アクセス欄に住所あり",
+      "officialUrl": "http://jieri.sh-151.anjuroyo.site/",
+      "roomLocations": [
+        {
+          "label": "なかもず駅",
+          "address": "",
+          "latitude": "",
+          "longitude": "",
+          "note": ""
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "Night蝶々",
       "station": "堺東駅北口",
       "hours": "11:00～翌 02:00",
@@ -5919,23 +5919,45 @@
       "detailLoaded": true
     },
     {
-      "name": "愛人（あいじん）",
-      "station": "堺駅",
+      "name": "SEXY極楽癒し",
+      "station": "なかもず駅",
       "hours": "11:00～翌 02:00",
-      "phone": "050-6876-3404",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/0bf0f6b9-74a2-4117-859a-48579a47c7c3/",
-      "address": "大阪府堺市堺区栄橋町2丁2-17",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "http://lover.sh.kohimiluku.xyz/",
+      "phone": "090-8222-6699",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/e3e984f1-b8d0-443e-a77e-63fe951ed59d/",
+      "address": "34.55705729723803, 135.50721347483275",
+      "latitude": "34.55705729723803",
+      "longitude": "135.50721347483275",
+      "note": "当店は繁華街の中心に位置しており、アクセスがとても良いです。バス停やタクシー乗り場も近く、どんな手段でも簡単に来店できます。スタッフは笑顔で接客し、細やかなケアを行います。疲れた身体と心を癒す最高のマッサージ体験をお待ちしています。",
+      "officialUrl": "http://paradise-healing.xin-fnd.online/",
+      "roomLocations": [
+        {
+          "label": "なかもず駅",
+          "address": "",
+          "latitude": "34.55705729723803",
+          "longitude": "135.50721347483275",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
+      "name": "Angel baby",
+      "station": "堺駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "080-9896-6699",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/",
+      "address": "34.57994510195848, 135.46870779526662",
+      "latitude": "34.57994510195848",
+      "longitude": "135.46870779526662",
+      "note": "地図の位置に着きましたら、ご連絡ください。",
+      "officialUrl": "http://angel-baby.xin-huk.online/",
       "roomLocations": [
         {
           "label": "堺駅",
-          "address": "大阪府堺市堺区栄橋町2丁2-17",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
+          "address": "",
+          "latitude": "34.57994510195848",
+          "longitude": "135.46870779526662",
+          "note": "地図の位置に着きましたら、ご連絡ください。"
         }
       ],
       "detailLoaded": true
@@ -5963,28 +5985,6 @@
       "detailLoaded": true
     },
     {
-      "name": "恋人の吻",
-      "station": "なかもず駅",
-      "hours": "11:00～翌 02:00",
-      "phone": "050-1807-7868",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/",
-      "address": "中百舌鳥駅",
-      "latitude": "",
-      "longitude": "",
-      "note": "アクセス欄に住所あり",
-      "officialUrl": "http://jieri.sh-151.anjuroyo.site/",
-      "roomLocations": [
-        {
-          "label": "なかもず駅",
-          "address": "",
-          "latitude": "",
-          "longitude": "",
-          "note": ""
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
       "name": "feeling-フィーリング- 堺東ルーム",
       "station": "堺東駅",
       "hours": "10:00～翌 05:00",
@@ -6002,50 +6002,6 @@
           "latitude": "",
           "longitude": "",
           "note": "「堺東駅」徒歩6分"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "癒荘（ゆそう）",
-      "station": "堺東駅",
-      "hours": "12:00～翌 05:00",
-      "phone": "080-9007-6990",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/",
-      "address": "大阪府堺市堺区翁橋町１丁９−２",
-      "latitude": "",
-      "longitude": "",
-      "note": "堺東駅徒歩8分",
-      "officialUrl": "http://yz.sh-ibt.tokyo/",
-      "roomLocations": [
-        {
-          "label": "堺東駅",
-          "address": "大阪府堺市堺区翁橋町１丁９−２",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
-        }
-      ],
-      "detailLoaded": true
-    },
-    {
-      "name": "小百合",
-      "station": "北加賀屋駅1番出口",
-      "hours": "12:00～翌 02:00",
-      "phone": "080-9888-2288",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/7e246aa9-408b-4cef-8e60-4937d9488071/",
-      "address": "大阪府大阪市住之江区北加賀屋１丁目１２−３６",
-      "latitude": "",
-      "longitude": "",
-      "note": "北加賀屋駅1番出口",
-      "officialUrl": "https://shop.es-johokan.com/sayuri-k/",
-      "roomLocations": [
-        {
-          "label": "北加賀屋駅1番出口",
-          "address": "大阪府大阪市住之江区北加賀屋１丁目１２−３６",
-          "latitude": "",
-          "longitude": "",
-          "note": "アクセス欄に住所あり"
         }
       ],
       "detailLoaded": true
@@ -6101,6 +6057,28 @@
       "detailLoaded": true
     },
     {
+      "name": "小百合",
+      "station": "北加賀屋駅1番出口",
+      "hours": "12:00～翌 02:00",
+      "phone": "080-9888-2288",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/7e246aa9-408b-4cef-8e60-4937d9488071/",
+      "address": "大阪府大阪市住之江区北加賀屋１丁目１２−３６",
+      "latitude": "",
+      "longitude": "",
+      "note": "北加賀屋駅1番出口",
+      "officialUrl": "https://shop.es-johokan.com/sayuri-k/",
+      "roomLocations": [
+        {
+          "label": "北加賀屋駅1番出口",
+          "address": "大阪府大阪市住之江区北加賀屋１丁目１２−３６",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
+      "detailLoaded": true
+    },
+    {
       "name": "ストロベリー",
       "station": "堺東駅西口",
       "hours": "12:00～翌 01:00",
@@ -6123,17 +6101,25 @@
       "detailLoaded": true
     },
     {
-      "name": "Zen（ゼン）",
-      "station": "岸和田駅",
-      "hours": "11:00～翌 03:00",
-      "phone": "072-431-2777",
-      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/e4bcd75c-9602-4799-b88b-cad3d16b3544/",
-      "address": "岸和田市、中国式のリラクゼーションならrelaxation Zen。relaxation Zen",
+      "name": "癒荘（ゆそう）",
+      "station": "堺東駅",
+      "hours": "12:00～翌 05:00",
+      "phone": "080-9007-6990",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/",
+      "address": "大阪府堺市堺区翁橋町１丁９−２",
       "latitude": "",
       "longitude": "",
-      "note": "岸和田駅徒歩2分",
-      "officialUrl": "https://relaxation-zen-kishiwada.com/",
-      "roomLocations": [],
+      "note": "堺東駅徒歩8分",
+      "officialUrl": "http://yz.sh-ibt.tokyo/",
+      "roomLocations": [
+        {
+          "label": "堺東駅",
+          "address": "大阪府堺市堺区翁橋町１丁９−２",
+          "latitude": "",
+          "longitude": "",
+          "note": "アクセス欄に住所あり"
+        }
+      ],
       "detailLoaded": true
     },
     {
@@ -6147,6 +6133,20 @@
       "longitude": "",
       "note": "アクセス欄に住所あり",
       "officialUrl": "https://shop2.es-johokan.com/yuen-relaxation/",
+      "roomLocations": [],
+      "detailLoaded": true
+    },
+    {
+      "name": "Zen（ゼン）",
+      "station": "岸和田駅",
+      "hours": "11:00～翌 03:00",
+      "phone": "072-431-2777",
+      "listingUrl": "https://www.esthe-ranking.jp/sakai/shop-detail/e4bcd75c-9602-4799-b88b-cad3d16b3544/",
+      "address": "岸和田市、中国式のリラクゼーションならrelaxation Zen。relaxation Zen",
+      "latitude": "",
+      "longitude": "",
+      "note": "岸和田駅徒歩2分",
+      "officialUrl": "https://relaxation-zen-kishiwada.com/",
       "roomLocations": [],
       "detailLoaded": true
     },
@@ -6209,10 +6209,10 @@
   ],
   "municipalityByListingUrl": {
     "https://www.esthe-ranking.jp/osakakita/shop-detail/1019cef6-02e5-460d-8233-93b65a993a8d/": "梅田駅",
-    "https://www.esthe-ranking.jp/osakakita/shop-detail/2d8eee6b-912f-4f99-bbf4-d188a4b44e17/": "梅田駅",
     "https://www.esthe-ranking.jp/osakakita/shop-detail/0e52467f-b3e2-4388-a5cd-a32bbcbed245/": "梅田駅",
-    "https://www.esthe-ranking.jp/osakakita/shop-detail/820786b6-4767-4265-aff3-e49cc7788bd5/": "梅田駅",
+    "https://www.esthe-ranking.jp/osakakita/shop-detail/2d8eee6b-912f-4f99-bbf4-d188a4b44e17/": "梅田駅",
     "https://www.esthe-ranking.jp/osakakita/shop-detail/f7f82eee-27e3-43fc-8afa-10e68a20e8ae/": "梅田駅",
+    "https://www.esthe-ranking.jp/osakakita/shop-detail/820786b6-4767-4265-aff3-e49cc7788bd5/": "梅田駅",
     "https://www.esthe-ranking.jp/osakakita/shop-detail/faf26abf-1d4e-46bf-8d21-055a0aa79078/": "梅田駅",
     "https://www.esthe-ranking.jp/osakakita/shop-detail/cec345ec-3528-42bf-ad04-34291855067b/": "梅田駅",
     "https://www.esthe-ranking.jp/osakakita/shop-detail/9f9dc224-84ae-4c8d-88d9-baa5f617cf91/": "梅田駅",
@@ -6244,8 +6244,8 @@
     "https://www.esthe-ranking.jp/honmachi/shop-detail/e77e1be5-cc4e-4c23-9b6a-adb9457351a1/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/92fa1965-3203-4e07-9570-9620b48940ef/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/376096a7-a20a-4285-b312-8bda9f310108/": "堺筋本町駅",
-    "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/b4d5dfce-5da7-4ca4-903a-b396d5bfacfc/": "堺筋本町駅",
+    "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/a70d0357-5740-43a0-a026-35db6781663b/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/76d51fb5-1937-4c86-bf51-c3b453e386c8/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/9e298781-1f1b-4f34-b857-82d7a246047f/": "堺筋本町駅",
@@ -6256,8 +6256,8 @@
     "https://www.esthe-ranking.jp/honmachi/shop-detail/e7149b3b-d5a3-4c58-87ac-b8f07245923c/": "堺筋本町駅",
     "https://www.esthe-ranking.jp/honmachi/shop-detail/a474a97c-3a4c-4b0d-b7ae-58fdcccf20a3/": "九条駅",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/356d02f8-1cb1-4fd3-9637-2fac5bc19eec/": "難波駅（なんば）",
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/3a55a1a9-49d3-403a-bac9-9ccf99d0f825/": "難波駅（なんば）",
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/56999bc0-bbbb-42cc-a4d2-0841ea424ce4/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/d1fdcac8-ba33-4987-bb47-7d2a9e9ca877/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/a74e310a-96fe-45d0-8783-fa4a4deb67c5/": "難波駅（なんば）",
@@ -6266,9 +6266,9 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/2ce770be-f139-4610-b6e7-eea13c05309b/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/2f7aafeb-36bf-4022-8da5-1e4a1f83d360/": "難波駅（なんば）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/c5b00508-7c0e-43dc-8ac1-a26ab95d0e3e/": "日本橋駅（大阪）",
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/b0c56ef8-125d-4f39-a439-16432bd91390/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/cad21a83-1db6-4d81-b20d-3c78de366adb/": "日本橋駅（大阪）",
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/73881cd0-ad00-4606-8664-f8bd085ffd0f/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/12e5c1da-743f-45bf-a145-3005d12ee686/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/ee6ddb68-b5c2-4ae6-ae29-f7558037f056/": "日本橋駅（大阪）",
@@ -6278,16 +6278,16 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/f5ded223-2f45-4367-b8e3-2f7b40a78c69/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/8e8094a6-cb0d-4aa0-8ccf-184ee65592dc/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/5d009721-5af1-4d92-9300-4bdf378ad0c2/": "日本橋駅（大阪）",
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/3b7a3a34-0847-4863-8f0a-a9fd2fff93a5/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/798f46ee-b38d-4300-953a-f9bcd635bd8f/": "日本橋駅（大阪）",
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/fa75e2bd-8842-47fc-b9ea-e70b559f73f4/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/862f5712-0cd0-43ee-a96f-3ffff328f182/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/1e7d5df7-874c-4255-9de3-6b3d04776b68/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/d0e7f8f8-cc9e-4ed6-9ac8-0f52df879055/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/52727afc-7072-4db6-9935-bdacc6687a16/": "日本橋駅（大阪）",
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/73250ef5-014b-4b88-92f8-dbb841650752/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/bf6208e4-d799-4797-a5fd-179c6ceb0b46/": "日本橋駅（大阪）",
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/73250ef5-014b-4b88-92f8-dbb841650752/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/104ec32f-5261-4e88-86bc-9297f84ef6e1/": "日本橋駅（大阪）",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/2961ece0-6930-48ab-bedd-cf17b77345a7/": "桜川駅",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/14fc278f-5bd7-45d5-a08c-c9b6e221e0b1/": "大国町駅",
@@ -6299,9 +6299,9 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/a8861cc0-a570-4ed3-8454-4b95b867c999/": "新今宮駅",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/65955e95-339a-41ec-98b4-03b2e5af004e/": "新今宮駅",
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/5b69173f-4e0f-4e01-9182-45b6ef452f54/": "新今宮駅",
-    "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/": "谷町九丁目駅・上本町駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/49fbb977-914e-494a-90a4-6ab267efafd1/": "谷町九丁目駅・上本町駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/b9050789-9fc3-4e1d-948d-85886c92e980/": "複数市",
+    "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/": "谷町九丁目駅・上本町駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/7af79272-4f0a-4d1d-9c4b-e534c844fa6e/": "谷町九丁目駅・上本町駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/7b834785-b0b3-436d-8112-7c8c820bb797/": "谷町九丁目駅・上本町駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/c2112609-fedc-4d6e-b1f6-978e5c38bbb5/": "谷町九丁目駅・上本町駅",
@@ -6317,12 +6317,12 @@
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/d6e9ca94-24c3-43b2-a6a8-425e4f044652/": "玉造駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/cc8ff35a-03c5-4807-84cc-6d0b1d89bdb1/": "西田辺駅",
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/aa5d8df8-f8f8-49e8-9a13-58c41bca3360/": "松虫駅",
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/003a1dbd-710b-4257-94ba-ab6cf7ea1efc/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/55e31b20-28b1-45d2-81c3-c2689daed454/": "布施駅",
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/c37c3fb9-8efb-470e-af2f-42cfa58b82a3/": "複数市",
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/003a1dbd-710b-4257-94ba-ab6cf7ea1efc/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/ff0c1203-d6be-421d-a250-42741b1777fa/": "布施駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/b1c76a38-fc39-430b-9088-16e929ccb6fc/": "布施駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/6589718b-868e-4e81-a065-2cda21f55a31/": "布施駅",
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/c37c3fb9-8efb-470e-af2f-42cfa58b82a3/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/dd7ca25a-114f-4f9e-9758-21a8594da4a8/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/683f4d4a-5584-48a2-8ea9-5f833e3318ac/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/1375030d-f438-42dd-9a74-f3bedb63167e/": "複数市",
@@ -6335,21 +6335,21 @@
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/6c6c1c8b-80a1-4ac1-bb30-40357f036de9/": "布施駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/551c972b-3aa4-494d-92ab-44b31c90b03a/": "八尾駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/5e557136-a1e6-4fab-a66f-1759b91a6473/": "近鉄八尾駅",
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/40b91fa0-3e0d-455c-b07a-ecad2a93642f/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/2564bb53-4bc9-434c-b21d-25178eb05a47/": "近鉄八尾駅",
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/40b91fa0-3e0d-455c-b07a-ecad2a93642f/": "複数市",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/581f9873-47f7-40db-963a-a4ebfb3fcc48/": "近鉄八尾駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/922c6b59-fe95-4df8-bc62-6d5badb58ad2/": "近鉄八尾駅",
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/fb00430e-c821-4d78-9743-b1c2456551da/": "長田駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/cd4c1907-7407-4674-8ee8-04576d309d43/": "長田駅",
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/fb00430e-c821-4d78-9743-b1c2456551da/": "長田駅",
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/3fa64377-b707-4667-824f-9849864f41f8/": "松原市",
-    "https://www.esthe-ranking.jp/kyobashi/shop-detail/e053e1b0-78c0-4b13-9ba8-1b625dfa5736/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/9101047c-f867-4a96-b00a-bcb940fc9af8/": "京橋駅",
+    "https://www.esthe-ranking.jp/kyobashi/shop-detail/e053e1b0-78c0-4b13-9ba8-1b625dfa5736/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/6b874ad0-795a-4178-b8a7-83a670a774e0/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/60f9651a-c909-49f7-8450-cd4c8eedf7ec/": "京橋駅",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/db30bf1a-cec3-4a67-a866-03a4c6ce5dea/": "京橋駅",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/c21c0f16-b5a6-4aed-8c1d-c5b7a936c67a/": "複数市",
-    "https://www.esthe-ranking.jp/kyobashi/shop-detail/aa7fdf7b-def1-4e3c-a2a7-c0ef758f3764/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/260ee220-684b-41bc-b62d-d8754a5872b6/": "京橋駅",
+    "https://www.esthe-ranking.jp/kyobashi/shop-detail/aa7fdf7b-def1-4e3c-a2a7-c0ef758f3764/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/de4ed6a8-750d-471e-87d0-69c1ced0334a/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/6dbacb93-4cef-4dbb-aa0b-73d80883dd13/": "複数市",
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/362ade50-f626-4db9-a3eb-371f0635a3d9/": "複数市",
@@ -6369,9 +6369,9 @@
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/9d81af29-e02d-4c76-83d7-1bffbafb726a/": "緑橋駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c55ee717-23f7-4525-89b3-61c68bd4eff4/": "西中島南方駅・南方駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/70b9875a-8394-4868-9a4d-d7afcd7c1b35/": "西中島南方駅・南方駅",
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/": "西中島南方駅・南方駅",
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/d514ca9a-e3ae-4411-bcd2-8f753a894fd8/": "西中島南方駅・南方駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/96d9215d-99be-44a2-8b93-1d66743cbd23/": "西中島南方駅・南方駅",
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/d514ca9a-e3ae-4411-bcd2-8f753a894fd8/": "西中島南方駅・南方駅",
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/": "西中島南方駅・南方駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/ee838a2c-f969-463a-8c87-b9f6136c29b6/": "西中島南方駅・南方駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/665d18f3-b46c-4735-b0d1-27fe8cbf3aa9/": "西中島南方駅・南方駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/aa82149e-2828-4a7b-8351-f6ac8eef3f78/": "西中島南方駅・南方駅",
@@ -6413,24 +6413,24 @@
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/e3db7911-c8fc-4717-af63-5f711c5a7c9c/": "新大阪駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3db0e0dc-9840-4a68-a4d9-d154aa709baa/": "新大阪駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/553f1f48-e97b-4dcd-a154-82ad67a58be5/": "新大阪駅",
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/": "新大阪駅",
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c32fa6a7-af09-457b-aea4-220e5f1a8b65/": "新大阪駅",
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/": "新大阪駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/48e2eb79-c786-4b91-9ce6-e2e8f74207ef/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/dab42f67-0a55-46d4-a1d7-c6d2427aacdf/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/ecf7ad9c-0370-4a46-b130-9d8817016f98/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/642e6d21-8298-4649-a2b0-a5a0f787b4c6/": "江坂駅",
-    "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/b86108a1-b036-4975-8deb-a6d730f1bf01/": "江坂駅",
+    "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/453d448d-6c4c-48fd-aca5-063a28f3981d/": "複数市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/4705e286-2729-45e0-a3ce-49e191e353fc/": "複数市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/21131e4e-e9d4-46fe-a291-c0288cd0f69f/": "江坂駅",
-    "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/c1631457-287e-4b38-9f83-a2a7edb189b5/": "江坂駅",
+    "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/5396eaa3-ed91-4639-84c4-4cf979179191/": "江坂駅",
     "https://www.esthe-ranking.jp/esaka/shop-detail/b4158ed9-146e-4e21-8706-a8dbdb81d345/": "豊中市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/f4581973-286a-4933-a403-0810d5cd4135/": "高槻市",
-    "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/": "高槻市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/5b35ebc7-2735-4887-bfa9-063010f23fa1/": "高槻市",
+    "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/": "高槻市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/1dc0e6b4-7f57-430f-9c0a-59fbd8e5183b/": "高槻市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/dbfdfe04-ea98-4bef-8b9d-4b5d08a87bb6/": "高槻市",
     "https://www.esthe-ranking.jp/esaka/shop-detail/0706fa9c-977d-4dda-9202-759444d59d14/": "高槻市",
@@ -6438,25 +6438,25 @@
     "https://www.esthe-ranking.jp/sakai/shop-detail/d99b8a7c-98a7-4902-bac7-840ce87cad07/": "複数市",
     "https://www.esthe-ranking.jp/sakai/shop-detail/c60d4c30-c901-46e8-a92a-133fd9b38a75/": "堺東駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/68a408b0-7294-4737-8eb6-c9c1cb3496ad/": "堺東駅",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/": "堺東駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/2e4d9e25-7992-4084-b9aa-8cfef8731dd5/": "複数市",
     "https://www.esthe-ranking.jp/sakai/shop-detail/314d8282-ed94-4ece-9bca-0c37fa6db106/": "堺東駅",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/": "堺東駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/ff4add51-45b6-424f-93d4-26d63f25a5c2/": "堺東駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/8eb55895-54fe-4b8d-b89a-a40d081902e2/": "複数市",
     "https://www.esthe-ranking.jp/sakai/shop-detail/115eef01-6881-45da-8c3d-46c46200bf62/": "堺駅",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/": "堺駅",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/cac906a8-2f31-43b3-9f38-a6980e94d9ee/": "複数市",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/": "複数市",
     "https://www.esthe-ranking.jp/sakai/shop-detail/0bf0f6b9-74a2-4117-859a-48579a47c7c3/": "堺駅",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/": "複数市",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/cac906a8-2f31-43b3-9f38-a6980e94d9ee/": "複数市",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/": "堺駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/a4ec9bea-49ee-4420-b6d9-e90681497f2b/": "堺駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/b002f963-f929-42a6-abff-cc9f6c25aebc/": "なかもず駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/804ec155-33cc-42c6-82a8-2bc10892a882/": "なかもず駅",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/": "なかもず駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/e3e984f1-b8d0-443e-a77e-63fe951ed59d/": "なかもず駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/204a58bb-c3da-472a-85a4-4edd8bebf463/": "なかもず駅",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/": "なかもず駅",
     "https://www.esthe-ranking.jp/sakai/shop-detail/3a605fff-9727-4bcb-b40e-14164a6d99c1/": "なかもず駅",
-    "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/": "住吉区",
     "https://www.esthe-ranking.jp/sakai/shop-detail/31a21028-0b24-4cd5-8cae-7d88e6cbd02d/": "住吉区",
+    "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/": "住吉区",
     "https://www.esthe-ranking.jp/sakai/shop-detail/0c3a0d25-fcb6-4873-8194-316f0fc4fa32/": "住吉区",
     "https://www.esthe-ranking.jp/sakai/shop-detail/7e246aa9-408b-4cef-8e60-4937d9488071/": "住之江区",
     "https://www.esthe-ranking.jp/sakai/shop-detail/e4bcd75c-9602-4799-b88b-cad3d16b3544/": "岸和田市",
@@ -6466,16 +6466,16 @@
     "https://www.esthe-ranking.jp/osakakita/shop-detail/1019cef6-02e5-460d-8233-93b65a993a8d/": [
       "梅田駅"
     ],
-    "https://www.esthe-ranking.jp/osakakita/shop-detail/2d8eee6b-912f-4f99-bbf4-d188a4b44e17/": [
-      "梅田駅"
-    ],
     "https://www.esthe-ranking.jp/osakakita/shop-detail/0e52467f-b3e2-4388-a5cd-a32bbcbed245/": [
       "梅田駅"
     ],
-    "https://www.esthe-ranking.jp/osakakita/shop-detail/820786b6-4767-4265-aff3-e49cc7788bd5/": [
+    "https://www.esthe-ranking.jp/osakakita/shop-detail/2d8eee6b-912f-4f99-bbf4-d188a4b44e17/": [
       "梅田駅"
     ],
     "https://www.esthe-ranking.jp/osakakita/shop-detail/f7f82eee-27e3-43fc-8afa-10e68a20e8ae/": [
+      "梅田駅"
+    ],
+    "https://www.esthe-ranking.jp/osakakita/shop-detail/820786b6-4767-4265-aff3-e49cc7788bd5/": [
       "梅田駅"
     ],
     "https://www.esthe-ranking.jp/osakakita/shop-detail/faf26abf-1d4e-46bf-8d21-055a0aa79078/": [
@@ -6573,10 +6573,10 @@
     "https://www.esthe-ranking.jp/honmachi/shop-detail/376096a7-a20a-4285-b312-8bda9f310108/": [
       "堺筋本町駅"
     ],
-    "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/": [
+    "https://www.esthe-ranking.jp/honmachi/shop-detail/b4d5dfce-5da7-4ca4-903a-b396d5bfacfc/": [
       "堺筋本町駅"
     ],
-    "https://www.esthe-ranking.jp/honmachi/shop-detail/b4d5dfce-5da7-4ca4-903a-b396d5bfacfc/": [
+    "https://www.esthe-ranking.jp/honmachi/shop-detail/159779c1-5c64-4782-a855-9dc5e8a06e16/": [
       "堺筋本町駅"
     ],
     "https://www.esthe-ranking.jp/honmachi/shop-detail/a70d0357-5740-43a0-a026-35db6781663b/": [
@@ -6609,10 +6609,10 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/356d02f8-1cb1-4fd3-9637-2fac5bc19eec/": [
       "難波駅（なんば）"
     ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/": [
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3a55a1a9-49d3-403a-bac9-9ccf99d0f825/": [
       "難波駅（なんば）"
     ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3a55a1a9-49d3-403a-bac9-9ccf99d0f825/": [
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/db665962-7e69-455d-b7ec-7d34f129be16/": [
       "難波駅（なんば）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/56999bc0-bbbb-42cc-a4d2-0841ea424ce4/": [
@@ -6639,13 +6639,13 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/c5b00508-7c0e-43dc-8ac1-a26ab95d0e3e/": [
       "日本橋駅（大阪）"
     ],
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/": [
+      "日本橋駅（大阪）"
+    ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/b0c56ef8-125d-4f39-a439-16432bd91390/": [
       "日本橋駅（大阪）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/cad21a83-1db6-4d81-b20d-3c78de366adb/": [
-      "日本橋駅（大阪）"
-    ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/3cab02a5-fba4-4417-8940-51fe82925295/": [
       "日本橋駅（大阪）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/73881cd0-ad00-4606-8664-f8bd085ffd0f/": [
@@ -6675,13 +6675,13 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/5d009721-5af1-4d92-9300-4bdf378ad0c2/": [
       "日本橋駅（大阪）"
     ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/": [
-      "日本橋駅（大阪）"
-    ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/3b7a3a34-0847-4863-8f0a-a9fd2fff93a5/": [
       "日本橋駅（大阪）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/798f46ee-b38d-4300-953a-f9bcd635bd8f/": [
+      "日本橋駅（大阪）"
+    ],
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/e3c436cd-97cb-4cc5-bf77-a1f0a96e37ef/": [
       "日本橋駅（大阪）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/fa75e2bd-8842-47fc-b9ea-e70b559f73f4/": [
@@ -6699,10 +6699,10 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/52727afc-7072-4db6-9935-bdacc6687a16/": [
       "日本橋駅（大阪）"
     ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/73250ef5-014b-4b88-92f8-dbb841650752/": [
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/bf6208e4-d799-4797-a5fd-179c6ceb0b46/": [
       "日本橋駅（大阪）"
     ],
-    "https://www.esthe-ranking.jp/osakaminami/shop-detail/bf6208e4-d799-4797-a5fd-179c6ceb0b46/": [
+    "https://www.esthe-ranking.jp/osakaminami/shop-detail/73250ef5-014b-4b88-92f8-dbb841650752/": [
       "日本橋駅（大阪）"
     ],
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/104ec32f-5261-4e88-86bc-9297f84ef6e1/": [
@@ -6738,9 +6738,6 @@
     "https://www.esthe-ranking.jp/osakaminami/shop-detail/5b69173f-4e0f-4e01-9182-45b6ef452f54/": [
       "新今宮駅"
     ],
-    "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/": [
-      "谷町九丁目駅・上本町駅"
-    ],
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/49fbb977-914e-494a-90a4-6ab267efafd1/": [
       "谷町九丁目駅・上本町駅"
     ],
@@ -6749,6 +6746,9 @@
       "天王寺駅・寺田町駅",
       "鶴橋駅",
       "喜連瓜破駅"
+    ],
+    "https://www.esthe-ranking.jp/tanikyu/shop-detail/e58d99e6-aac2-4132-ad8d-84c54e018205/": [
+      "谷町九丁目駅・上本町駅"
     ],
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/7af79272-4f0a-4d1d-9c4b-e534c844fa6e/": [
       "谷町九丁目駅・上本町駅"
@@ -6798,23 +6798,15 @@
     "https://www.esthe-ranking.jp/tanikyu/shop-detail/aa5d8df8-f8f8-49e8-9a13-58c41bca3360/": [
       "松虫駅"
     ],
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/55e31b20-28b1-45d2-81c3-c2689daed454/": [
+      "布施駅"
+    ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/003a1dbd-710b-4257-94ba-ab6cf7ea1efc/": [
       "布施駅",
       "近鉄八尾駅",
       "高井田駅・高井田中央駅",
       "長田駅",
       "吉田駅"
-    ],
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/55e31b20-28b1-45d2-81c3-c2689daed454/": [
-      "布施駅"
-    ],
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/c37c3fb9-8efb-470e-af2f-42cfa58b82a3/": [
-      "布施駅",
-      "八尾駅",
-      "高井田駅・高井田中央駅",
-      "長田駅",
-      "吉田駅",
-      "藤井寺市"
     ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/ff0c1203-d6be-421d-a250-42741b1777fa/": [
       "布施駅"
@@ -6824,6 +6816,14 @@
     ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/6589718b-868e-4e81-a065-2cda21f55a31/": [
       "布施駅"
+    ],
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/c37c3fb9-8efb-470e-af2f-42cfa58b82a3/": [
+      "布施駅",
+      "八尾駅",
+      "高井田駅・高井田中央駅",
+      "長田駅",
+      "吉田駅",
+      "藤井寺市"
     ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/dd7ca25a-114f-4f9e-9758-21a8594da4a8/": [
       "布施駅",
@@ -6873,14 +6873,14 @@
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/5e557136-a1e6-4fab-a66f-1759b91a6473/": [
       "近鉄八尾駅"
     ],
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/2564bb53-4bc9-434c-b21d-25178eb05a47/": [
+      "近鉄八尾駅"
+    ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/40b91fa0-3e0d-455c-b07a-ecad2a93642f/": [
       "近鉄八尾駅",
       "高井田駅・高井田中央駅",
       "長田駅",
       "藤井寺市"
-    ],
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/2564bb53-4bc9-434c-b21d-25178eb05a47/": [
-      "近鉄八尾駅"
     ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/581f9873-47f7-40db-963a-a4ebfb3fcc48/": [
       "近鉄八尾駅"
@@ -6888,22 +6888,22 @@
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/922c6b59-fe95-4df8-bc62-6d5badb58ad2/": [
       "近鉄八尾駅"
     ],
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/fb00430e-c821-4d78-9743-b1c2456551da/": [
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/cd4c1907-7407-4674-8ee8-04576d309d43/": [
       "長田駅"
     ],
-    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/cd4c1907-7407-4674-8ee8-04576d309d43/": [
+    "https://www.esthe-ranking.jp/higashiosaka/shop-detail/fb00430e-c821-4d78-9743-b1c2456551da/": [
       "長田駅"
     ],
     "https://www.esthe-ranking.jp/higashiosaka/shop-detail/3fa64377-b707-4667-824f-9849864f41f8/": [
       "松原市"
     ],
+    "https://www.esthe-ranking.jp/kyobashi/shop-detail/9101047c-f867-4a96-b00a-bcb940fc9af8/": [
+      "京橋駅"
+    ],
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/e053e1b0-78c0-4b13-9ba8-1b625dfa5736/": [
       "京橋駅",
       "枚方市",
       "土居駅"
-    ],
-    "https://www.esthe-ranking.jp/kyobashi/shop-detail/9101047c-f867-4a96-b00a-bcb940fc9af8/": [
-      "京橋駅"
     ],
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/6b874ad0-795a-4178-b8a7-83a670a774e0/": [
       "京橋駅",
@@ -6927,6 +6927,9 @@
       "土居駅",
       "寝屋川市"
     ],
+    "https://www.esthe-ranking.jp/kyobashi/shop-detail/260ee220-684b-41bc-b62d-d8754a5872b6/": [
+      "京橋駅"
+    ],
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/aa7fdf7b-def1-4e3c-a2a7-c0ef758f3764/": [
       "京橋駅",
       "守口市駅",
@@ -6934,9 +6937,6 @@
       "枚方市",
       "土居駅",
       "寝屋川市"
-    ],
-    "https://www.esthe-ranking.jp/kyobashi/shop-detail/260ee220-684b-41bc-b62d-d8754a5872b6/": [
-      "京橋駅"
     ],
     "https://www.esthe-ranking.jp/kyobashi/shop-detail/de4ed6a8-750d-471e-87d0-69c1ced0334a/": [
       "京橋駅",
@@ -7007,13 +7007,13 @@
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/70b9875a-8394-4868-9a4d-d7afcd7c1b35/": [
       "西中島南方駅・南方駅"
     ],
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/": [
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/96d9215d-99be-44a2-8b93-1d66743cbd23/": [
       "西中島南方駅・南方駅"
     ],
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/d514ca9a-e3ae-4411-bcd2-8f753a894fd8/": [
       "西中島南方駅・南方駅"
     ],
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/96d9215d-99be-44a2-8b93-1d66743cbd23/": [
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3c06aaf9-80b2-4f05-b9dc-044457a3d4f8/": [
       "西中島南方駅・南方駅"
     ],
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/ee838a2c-f969-463a-8c87-b9f6136c29b6/": [
@@ -7142,10 +7142,10 @@
     "https://www.esthe-ranking.jp/nishinakajima/shop-detail/553f1f48-e97b-4dcd-a154-82ad67a58be5/": [
       "新大阪駅"
     ],
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/": [
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c32fa6a7-af09-457b-aea4-220e5f1a8b65/": [
       "新大阪駅"
     ],
-    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/c32fa6a7-af09-457b-aea4-220e5f1a8b65/": [
+    "https://www.esthe-ranking.jp/nishinakajima/shop-detail/3885706b-cf41-442e-a5d0-6e034d100ded/": [
       "新大阪駅"
     ],
     "https://www.esthe-ranking.jp/esaka/shop-detail/48e2eb79-c786-4b91-9ce6-e2e8f74207ef/": [
@@ -7160,10 +7160,10 @@
     "https://www.esthe-ranking.jp/esaka/shop-detail/642e6d21-8298-4649-a2b0-a5a0f787b4c6/": [
       "江坂駅"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/b86108a1-b036-4975-8deb-a6d730f1bf01/": [
       "江坂駅"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/b86108a1-b036-4975-8deb-a6d730f1bf01/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/f58cb83b-73fc-461a-befd-88ce73ab5436/": [
       "江坂駅"
     ],
     "https://www.esthe-ranking.jp/esaka/shop-detail/453d448d-6c4c-48fd-aca5-063a28f3981d/": [
@@ -7179,10 +7179,10 @@
     "https://www.esthe-ranking.jp/esaka/shop-detail/21131e4e-e9d4-46fe-a291-c0288cd0f69f/": [
       "江坂駅"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/c1631457-287e-4b38-9f83-a2a7edb189b5/": [
       "江坂駅"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/c1631457-287e-4b38-9f83-a2a7edb189b5/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/008744ea-13f3-4206-987f-170bc11c1f0b/": [
       "江坂駅"
     ],
     "https://www.esthe-ranking.jp/esaka/shop-detail/5396eaa3-ed91-4639-84c4-4cf979179191/": [
@@ -7194,10 +7194,10 @@
     "https://www.esthe-ranking.jp/esaka/shop-detail/f4581973-286a-4933-a403-0810d5cd4135/": [
       "高槻市"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/5b35ebc7-2735-4887-bfa9-063010f23fa1/": [
       "高槻市"
     ],
-    "https://www.esthe-ranking.jp/esaka/shop-detail/5b35ebc7-2735-4887-bfa9-063010f23fa1/": [
+    "https://www.esthe-ranking.jp/esaka/shop-detail/07a22d1c-c55e-4a70-9df6-b6057c0688e2/": [
       "高槻市"
     ],
     "https://www.esthe-ranking.jp/esaka/shop-detail/1dc0e6b4-7f57-430f-9c0a-59fbd8e5183b/": [
@@ -7224,9 +7224,6 @@
     "https://www.esthe-ranking.jp/sakai/shop-detail/68a408b0-7294-4737-8eb6-c9c1cb3496ad/": [
       "堺東駅"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/": [
-      "堺東駅"
-    ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/2e4d9e25-7992-4084-b9aa-8cfef8731dd5/": [
       "堺東駅",
       "なかもず駅",
@@ -7235,6 +7232,9 @@
       "泉佐野市"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/314d8282-ed94-4ece-9bca-0c37fa6db106/": [
+      "堺東駅"
+    ],
+    "https://www.esthe-ranking.jp/sakai/shop-detail/5bcf4c03-1319-4f00-af52-da80160f8073/": [
       "堺東駅"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/ff4add51-45b6-424f-93d4-26d63f25a5c2/": [
@@ -7250,8 +7250,13 @@
     "https://www.esthe-ranking.jp/sakai/shop-detail/115eef01-6881-45da-8c3d-46c46200bf62/": [
       "堺駅"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/": [
+    "https://www.esthe-ranking.jp/sakai/shop-detail/0bf0f6b9-74a2-4117-859a-48579a47c7c3/": [
       "堺駅"
+    ],
+    "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/": [
+      "堺駅",
+      "なかもず駅",
+      "三国ケ丘駅"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/cac906a8-2f31-43b3-9f38-a6980e94d9ee/": [
       "堺駅",
@@ -7259,12 +7264,7 @@
       "住吉区",
       "泉佐野市"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/73e4314b-3fa0-4362-8eaf-0f87146dcb28/": [
-      "堺駅",
-      "なかもず駅",
-      "三国ケ丘駅"
-    ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/0bf0f6b9-74a2-4117-859a-48579a47c7c3/": [
+    "https://www.esthe-ranking.jp/sakai/shop-detail/b2559878-8813-4664-b26e-32d497bd5efb/": [
       "堺駅"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/a4ec9bea-49ee-4420-b6d9-e90681497f2b/": [
@@ -7276,22 +7276,22 @@
     "https://www.esthe-ranking.jp/sakai/shop-detail/804ec155-33cc-42c6-82a8-2bc10892a882/": [
       "なかもず駅"
     ],
+    "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/": [
+      "なかもず駅"
+    ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/e3e984f1-b8d0-443e-a77e-63fe951ed59d/": [
       "なかもず駅"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/204a58bb-c3da-472a-85a4-4edd8bebf463/": [
       "なかもず駅"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/3fabb6eb-28ec-4a23-9a93-0557d0c595ab/": [
-      "なかもず駅"
-    ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/3a605fff-9727-4bcb-b40e-14164a6d99c1/": [
       "なかもず駅"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/": [
+    "https://www.esthe-ranking.jp/sakai/shop-detail/31a21028-0b24-4cd5-8cae-7d88e6cbd02d/": [
       "住吉区"
     ],
-    "https://www.esthe-ranking.jp/sakai/shop-detail/31a21028-0b24-4cd5-8cae-7d88e6cbd02d/": [
+    "https://www.esthe-ranking.jp/sakai/shop-detail/12376db8-adab-45a0-bbfc-109921568daa/": [
       "住吉区"
     ],
     "https://www.esthe-ranking.jp/sakai/shop-detail/0c3a0d25-fcb6-4873-8194-316f0fc4fa32/": [

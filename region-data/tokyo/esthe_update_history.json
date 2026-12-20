@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2026-12-21",
+    "fetchedAt": "2026-12-20T15:04:59.969Z",
+    "added": [],
+    "removed": [
+      "爽やか/上野駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-19",
     "fetchedAt": "2026-12-19T14:55:15.445Z",
     "added": [
@@ -491,14 +501,6 @@
     "removed": [
       "Lovely girl/浅草橋駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-16",
-    "fetchedAt": "2026-11-15T16:06:11.583Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

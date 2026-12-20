@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-21",
+    "fetchedAt": "2026-12-20T15:01:14.504Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-19",
     "fetchedAt": "2026-12-19T14:51:42.909Z",
     "added": [
@@ -578,14 +586,6 @@
       "癒しのアリス（若いスタッフ在籍）/高畑駅",
       "緑の雫/小牧口駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-16",
-    "fetchedAt": "2026-11-15T16:02:59.095Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

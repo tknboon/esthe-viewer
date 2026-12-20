@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-21",
+    "fetchedAt": "2026-12-20T15:13:01.167Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-20",
     "fetchedAt": "2026-12-19T15:03:29.074Z",
     "added": [],
@@ -353,14 +361,6 @@
       "ゆらか/堺東駅",
       "癒しの女神（いやしのめがみ）/江坂駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-17",
-    "fetchedAt": "2026-11-16T19:24:51.481Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
