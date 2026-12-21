@@ -1,5 +1,18 @@
 [
   {
+    "dayKey": "2026-12-22",
+    "fetchedAt": "2026-12-21T18:40:09.707Z",
+    "added": [
+      "Inn11 極上メンズエステ/池袋駅西口（北）"
+    ],
+    "removed": [
+      "サバイサバイ/下赤塚駅",
+      "桜色の午後/鶯谷駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-21",
     "fetchedAt": "2026-12-20T15:04:59.969Z",
     "added": [],
@@ -485,21 +498,6 @@
     ],
     "removed": [
       "桃園/京王八王子駅西口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-17",
-    "fetchedAt": "2026-11-16T19:17:18.865Z",
-    "added": [
-      "Lucky（ラッキー）/護国寺駅",
-      "Royal honey（ロイヤルハニー）/浅草橋駅",
-      "楽だ/大森駅",
-      "緑の雫/護国寺駅"
-    ],
-    "removed": [
-      "Lovely girl/浅草橋駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
