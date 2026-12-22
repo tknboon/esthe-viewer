@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2026-12-23",
+    "fetchedAt": "2026-12-22T16:39:03.643Z",
+    "added": [],
+    "removed": [
+      "しあわせリラク/十三駅西出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-22",
     "fetchedAt": "2026-12-21T18:49:22.176Z",
     "added": [
@@ -337,21 +347,6 @@
     "fetchedAt": "2026-11-19T18:09:03.676Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-19",
-    "fetchedAt": "2026-11-18T17:56:34.235Z",
-    "added": [
-      "stella（ステラ）/西中島南方駅1番出口",
-      "桜色リフレ（さくらいろリフレ）/動物園前駅9番",
-      "爽やかSPA/布施駅北口",
-      "夜姬/天神橋筋六丁目駅13番出口"
-    ],
-    "removed": [
-      "LOVEクリニック/枚方市駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
