@@ -1,5 +1,19 @@
 [
   {
+    "dayKey": "2026-12-24",
+    "fetchedAt": "2026-12-23T16:29:27.923Z",
+    "added": [
+      "Sweet 笑顔/堺東駅",
+      "心楽 （ここら）/天神橋筋六丁目駅"
+    ],
+    "removed": [
+      "MilkPeach（ミルクピーチ）/守口市駅",
+      "YOLU SPA/新大阪駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-23",
     "fetchedAt": "2026-12-22T16:39:03.643Z",
     "added": [],
@@ -338,14 +352,6 @@
     "added": [
       "未來/河内天美駅"
     ],
-    "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-20",
-    "fetchedAt": "2026-11-19T18:09:03.676Z",
-    "added": [],
     "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
