@@ -1,5 +1,18 @@
 [
   {
+    "dayKey": "2026-12-25",
+    "fetchedAt": "2026-12-24T16:11:23.102Z",
+    "added": [
+      "楽だ/町田駅"
+    ],
+    "removed": [
+      "Peony/拝島駅北口",
+      "お困り少女/浜松町駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-24",
     "fetchedAt": "2026-12-23T16:20:11.906Z",
     "added": [
@@ -471,20 +484,6 @@
       "桃色吐息/池袋駅",
       "醉傾城/亀戸駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-20",
-    "fetchedAt": "2026-11-19T18:00:24.157Z",
-    "added": [
-      "love Time/国分寺駅",
-      "Sexy Love（セクシーラブ）/新大久保駅",
-      "ピンクgirl倶楽部/国分寺駅",
-      "月逢（つきあい）/金町駅南口",
-      "夜桜 極上メンズエステ/立川駅南口"
-    ],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
