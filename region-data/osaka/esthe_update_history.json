@@ -1,5 +1,18 @@
 [
   {
+    "dayKey": "2026-12-26",
+    "fetchedAt": "2026-12-25T16:23:36.341Z",
+    "added": [
+      "マッサーかち盛り/西中島南方駅1番出口",
+      "玫瑰園/堺筋本町駅"
+    ],
+    "removed": [
+      "個室でまったり王/西中島南方駅1番出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-25",
     "fetchedAt": "2026-12-24T16:20:07.438Z",
     "added": [
@@ -343,16 +356,6 @@
     "fetchedAt": "2026-11-22T17:03:03.047Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-22",
-    "fetchedAt": "2026-11-21T16:48:28.473Z",
-    "added": [],
-    "removed": [
-      "まんきつガール/谷町九丁目駅1番出口"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

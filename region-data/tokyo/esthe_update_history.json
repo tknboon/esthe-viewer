@@ -1,5 +1,19 @@
 [
   {
+    "dayKey": "2026-12-26",
+    "fetchedAt": "2026-12-25T16:16:38.081Z",
+    "added": [
+      "恋の雫/門前仲町駅4番出口"
+    ],
+    "removed": [
+      "Only one/門前仲町駅4番出口",
+      "PURE恋/中野駅",
+      "ハッピーの時/木場駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-25",
     "fetchedAt": "2026-12-24T16:11:23.102Z",
     "added": [
@@ -467,22 +481,6 @@
     "added": [],
     "removed": [
       "キャンディ/八王子駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-21",
-    "fetchedAt": "2026-11-20T17:34:35.929Z",
-    "added": [
-      "ラベンダーの香り/自由が丘駅",
-      "秋色物語/蓮沼駅",
-      "美少女/尾久駅",
-      "和（なごみ）/蒲田駅西口"
-    ],
-    "removed": [
-      "桃色吐息/池袋駅",
-      "醉傾城/亀戸駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
