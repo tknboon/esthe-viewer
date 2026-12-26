@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2026-12-27",
+    "fetchedAt": "2026-12-26T15:40:48.948Z",
+    "added": [],
+    "removed": [
+      "プリンプリン/堺筋本町駅3番出口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-26",
     "fetchedAt": "2026-12-25T16:23:36.341Z",
     "added": [
@@ -348,14 +358,6 @@
     "removed": [
       "美咲/西中島南方駅1番出口"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-23",
-    "fetchedAt": "2026-11-22T17:03:03.047Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

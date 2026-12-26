@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-27",
+    "fetchedAt": "2026-12-26T15:33:41.468Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-26",
     "fetchedAt": "2026-12-25T16:16:38.081Z",
     "added": [
@@ -472,16 +480,6 @@
     "fetchedAt": "2026-11-22T16:55:23.627Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-22",
-    "fetchedAt": "2026-11-21T16:38:49.357Z",
-    "added": [],
-    "removed": [
-      "キャンディ/八王子駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

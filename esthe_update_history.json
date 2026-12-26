@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-27",
+    "fetchedAt": "2026-12-26T15:30:15.053Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-26",
     "fetchedAt": "2026-12-25T16:13:16.245Z",
     "added": [
@@ -574,16 +582,6 @@
     "fetchedAt": "2026-11-22T16:52:28.194Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-22",
-    "fetchedAt": "2026-11-21T16:35:04.487Z",
-    "added": [],
-    "removed": [
-      "Romance～ロマンス～/平針駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
