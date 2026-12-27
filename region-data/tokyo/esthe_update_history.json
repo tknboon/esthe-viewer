@@ -1,5 +1,17 @@
 [
   {
+    "dayKey": "2026-12-28",
+    "fetchedAt": "2026-12-27T15:54:40.930Z",
+    "added": [],
+    "removed": [
+      "Emi/御徒町駅南口",
+      "HAPPY GIRLS/巣鴨駅",
+      "美人ランド（びじんランド）/上野駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-27",
     "fetchedAt": "2026-12-26T15:33:41.468Z",
     "added": [],
@@ -472,14 +484,6 @@
     "removed": [
       "アジアンフィーリング/西武新宿駅"
     ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-23",
-    "fetchedAt": "2026-11-22T16:55:23.627Z",
-    "added": [],
-    "removed": [],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

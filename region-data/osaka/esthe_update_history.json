@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-28",
+    "fetchedAt": "2026-12-27T16:03:06.737Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-27",
     "fetchedAt": "2026-12-26T15:40:48.948Z",
     "added": [],
@@ -347,16 +355,6 @@
     "removed": [
       "ぐりくり女子/谷町九丁目駅1番出口",
       "セクシーすきぴ/江坂駅"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-24",
-    "fetchedAt": "2026-11-23T21:03:03.976Z",
-    "added": [],
-    "removed": [
-      "美咲/西中島南方駅1番出口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
