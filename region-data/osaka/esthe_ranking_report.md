@@ -1,13 +1,13 @@
 # esthe-ranking osaka monitor
 
-- checked_at: 2026-12-27T16:03:06.737Z
+- checked_at: 2026-12-28T19:54:33.926Z
 - sources: https://www.esthe-ranking.jp/osakakita/asian/, https://www.esthe-ranking.jp/tenma/asian/, https://www.esthe-ranking.jp/honmachi/asian/, https://www.esthe-ranking.jp/shinsaibashi/asian/, https://www.esthe-ranking.jp/osakaminami/asian/, https://www.esthe-ranking.jp/tanikyu/asian/, https://www.esthe-ranking.jp/higashiosaka/asian/, https://www.esthe-ranking.jp/kyobashi/asian/, https://www.esthe-ranking.jp/juso/asian/, https://www.esthe-ranking.jp/nishinakajima/asian/, https://www.esthe-ranking.jp/esaka/asian/, https://www.esthe-ranking.jp/sakai/asian/
 - title: 【2026年12月最新】大阪キタ・梅田エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】天満・南森町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】本町・堺筋本町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】心斎橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】難波・日本橋エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】谷町九丁目エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】東大阪・八尾エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】京橋・守口エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】十三・西淀川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】西中島・新大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】江坂・豊中エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング / 【2026年12月最新】堺・南大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-- count_text: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=13件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=45件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=25件 | https://www.esthe-ranking.jp/kyobashi/asian/=24件 | https://www.esthe-ranking.jp/juso/asian/=10件 | https://www.esthe-ranking.jp/nishinakajima/asian/=47件 | https://www.esthe-ranking.jp/esaka/asian/=20件 | https://www.esthe-ranking.jp/sakai/asian/=28件
-- matched_store_count: 263
-- matched_link_count: 269
-- detail_page_count: 269
-- detailed_store_count: 269
+- count_text: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=14件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=45件 | https://www.esthe-ranking.jp/tanikyu/asian/=19件 | https://www.esthe-ranking.jp/higashiosaka/asian/=29件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=10件 | https://www.esthe-ranking.jp/nishinakajima/asian/=47件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=29件
+- matched_store_count: 269
+- matched_link_count: 276
+- detail_page_count: 276
+- detailed_store_count: 276
 
 ## Source Summaries
 - url: https://www.esthe-ranking.jp/osakakita/asian/
@@ -17,9 +17,9 @@
   - matched_link_count: 14
 - url: https://www.esthe-ranking.jp/tenma/asian/
   - title: 【2026年12月最新】天満・南森町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 13件
-  - matched_store_count: 13
-  - matched_link_count: 13
+  - count_text: 14件
+  - matched_store_count: 14
+  - matched_link_count: 14
 - url: https://www.esthe-ranking.jp/honmachi/asian/
   - title: 【2026年12月最新】本町・堺筋本町エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 21件
@@ -37,19 +37,19 @@
   - matched_link_count: 45
 - url: https://www.esthe-ranking.jp/tanikyu/asian/
   - title: 【2026年12月最新】谷町九丁目エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 18件
-  - matched_store_count: 18
-  - matched_link_count: 18
+  - count_text: 19件
+  - matched_store_count: 19
+  - matched_link_count: 19
 - url: https://www.esthe-ranking.jp/higashiosaka/asian/
   - title: 【2026年12月最新】東大阪・八尾エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
+  - count_text: 29件
+  - matched_store_count: 29
+  - matched_link_count: 29
+- url: https://www.esthe-ranking.jp/kyobashi/asian/
+  - title: 【2026年12月最新】京橋・守口エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 25件
   - matched_store_count: 25
   - matched_link_count: 25
-- url: https://www.esthe-ranking.jp/kyobashi/asian/
-  - title: 【2026年12月最新】京橋・守口エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 24件
-  - matched_store_count: 24
-  - matched_link_count: 24
 - url: https://www.esthe-ranking.jp/juso/asian/
   - title: 【2026年12月最新】十三・西淀川エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
   - count_text: 10件
@@ -62,27 +62,36 @@
   - matched_link_count: 47
 - url: https://www.esthe-ranking.jp/esaka/asian/
   - title: 【2026年12月最新】江坂・豊中エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 20件
-  - matched_store_count: 20
-  - matched_link_count: 20
+  - count_text: 19件
+  - matched_store_count: 19
+  - matched_link_count: 19
 - url: https://www.esthe-ranking.jp/sakai/asian/
   - title: 【2026年12月最新】堺・南大阪エリア アジアンエステ店ランキング【毎日更新】 - 全国メンズエステランキング
-  - count_text: 28件
-  - matched_store_count: 27
-  - matched_link_count: 28
+  - count_text: 29件
+  - matched_store_count: 28
+  - matched_link_count: 29
 
 ## Added
-- none
+- ABC/布施駅・長田駅・近鉄八尾駅・藤井寺駅・高井田駅
+- ラブ楽園/中崎町駅
+- 甘い誘惑/布施駅
+- 桜咲く/布施駅
+- 夢華/天王寺駅・鶴橋駅・喜連瓜破駅
+- 凛花/枚方市駅・京橋駅・守口駅・大日駅
+- 琥珀の夢（こはくのゆめ）/吉田駅
 
 ## Removed
-- none
+- ほろ酔い夜/江坂駅・茨木市駅・高槻駅
 
 ## Changed
-- none
+- 掲載件数表示: https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=13件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=45件 | https://www.esthe-ranking.jp/tanikyu/asian/=18件 | https://www.esthe-ranking.jp/higashiosaka/asian/=25件 | https://www.esthe-ranking.jp/kyobashi/asian/=24件 | https://www.esthe-ranking.jp/juso/asian/=10件 | https://www.esthe-ranking.jp/nishinakajima/asian/=47件 | https://www.esthe-ranking.jp/esaka/asian/=20件 | https://www.esthe-ranking.jp/sakai/asian/=28件 -> https://www.esthe-ranking.jp/osakakita/asian/=14件 | https://www.esthe-ranking.jp/tenma/asian/=14件 | https://www.esthe-ranking.jp/honmachi/asian/=21件 | https://www.esthe-ranking.jp/shinsaibashi/asian/=4件 | https://www.esthe-ranking.jp/osakaminami/asian/=45件 | https://www.esthe-ranking.jp/tanikyu/asian/=19件 | https://www.esthe-ranking.jp/higashiosaka/asian/=29件 | https://www.esthe-ranking.jp/kyobashi/asian/=25件 | https://www.esthe-ranking.jp/juso/asian/=10件 | https://www.esthe-ranking.jp/nishinakajima/asian/=47件 | https://www.esthe-ranking.jp/esaka/asian/=19件 | https://www.esthe-ranking.jp/sakai/asian/=29件
+- 店舗リンク数: 269 -> 276
+- 詳細取得件数: 269 -> 276
 
 ## Current Stores
 - 20代Baby
 - 48手
+- ABC
 - Ageless（エ一ジレス）
 - ALFA by theSea（アルファバイザシー）
 - Alice（アリス）
@@ -203,7 +212,6 @@
 - ベトナム姫ちゃん
 - ベリーベリー
 - ぺろりんガール
-- ほろ酔い夜
 - ホワイトローズ
 - マッサーかち盛り
 - ミナミ
@@ -219,6 +227,7 @@
 - ユフラ
 - ラブラブガールズ
 - ラブラブの部屋
+- ラブ楽園
 - ラベンダー
 - リラックス森
 - リラマ～RiRaMa～
@@ -240,6 +249,7 @@
 - 楽の屋
 - 楽楽
 - 甘いツボ蜜
+- 甘い誘惑
 - 丸美（まるみ）
 - 頑張ろYes
 - 喜
@@ -254,6 +264,7 @@
 - 江坂学園
 - 江南（カンナム）
 - 桜～sakura～
+- 桜咲く
 - 桜色リフレ（さくらいろリフレ）
 - 私の名前はナクシク
 - 秋桜（Fall cherry tree）
@@ -317,6 +328,7 @@
 - 夢の吻
 - 夢の恋
 - 夢一夜 （ゆめいちや）
+- 夢華
 - 夢恋
 - 夜の秘密
 - 夜来香
@@ -342,5 +354,7 @@
 - 恋人デートエステ
 - 恋人の吻
 - 浪漫（ロマン）
+- 凛花
+- 琥珀の夢（こはくのゆめ）
 - 玫瑰園
 - 鑫（しん）

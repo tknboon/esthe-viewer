@@ -1,5 +1,20 @@
 [
   {
+    "dayKey": "2026-12-29",
+    "fetchedAt": "2026-12-28T19:47:17.523Z",
+    "added": [
+      "Dandy room/練馬駅西口",
+      "ドキドキ/武蔵小金井駅"
+    ],
+    "removed": [
+      "Crescent/三鷹駅・吉祥寺駅",
+      "Sweet 笑顔/新小岩駅",
+      "ナーラック/池袋駅西口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-28",
     "fetchedAt": "2026-12-27T15:54:40.930Z",
     "added": [],
@@ -473,16 +488,6 @@
     ],
     "removed": [
       "Fairy（フエアリー）/中野駅北口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-24",
-    "fetchedAt": "2026-11-23T20:54:15.225Z",
-    "added": [],
-    "removed": [
-      "アジアンフィーリング/西武新宿駅"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
