@@ -1,5 +1,17 @@
 [
   {
+    "dayKey": "2026-12-30",
+    "fetchedAt": "2026-12-29T17:00:34.795Z",
+    "added": [
+      "Emi/御徒町駅南口",
+      "HAPPY GIRLS/巣鴨駅",
+      "美人ランド（びじんランド）/上野駅"
+    ],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-29",
     "fetchedAt": "2026-12-28T19:47:17.523Z",
     "added": [
@@ -473,21 +485,6 @@
       "ハッピーベイビー/目黒駅",
       "ロリポップ/綾瀬駅西口",
       "癒やし家/神田駅西口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-25",
-    "fetchedAt": "2026-11-24T19:58:50.533Z",
-    "added": [
-      "baby girl（ベイビーガール）/綾瀬駅東口",
-      "アジアンフィーリング/西武新宿駅",
-      "元気girl/大井町駅西口",
-      "桃spa/西新井駅"
-    ],
-    "removed": [
-      "Fairy（フエアリー）/中野駅北口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
