@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2026-12-31",
+    "fetchedAt": "2026-12-30T19:32:43.136Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-30",
     "fetchedAt": "2026-12-29T17:00:34.795Z",
     "added": [
@@ -471,20 +479,6 @@
       "五月花/茅場町駅2番口",
       "最高の癒し/池袋駅",
       "蜜恋（みつこい）/久米川駅南口"
-    ],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-26",
-    "fetchedAt": "2026-11-25T19:01:20.823Z",
-    "added": [
-      "COCO/荻窪駅"
-    ],
-    "removed": [
-      "ハッピーベイビー/目黒駅",
-      "ロリポップ/綾瀬駅西口",
-      "癒やし家/神田駅西口"
     ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
