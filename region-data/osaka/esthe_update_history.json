@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2027-01-01",
+    "fetchedAt": "2026-12-31T17:08:37.896Z",
+    "added": [],
+    "removed": [
+      "恋ごこち/東梅田駅"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2026-12-31",
     "fetchedAt": "2026-12-30T19:40:05.042Z",
     "added": [],
@@ -343,18 +353,6 @@
     "fetchedAt": "2026-11-28T17:31:46.553Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-28",
-    "fetchedAt": "2026-11-27T18:51:45.580Z",
-    "added": [
-      "愛の天使/長田駅1番出口"
-    ],
-    "removed": [
-      "リラクゼーション ピーチ/布施駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
