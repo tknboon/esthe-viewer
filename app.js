@@ -109,6 +109,7 @@ const selectedMapLink = document.querySelector("#selectedMapLink");
 const selectedListingLink = document.querySelector("#selectedListingLink");
 const favoriteToggleButton = document.querySelector("#favoriteToggleButton");
 const candidateToggleButton = document.querySelector("#candidateToggleButton");
+const reviewTagGroupsContainer = document.querySelector("#reviewTagGroups");
 const centerLocationButton = document.querySelector("#centerLocationButton");
 const excludeToggleButton = document.querySelector("#excludeToggleButton");
 const storeProfileToolbar = document.querySelector("#storeProfileToolbar");
@@ -214,6 +215,7 @@ function init() {
     renderLastUpdated();
     renderStoreStats();
     renderUpdateHistory();
+    initReviewTagGroups();
     setDefaultReviewValues();
     bindEvents();
     applyFilters();
@@ -3362,9 +3364,28 @@ function renderReviewItem(review, reviewKey) {
         ${renderReviewDetail("サービス", formatScore(review.serviceRating))}
         ${renderReviewDetail("総合", formatScore(review.overallRating))}
       </div>
+      ${renderReviewTagBadges(review)}
       ${review.comment ? `<p class="review-comment">${escapeHtml(review.comment)}</p>` : ""}
     </article>
   `;
+}
+
+function renderReviewTagBadges(review) {
+  const groups = REVIEW_TAG_CATEGORIES
+    .map((cat) => {
+      const raw = review?.[cat.key];
+      const values = cat.multi
+        ? (Array.isArray(raw) ? raw.filter(Boolean) : [])
+        : (raw ? [String(raw)] : []);
+      if (!values.length) return "";
+      const chips = values
+        .map((value) => `<span class="review-tag-badge">${escapeHtml(value)}</span>`)
+        .join("");
+      return `<div class="review-tag-badge-group"><span class="review-tag-badge-label">${escapeHtml(cat.label)}</span>${chips}</div>`;
+    })
+    .filter(Boolean);
+  if (!groups.length) return "";
+  return `<div class="review-tag-badges">${groups.join("")}</div>`;
 }
 
 function handleReviewSubmit(event) {
@@ -3385,6 +3406,12 @@ function handleReviewSubmit(event) {
   const serviceRating = Number(reviewServiceRatingInput.value || 5);
   const overallRating = Number(reviewOverallRatingInput.value || 5);
 
+  const draftTags = collectReviewTagsFromForm();
+  const hasAnyTag = REVIEW_TAG_CATEGORIES.some((cat) => {
+    const value = draftTags[cat.key];
+    return cat.multi ? (Array.isArray(value) && value.length > 0) : Boolean(value);
+  });
+
   const hasReviewContent =
     author ||
     nationality ||
@@ -3393,6 +3420,7 @@ function handleReviewSubmit(event) {
     shower ||
     massage ||
     comment ||
+    hasAnyTag ||
     faceRating !== 5 ||
     bodyRating !== 5 ||
     personalityRating !== 5 ||
@@ -3430,6 +3458,7 @@ function handleReviewSubmit(event) {
     serviceRating,
     overallRating,
     comment,
+    ...draftTags,
     createdAt: existing?.createdAt || new Date().toISOString(),
     ...(existing ? { updatedAt: new Date().toISOString() } : {}),
   };
@@ -3512,6 +3541,7 @@ function beginReviewEdit(button) {
   reviewServiceRatingInput.value = String(review.serviceRating ?? 5);
   reviewOverallRatingInput.value = String(review.overallRating ?? 5);
   reviewCommentInput.value = review.comment || "";
+  applyReviewTagsToForm(review);
 
   reviewSubmitButton.textContent = "レビューを更新";
   setReviewEditing(true, true);
@@ -3641,6 +3671,102 @@ function setDefaultReviewValues() {
   reviewPersonalityRatingInput.value = "5";
   reviewServiceRatingInput.value = "5";
   reviewOverallRatingInput.value = "5";
+  resetReviewTagGroups();
+}
+
+const REVIEW_TAG_CATEGORIES = [
+  { key: "impressionTags", label: "印象", multi: true, options: ["明るい", "よくしゃべる", "積極的", "おとなしめ", "笑顔"] },
+  { key: "looksTags", label: "外見", multi: true, options: ["細身・スタイル良", "標準", "ぽっちゃり", "可愛い系", "きれい系", "年上系", "若い", "高身長"] },
+  { key: "foreplayTags", label: "密着・前戯", multi: true, options: ["密着シャワー", "ディープキス", "乳首舐め", "玉舐め", "パイズリ", "指入れ可", "胸お触り可", "下お触り可", "イチャイチャ"] },
+  { key: "fellatioTags", label: "フェラ", multi: true, options: ["生フェラ", "ゴムフェラ", "フェラなし", "焦らしフェラ", "フェラ上手"] },
+  { key: "intercourseTags", label: "挿入", multi: true, options: ["生挿入", "ゴム挿入", "挿入なし", "素股のみ"] },
+  { key: "finishPosition", label: "フィニッシュ体位", multi: false, options: ["騎乗位", "正常位", "バック", "素股", "パイズリ", "手コキ", "口内", "顔射"] },
+  { key: "massageQuality", label: "マッサージ評価", multi: false, options: ["丁寧", "普通", "痛い", "時短", "なし"] },
+  { key: "language", label: "言語", multi: false, options: ["日本語OK", "カタコト日本語", "英語のみ", "カタコト英語", "翻訳アプリ"] },
+];
+
+function initReviewTagGroups() {
+  if (!reviewTagGroupsContainer) return;
+  reviewTagGroupsContainer.innerHTML = REVIEW_TAG_CATEGORIES
+    .map(
+      (cat) => `
+        <fieldset class="review-tag-group" data-tag-key="${escapeHtml(cat.key)}" data-tag-multi="${cat.multi ? "1" : "0"}">
+          <legend class="review-tag-legend">${escapeHtml(cat.label)}</legend>
+          <div class="review-tag-chips">
+            ${cat.options
+              .map(
+                (opt) => `
+                  <button type="button" class="review-tag-chip" data-tag-value="${escapeHtml(opt)}" aria-pressed="false">${escapeHtml(opt)}</button>
+                `
+              )
+              .join("")}
+          </div>
+        </fieldset>
+      `
+    )
+    .join("");
+  reviewTagGroupsContainer.addEventListener("click", handleReviewTagChipClick);
+}
+
+function handleReviewTagChipClick(event) {
+  const chip = event.target.closest(".review-tag-chip");
+  if (!chip) return;
+  event.preventDefault();
+  const group = chip.closest(".review-tag-group");
+  if (!group) return;
+  const multi = group.dataset.tagMulti === "1";
+  const currentlyActive = chip.getAttribute("aria-pressed") === "true";
+
+  if (!multi) {
+    group.querySelectorAll(".review-tag-chip").forEach((sibling) => {
+      sibling.setAttribute("aria-pressed", "false");
+    });
+    chip.setAttribute("aria-pressed", currentlyActive ? "false" : "true");
+  } else {
+    chip.setAttribute("aria-pressed", currentlyActive ? "false" : "true");
+  }
+}
+
+function resetReviewTagGroups() {
+  if (!reviewTagGroupsContainer) return;
+  reviewTagGroupsContainer.querySelectorAll(".review-tag-chip").forEach((chip) => {
+    chip.setAttribute("aria-pressed", "false");
+  });
+}
+
+function applyReviewTagsToForm(review) {
+  if (!reviewTagGroupsContainer) return;
+  for (const cat of REVIEW_TAG_CATEGORIES) {
+    const group = reviewTagGroupsContainer.querySelector(`[data-tag-key="${cat.key}"]`);
+    if (!group) continue;
+    const raw = review?.[cat.key];
+    const values = cat.multi
+      ? (Array.isArray(raw) ? raw : [])
+      : (raw ? [String(raw)] : []);
+    group.querySelectorAll(".review-tag-chip").forEach((chip) => {
+      chip.setAttribute("aria-pressed", values.includes(chip.dataset.tagValue) ? "true" : "false");
+    });
+  }
+}
+
+function collectReviewTagsFromForm() {
+  const result = {};
+  if (!reviewTagGroupsContainer) {
+    for (const cat of REVIEW_TAG_CATEGORIES) result[cat.key] = cat.multi ? [] : "";
+    return result;
+  }
+  for (const cat of REVIEW_TAG_CATEGORIES) {
+    const group = reviewTagGroupsContainer.querySelector(`[data-tag-key="${cat.key}"]`);
+    if (!group) {
+      result[cat.key] = cat.multi ? [] : "";
+      continue;
+    }
+    const activeValues = Array.from(group.querySelectorAll('.review-tag-chip[aria-pressed="true"]')).map(
+      (chip) => chip.dataset.tagValue
+    );
+    result[cat.key] = cat.multi ? activeValues : (activeValues[0] || "");
+  }
+  return result;
 }
 
 function getTodayString() {
