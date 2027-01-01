@@ -65,8 +65,9 @@ for (const region of regions) {
 }
 
 async function fileVersion(relativePath) {
-  const content = await fs.readFile(path.join(ROOT, relativePath));
-  return crypto.createHash("sha256").update(content).digest("hex").slice(0, 12);
+  const content = await fs.readFile(path.join(ROOT, relativePath), "utf8");
+  const normalized = content.replace(/\r\n/g, "\n");
+  return crypto.createHash("sha256").update(normalized, "utf8").digest("hex").slice(0, 12);
 }
 
 function replaceRequired(source, target, replacement) {
