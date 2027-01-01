@@ -2946,7 +2946,7 @@ function renderStoreProfileSummary(row) {
     profile.sms ? `<span>SMS: ${escapeHtml(profile.sms)}</span>` : "",
     profile.menu ? `<span>メニュー: ${escapeHtml(profile.menu)}</span>` : "",
     profile.disclosure ? `<span>明示: ${escapeHtml(profile.disclosure)}</span>` : "",
-    profile.guideClarity ? `<span class="${profile.guideClarity === "あり" ? "profile-positive" : ""}">真心: ${escapeHtml(profile.guideClarity)}</span>`
+    profile.guideClarity ? `<span class="${profile.guideClarity === "あり" ? "profile-positive" : ""}">本番: ${escapeHtml(profile.guideClarity)}</span>`
       : "",
   ].filter(Boolean);
   selectedStoreProfileMeta.innerHTML = parts.join(" / ");
