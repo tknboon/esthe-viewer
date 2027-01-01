@@ -2072,22 +2072,22 @@ th {
   --bg-0: #fff0f6;
   --bg-1: #f5e1ff;
   --bg-2: #ffe9d6;
-  --panel: rgba(255, 255, 255, 0.78);
-  --panel-strong: rgba(255, 255, 255, 0.94);
-  --surface: rgba(255, 235, 245, 0.78);
-  --surface-strong: rgba(255, 220, 235, 0.92);
-  --text: #3d1a2c;
-  --muted: #a06d84;
-  --line: rgba(255, 150, 190, 0.3);
-  --accent: #ff76a8;
-  --accent-strong: #ff4d8f;
-  --accent-soft: rgba(255, 118, 168, 0.18);
-  --teal: #7fddc3;
-  --gold: #ffd166;
-  --lavender: #c7a8ff;
-  --peach: #ffb892;
-  --shadow: 0 24px 56px rgba(255, 118, 168, 0.22);
-  --shadow-soft: 0 12px 32px rgba(199, 168, 255, 0.18);
+  --panel: rgba(255, 255, 255, 0.88);
+  --panel-strong: rgba(255, 255, 255, 0.96);
+  --surface: rgba(255, 235, 245, 0.88);
+  --surface-strong: rgba(255, 220, 235, 0.96);
+  --text: #2a0f1d;
+  --muted: #7d3e5e;
+  --line: rgba(196, 92, 139, 0.32);
+  --accent: #e84a87;
+  --accent-strong: #c42c6a;
+  --accent-soft: rgba(232, 74, 135, 0.16);
+  --teal: #4fc4a8;
+  --gold: #e6a93c;
+  --lavender: #a384d9;
+  --peach: #ff9366;
+  --shadow: 0 24px 56px rgba(232, 74, 135, 0.22);
+  --shadow-soft: 0 12px 32px rgba(163, 132, 217, 0.2);
   --focus-ring: 0 0 0 2px #fff, 0 0 0 4px var(--accent);
 }
 
@@ -2114,18 +2114,14 @@ body {
 .hero h1,
 .hero .hero-title {
   font-family: "Mochiy Pop One", "Zen Maru Gothic", sans-serif;
-  background: linear-gradient(135deg, #ff4d8f 0%, #c7a8ff 55%, #ff76a8 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+  color: #c42c6a;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 
 .hero h1::after,
 .hero .hero-title::after {
   content: " ✨";
-  -webkit-text-fill-color: #ffd166;
-  color: #ffd166;
+  color: #e6a93c;
 }
 
 /* region-switcher */
@@ -2200,12 +2196,12 @@ body {
 .mini-label,
 .input-label,
 .field-label {
-  color: #b9628a;
+  color: #8a2f58;
 }
 
 .analytics-total {
   font-family: "Mochiy Pop One", sans-serif;
-  color: #ff4d8f;
+  color: #c42c6a;
 }
 
 /* テキスト系の既定色を上書き */
@@ -2242,9 +2238,9 @@ body {
 .icon-action,
 .map-list-item,
 .chip {
-  background: rgba(255, 255, 255, 0.78) !important;
-  color: #b9628a !important;
-  border-color: rgba(255, 150, 190, 0.35) !important;
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: #8a2f58 !important;
+  border-color: rgba(196, 92, 139, 0.4) !important;
 }
 
 .action-link:hover,
@@ -2290,14 +2286,14 @@ body {
 
 .review-tag-badge {
   background: linear-gradient(135deg, #ffe5ef, #f5e1ff) !important;
-  border-color: rgba(255, 150, 190, 0.38) !important;
-  color: #b9628a !important;
+  border-color: rgba(196, 92, 139, 0.4) !important;
+  color: #8a2f58 !important;
 }
 
 .review-tag-chip {
   background: #fff !important;
-  color: #b9628a !important;
-  border-color: rgba(255, 150, 190, 0.3) !important;
+  color: #8a2f58 !important;
+  border-color: rgba(196, 92, 139, 0.35) !important;
 }
 
 .review-tag-chip[aria-pressed="true"] {
@@ -2313,18 +2309,18 @@ body {
 }
 
 .all-review-store {
-  color: #ff4d8f !important;
+  color: #c42c6a !important;
 }
 
 .all-review-stars {
-  color: #ffc24d !important;
+  color: #e6a93c !important;
 }
 
 /* 地図オーバーレイ */
 .map-overlay-button {
-  background: rgba(255, 255, 255, 0.94) !important;
-  color: #b9628a !important;
-  border-color: rgba(255, 150, 190, 0.45) !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #8a2f58 !important;
+  border-color: rgba(196, 92, 139, 0.45) !important;
 }
 
 /* 区切り */
@@ -2351,24 +2347,18 @@ hr {
   border-color: #fff !important;
 }
 
-/* 装飾 */
+/* 装飾 (静止) */
 .hero::after {
   content: "🦄";
   position: absolute;
   top: 10px;
   right: 16px;
   font-size: 26px;
-  animation: pop-bounce 2.4s ease-in-out infinite;
 }
 
 .hero {
   position: relative;
   overflow: visible;
-}
-
-@keyframes pop-bounce {
-  0%, 100% { transform: translateY(0) rotate(-6deg); }
-  50% { transform: translateY(-4px) rotate(6deg); }
 }
 
 /* empty state を可愛く */
