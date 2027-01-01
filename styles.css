@@ -2062,3 +2062,349 @@ th {
     padding: 12px;
   }
 }
+
+/* ============================================================ */
+/* POP & CUTE theme override (末尾レイヤー)                      */
+/* ============================================================ */
+@import url("https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap");
+
+:root {
+  --bg-0: #fff0f6;
+  --bg-1: #f5e1ff;
+  --bg-2: #ffe9d6;
+  --panel: rgba(255, 255, 255, 0.78);
+  --panel-strong: rgba(255, 255, 255, 0.94);
+  --surface: rgba(255, 235, 245, 0.78);
+  --surface-strong: rgba(255, 220, 235, 0.92);
+  --text: #3d1a2c;
+  --muted: #a06d84;
+  --line: rgba(255, 150, 190, 0.3);
+  --accent: #ff76a8;
+  --accent-strong: #ff4d8f;
+  --accent-soft: rgba(255, 118, 168, 0.18);
+  --teal: #7fddc3;
+  --gold: #ffd166;
+  --lavender: #c7a8ff;
+  --peach: #ffb892;
+  --shadow: 0 24px 56px rgba(255, 118, 168, 0.22);
+  --shadow-soft: 0 12px 32px rgba(199, 168, 255, 0.18);
+  --focus-ring: 0 0 0 2px #fff, 0 0 0 4px var(--accent);
+}
+
+body {
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 10% 0%, rgba(199, 168, 255, 0.34), transparent 60%),
+    radial-gradient(900px 500px at 90% 20%, rgba(255, 209, 102, 0.28), transparent 55%),
+    radial-gradient(800px 500px at 50% 100%, rgba(127, 221, 195, 0.18), transparent 60%),
+    linear-gradient(180deg, #fff0f6 0%, #f5e1ff 48%, #ffe9d6 100%);
+  background-attachment: fixed;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
+}
+
+/* ヘッダー */
+.hero {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(255, 240, 246, 0.72)),
+    linear-gradient(135deg, var(--accent-soft), rgba(199, 168, 255, 0.2));
+  border: 1px solid rgba(255, 150, 190, 0.35);
+  box-shadow: var(--shadow-soft);
+}
+
+.hero h1,
+.hero .hero-title {
+  font-family: "Mochiy Pop One", "Zen Maru Gothic", sans-serif;
+  background: linear-gradient(135deg, #ff4d8f 0%, #c7a8ff 55%, #ff76a8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.hero h1::after,
+.hero .hero-title::after {
+  content: " ✨";
+  -webkit-text-fill-color: #ffd166;
+  color: #ffd166;
+}
+
+/* region-switcher */
+.region-switcher {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(255, 150, 190, 0.35);
+}
+
+.region-switch-link {
+  color: var(--muted);
+}
+
+.region-switch-link.is-active {
+  background: linear-gradient(135deg, #ff76a8, #c7a8ff);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(255, 118, 168, 0.35);
+}
+
+/* サイドバー & コンテンツのパネル */
+.filters-panel,
+.content-panel > section,
+.map-board,
+.store-card,
+.embed-wrap,
+.profile-map-panel,
+.street-view-panel,
+.review-panel,
+.sidebar-tab-panel,
+.update-history-list,
+.revenue-chart,
+.daily-update-history,
+.all-review-list,
+.location-audit-panel,
+.analytics-head {
+  background: rgba(255, 255, 255, 0.78) !important;
+  color: var(--text);
+  border-color: rgba(255, 150, 190, 0.22);
+  backdrop-filter: blur(10px);
+}
+
+.map-board::before,
+.map-board::after {
+  display: none !important;
+}
+
+/* sidebar tabs */
+.sidebar-tabs {
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(255, 150, 190, 0.22);
+  border-radius: var(--radius-pill);
+  padding: 4px;
+}
+
+.sidebar-tab {
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+  background: transparent;
+  border: none;
+}
+
+.sidebar-tab.is-active {
+  background: linear-gradient(135deg, #ff76a8, #c7a8ff);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(255, 118, 168, 0.3);
+}
+
+.sidebar-tab.is-active::before {
+  content: "♡ ";
+}
+
+/* 見出し・ラベル */
+.mini-label,
+.input-label,
+.field-label {
+  color: #b9628a;
+}
+
+.analytics-total {
+  font-family: "Mochiy Pop One", sans-serif;
+  color: #ff4d8f;
+}
+
+/* テキスト系の既定色を上書き */
+.store-title,
+.store-station,
+.field-value,
+.review-item,
+.all-review-item,
+.update-history-body,
+.hero-meta,
+.status-text {
+  color: var(--text) !important;
+}
+
+/* プライマリボタン */
+.primary-button {
+  background: linear-gradient(135deg, #ff76a8 0%, #ff4d8f 48%, #c7a8ff 100%) !important;
+  border: 1px solid #fff !important;
+  color: #fff !important;
+  box-shadow: 0 10px 24px rgba(255, 77, 143, 0.38), 0 0 0 4px rgba(255, 255, 255, 0.4) inset !important;
+  border-radius: var(--radius-pill) !important;
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 700;
+}
+
+.primary-button:hover {
+  box-shadow: 0 14px 28px rgba(255, 77, 143, 0.5), 0 0 0 4px rgba(255, 255, 255, 0.5) inset !important;
+}
+
+/* アクションリンク系 */
+.action-link,
+.secondary-link,
+.focus-button,
+.icon-action,
+.map-list-item,
+.chip {
+  background: rgba(255, 255, 255, 0.78) !important;
+  color: #b9628a !important;
+  border-color: rgba(255, 150, 190, 0.35) !important;
+}
+
+.action-link:hover,
+.secondary-link:hover,
+.focus-button:hover,
+.map-list-item:hover,
+.chip:hover {
+  background: #fff !important;
+  color: var(--accent-strong) !important;
+  border-color: var(--accent) !important;
+}
+
+.action-link.primary,
+.map-list-item.is-active,
+.chip.is-active,
+.focus-button:hover {
+  background: linear-gradient(135deg, #ff76a8, #c7a8ff) !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+/* テキスト入力 */
+.text-input,
+.text-area,
+.select-input {
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: var(--text) !important;
+  border-color: rgba(255, 150, 190, 0.35) !important;
+}
+
+.text-input:focus,
+.text-area:focus,
+.select-input:focus {
+  background: #fff !important;
+  border-color: var(--accent) !important;
+}
+
+/* レビューカード */
+.review-item {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(255, 150, 190, 0.28) !important;
+}
+
+.review-tag-badge {
+  background: linear-gradient(135deg, #ffe5ef, #f5e1ff) !important;
+  border-color: rgba(255, 150, 190, 0.38) !important;
+  color: #b9628a !important;
+}
+
+.review-tag-chip {
+  background: #fff !important;
+  color: #b9628a !important;
+  border-color: rgba(255, 150, 190, 0.3) !important;
+}
+
+.review-tag-chip[aria-pressed="true"] {
+  background: linear-gradient(135deg, #ff76a8, #c7a8ff) !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+/* リスト/カード */
+.all-review-item {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(255, 150, 190, 0.26) !important;
+}
+
+.all-review-store {
+  color: #ff4d8f !important;
+}
+
+.all-review-stars {
+  color: #ffc24d !important;
+}
+
+/* 地図オーバーレイ */
+.map-overlay-button {
+  background: rgba(255, 255, 255, 0.94) !important;
+  color: #b9628a !important;
+  border-color: rgba(255, 150, 190, 0.45) !important;
+}
+
+/* 区切り */
+hr {
+  border-color: rgba(255, 150, 190, 0.28);
+}
+
+/* ハートのアイコンアクション（選択時のピンク色に調整） */
+.icon-action.is-active {
+  background: linear-gradient(135deg, #ff76a8, #ff4d8f) !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+.icon-action.is-candidate {
+  background: linear-gradient(135deg, #7fddc3, #3ddc84) !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+.icon-action.is-excluded {
+  background: linear-gradient(135deg, #d0c7de, #a098ad) !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+/* 装飾 */
+.hero::after {
+  content: "🦄";
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-size: 26px;
+  animation: pop-bounce 2.4s ease-in-out infinite;
+}
+
+.hero {
+  position: relative;
+  overflow: visible;
+}
+
+@keyframes pop-bounce {
+  0%, 100% { transform: translateY(0) rotate(-6deg); }
+  50% { transform: translateY(-4px) rotate(6deg); }
+}
+
+/* empty state を可愛く */
+.empty-state {
+  color: var(--muted);
+}
+
+.empty-state::before {
+  content: "🌸 ";
+}
+
+/* 小さな装飾キラキラ（パネル角） */
+.filters-panel::before {
+  content: "✨";
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.filters-panel {
+  position: relative;
+}
+
+/* スクロールバー (Webkit) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff76a8, #c7a8ff);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.4);
+}
