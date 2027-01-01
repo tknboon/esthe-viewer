@@ -1,5 +1,13 @@
 [
   {
+    "dayKey": "2027-01-02",
+    "fetchedAt": "2027-01-01T17:04:40.729Z",
+    "added": [],
+    "removed": [],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2027-01-01",
     "fetchedAt": "2026-12-31T16:57:51.307Z",
     "added": [],
@@ -534,30 +542,6 @@
     "fetchedAt": "2026-11-28T17:20:53.365Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-28",
-    "fetchedAt": "2026-11-27T18:40:25.935Z",
-    "added": [
-      "Eden Touch エデンタッチ/三河豊田駅",
-      "Healing Space Easen（イーゼン）/栄駅12番出口",
-      "かわいい女の子/高畑駅",
-      "ダイヤモンド/平針駅1番口",
-      "ひな/新舞子駅",
-      "ユリア/大門駅",
-      "言えない夜/岡崎駅",
-      "約束の内緒/鳴海駅",
-      "誘惑天使/岡崎駅"
-    ],
-    "removed": [
-      "Jasmine/高畑駅",
-      "ももいろ天使/豊田市駅",
-      "幸運/平針駅1番口",
-      "秋ノ恋人/名古屋駅",
-      "絶叫治療院/三河豊田駅"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }

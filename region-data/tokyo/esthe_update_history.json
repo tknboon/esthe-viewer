@@ -1,5 +1,15 @@
 [
   {
+    "dayKey": "2027-01-02",
+    "fetchedAt": "2027-01-01T17:09:03.506Z",
+    "added": [],
+    "removed": [
+      "ナンバーワン/蒲田駅西口"
+    ],
+    "suppressedAdded": [],
+    "suppressedSourceUrls": []
+  },
+  {
     "dayKey": "2027-01-01",
     "fetchedAt": "2026-12-31T17:01:22.290Z",
     "added": [],
@@ -446,25 +456,6 @@
     "fetchedAt": "2026-11-28T17:23:50.939Z",
     "added": [],
     "removed": [],
-    "suppressedAdded": [],
-    "suppressedSourceUrls": []
-  },
-  {
-    "dayKey": "2026-11-28",
-    "fetchedAt": "2026-11-27T18:43:35.420Z",
-    "added": [
-      "Sunshiny（サンシャイニー）/桜新町駅南口",
-      "ベトナム 美月/府中駅東口",
-      "ラブリーガール/葛西駅中央口",
-      "楽園ゴールド/吉祥寺駅",
-      "星美/八王子駅北口"
-    ],
-    "removed": [
-      "Bliss 凛/葛西駅",
-      "La Pause（ラポーズ）/府中駅東口",
-      "プレミアムスパ/桜新町駅",
-      "心愈の恋/神保町駅A5出口"
-    ],
     "suppressedAdded": [],
     "suppressedSourceUrls": []
   }
