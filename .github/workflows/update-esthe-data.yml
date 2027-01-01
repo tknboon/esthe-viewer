@@ -71,9 +71,9 @@ jobs:
           node .\scripts\test-official-location-candidates.mjs
           node .\scripts\test-profile-location-picker.mjs
           node .\scripts\test-location-verification-ui.mjs
-          node .\scripts\audit-region-locations.mjs aichi
-          node .\scripts\audit-region-locations.mjs tokyo
-          node .\scripts\audit-region-locations.mjs osaka
+          node .\scripts\audit-region-locations.mjs aichi --emit-outliers
+          node .\scripts\audit-region-locations.mjs tokyo --emit-outliers
+          node .\scripts\audit-region-locations.mjs osaka --emit-outliers
           node --check .\app.js
           node --check .\monitor_esthe_ranking.mjs
           @'
@@ -95,6 +95,7 @@ jobs:
           git add data.js docs/data.js toyota_esthe_map_points_ja.csv toyota_esthe_legacy_rows.csv esthe_ranking_snapshot.json esthe_ranking_report.md esthe_ranking_status.json esthe_update_history.json
           git add region-data/tokyo/data.js region-data/tokyo/esthe_map_points_ja.csv region-data/tokyo/esthe_legacy_rows.csv region-data/tokyo/esthe_ranking_snapshot.json region-data/tokyo/esthe_ranking_report.md region-data/tokyo/esthe_ranking_status.json region-data/tokyo/esthe_update_history.json
           git add region-data/tokyo/location_correction_queue.csv
+          git add region-data/aichi/location_distance_outliers.csv region-data/tokyo/location_distance_outliers.csv region-data/osaka/location_distance_outliers.csv
           git add tokyo/data.js tokyo/index.html docs/tokyo/data.js docs/tokyo/index.html
           git add region-data/osaka/data.js region-data/osaka/esthe_map_points_ja.csv region-data/osaka/esthe_legacy_rows.csv region-data/osaka/esthe_ranking_snapshot.json region-data/osaka/esthe_ranking_report.md region-data/osaka/esthe_ranking_status.json region-data/osaka/esthe_update_history.json
           git add region-data/osaka/location_correction_queue.csv

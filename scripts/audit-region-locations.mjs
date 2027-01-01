@@ -201,6 +201,87 @@ export function hasCriticalLocationAudit(audit) {
   );
 }
 
+function haversineKm(a, b) {
+  const R = 6371;
+  const toRad = (d) => (d * Math.PI) / 180;
+  const dLat = toRad(b.lat - a.lat);
+  const dLng = toRad(b.lng - a.lng);
+  const s = Math.sin(dLat / 2) ** 2
+    + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(s));
+}
+
+export function buildLocationDistanceOutliers(rows, invalidLocationPattern, stationCoordinates = {}, options = {}) {
+  const thresholdKm = options.thresholdKm ?? 3.0;
+  const manualLocationOverrides = options.manualLocationOverrides || {};
+  const outliers = [];
+
+  for (const row of rows || []) {
+    const listingUrl = String(row["掲載URL"] || "").trim();
+    const manualLatLng = manualLocationOverrides[listingUrl];
+    const classified = classifyLocationRow(row, invalidLocationPattern);
+    const rawLat = manualLatLng ? manualLatLng.lat : classified.latitude;
+    const rawLng = manualLatLng ? manualLatLng.lng : classified.longitude;
+    if (!rawLat || !rawLng) continue;
+    const latitude = Number(rawLat);
+    const longitude = Number(rawLng);
+    if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) continue;
+
+    const station = classified.station;
+    const stationParts = station.split(/[・/／,，]/).map((part) => normalizeStationForAudit(part)).filter(Boolean);
+    const candidates = stationParts
+      .map((label) => ({ label, ref: stationCoordinates[label] }))
+      .filter(({ ref }) => ref && Number.isFinite(ref.lat) && Number.isFinite(ref.lng));
+    if (!candidates.length) continue;
+
+    const nearest = candidates
+      .map(({ label, ref }) => ({ label, ref, distanceKm: haversineKm({ lat: latitude, lng: longitude }, ref) }))
+      .sort((left, right) => left.distanceKm - right.distanceKm)[0];
+
+    if (nearest.distanceKm < thresholdKm) continue;
+
+    outliers.push({
+      storeName: classified.name,
+      station,
+      nearestStationGroup: nearest.label,
+      listingUrl,
+      latitude,
+      longitude,
+      stationLat: nearest.ref.lat,
+      stationLng: nearest.ref.lng,
+      distanceKm: nearest.distanceKm,
+      hasManualOverride: Boolean(manualLatLng),
+    });
+  }
+
+  return outliers.sort((left, right) => right.distanceKm - left.distanceKm);
+}
+
+export function locationDistanceOutliersToCsv(outliers) {
+  const columns = [
+    ["順位", (row, index) => index + 1],
+    ["距離km", (row) => row.distanceKm.toFixed(2)],
+    ["店舗名", (row) => row.storeName],
+    ["最寄駅", (row) => row.station],
+    ["基準駅", (row) => row.nearestStationGroup],
+    ["店舗緯度", (row) => row.latitude],
+    ["店舗経度", (row) => row.longitude],
+    ["駅緯度", (row) => row.stationLat],
+    ["駅経度", (row) => row.stationLng],
+    ["手動上書き", (row) => row.hasManualOverride ? "あり" : ""],
+    ["掲載URL", (row) => row.listingUrl],
+  ];
+  const escapeCsv = (value) => {
+    const text = String(value ?? "");
+    const safeText = /^[\t ]*[=+\-@]/.test(text) ? `'${text}` : text;
+    return `"${safeText.replace(/"/g, '""')}"`;
+  };
+  return [
+    columns.map(([label]) => escapeCsv(label)).join(","),
+    ...(outliers || []).map((row, index) => columns.map(([, read]) => escapeCsv(read(row, index))).join(",")),
+  ].join("\n") + "\n";
+}
+
 function loadBrowserScript(filePath) {
   const sandbox = { window: {} };
   vm.createContext(sandbox);
@@ -208,18 +289,38 @@ function loadBrowserScript(filePath) {
   return sandbox.window;
 }
 
-export function auditRegion(regionId) {
+function loadRegionContext(regionId) {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   const monitorRegion = getMonitorRegion(regionId);
   const regions = loadBrowserScript(path.join(root, "config", "regions.js")).REGIONS;
-  const rows = loadBrowserScript(path.join(root, monitorRegion.outputFiles.data)).storeData || [];
-  const invalidLocationPattern = new RegExp(regions[regionId]?.invalidLocationPattern || "^$");
-  return auditLocationRows(rows, invalidLocationPattern, regions[regionId]?.manualLocationOverrides || {});
+  const storeScript = loadBrowserScript(path.join(root, monitorRegion.outputFiles.data));
+  const rows = storeScript.storeData || [];
+  const stationCoordinates = storeScript.storeMeta?.stationCoordinates || {};
+  const regionConfig = regions[regionId] || {};
+  const invalidLocationPattern = new RegExp(regionConfig.invalidLocationPattern || "^$");
+  return { root, monitorRegion, rows, stationCoordinates, regionConfig, invalidLocationPattern };
+}
+
+export function auditRegion(regionId) {
+  const { rows, invalidLocationPattern, regionConfig } = loadRegionContext(regionId);
+  return auditLocationRows(rows, invalidLocationPattern, regionConfig.manualLocationOverrides || {});
+}
+
+export function auditDistanceOutliers(regionId, options = {}) {
+  const { rows, invalidLocationPattern, regionConfig, stationCoordinates } = loadRegionContext(regionId);
+  return buildLocationDistanceOutliers(rows, invalidLocationPattern, stationCoordinates, {
+    thresholdKm: options.thresholdKm,
+    manualLocationOverrides: regionConfig.manualLocationOverrides || {},
+  });
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isDirectRun) {
   const regionId = process.argv[2] || "aichi";
+  const emitOutliers = process.argv.includes("--emit-outliers");
+  const thresholdArg = process.argv.find((arg) => arg.startsWith("--threshold-km="));
+  const thresholdKm = thresholdArg ? Number(thresholdArg.split("=")[1]) : undefined;
+
   const audit = auditRegion(regionId);
   console.log(`${regionId} location audit: ${audit.total} stores`);
   console.log(`  address/coordinates: ${audit.counts.precise}`);
@@ -228,5 +329,21 @@ if (isDirectRun) {
   console.log(`  max query concentration: ${audit.maxQueryConcentration}`);
   console.log(`  max station concentration: ${audit.maxStationConcentration}`);
   console.log(`  repeated exact coordinates: ${audit.repeatedCoordinates.length}`);
+
+  const outliers = auditDistanceOutliers(regionId, { thresholdKm });
+  console.log(`  station-distance outliers (>=${thresholdKm ?? 3.0}km): ${outliers.length}`);
+  for (const outlier of outliers.slice(0, 10)) {
+    console.log(`    ${outlier.distanceKm.toFixed(2)}km ${outlier.storeName} (${outlier.station}) -> ${outlier.nearestStationGroup}`);
+  }
+
+  if (emitOutliers) {
+    const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+    const outputDir = path.join(root, "region-data", regionId);
+    fs.mkdirSync(outputDir, { recursive: true });
+    const outputPath = path.join(outputDir, "location_distance_outliers.csv");
+    fs.writeFileSync(outputPath, locationDistanceOutliersToCsv(outliers), "utf8");
+    console.log(`  wrote ${outputPath}`);
+  }
+
   if (hasCriticalLocationAudit(audit)) process.exitCode = 1;
 }

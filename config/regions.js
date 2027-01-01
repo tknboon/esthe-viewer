@@ -10,6 +10,7 @@ window.REGIONS = {
     profileMapZoom: 11,
     geocodeSuffix: "愛知県",
     geocodeScopePattern: "愛知県|豊田市|岡崎市|安城市|刈谷市|西尾市",
+    geocodeBounds: { south: 34.55, west: 136.6, north: 35.45, east: 137.85 },
     invalidLocationPattern: "^■?愛知県$|愛知県全域|東京エリア簡単検索|お探しのエリアをクリック",
     areaLabels: {
       nagoya: "名古屋・名駅・納屋橋",
