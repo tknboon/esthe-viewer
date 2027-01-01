@@ -148,11 +148,14 @@
             <div id="allReviewList" class="all-review-list">
               <div class="empty-state compact">まだレビューを入力していません。</div>
             </div>
-            <div class="analytics-subhead history-subhead">
-              <span class="mini-label">掲載終了したレビュー</span>
-            </div>
-            <div id="archivedReviewList" class="archived-review-list">
-              <div class="empty-state compact">掲載終了したレビューはまだありません。</div>
+            <div id="archivedReviewSection" hidden>
+              <div class="analytics-subhead history-subhead archived-review-subhead">
+                <span class="mini-label">掲載終了したレビュー</span>
+                <button id="archivedReviewCloseButton" class="archived-review-close" type="button" aria-label="閉じる" title="閉じる">×</button>
+              </div>
+              <div id="archivedReviewList" class="archived-review-list">
+                <div class="empty-state compact">掲載終了したレビューはまだありません。</div>
+              </div>
             </div>
           </section>
         </aside>

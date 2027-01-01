@@ -83,6 +83,8 @@ const locationAuditHeading = document.querySelector("#locationAuditHeading");
 const locationAuditModeButtons = document.querySelectorAll("[data-location-audit-mode]");
 const archivedReviewList = document.querySelector("#archivedReviewList");
 const allReviewList = document.querySelector("#allReviewList");
+const archivedReviewSection = document.querySelector("#archivedReviewSection");
+const archivedReviewCloseButton = document.querySelector("#archivedReviewCloseButton");
 const cardsView = document.querySelector("#cardsView");
 const tableView = document.querySelector("#tableView");
 const tableBody = document.querySelector("#tableBody");
@@ -1252,6 +1254,9 @@ function bindEvents() {
   reviewList.addEventListener("click", handleReviewDelete);
   archivedReviewList?.addEventListener("click", handleReviewDelete);
   allReviewList?.addEventListener("click", handleAllReviewClick);
+  archivedReviewCloseButton?.addEventListener("click", () => {
+    if (archivedReviewSection) archivedReviewSection.hidden = true;
+  });
   dailyUpdateHistory?.addEventListener("click", handleHistoryClick);
   syncAuthButton?.addEventListener("click", handleSyncAuthClick);
   syncBackupButton?.addEventListener("click", handleBackupExport);
@@ -3273,8 +3278,18 @@ function handleAllReviewClick(event) {
       return;
     }
   }
-  // 掲載終了レビューはフォーカスできないので掲載終了セクションへスクロール
-  archivedReviewList?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  // 掲載終了レビューはフォーカスできないので掲載終了セクションを開いてスクロール
+  if (archivedReviewSection) {
+    archivedReviewSection.hidden = false;
+    // DOM 表示反映後にスクロール
+    requestAnimationFrame(() => {
+      const reviewKey = trigger.dataset.allReviewKey;
+      const target =
+        (reviewKey && archivedReviewList?.querySelector(`[data-review-key="${CSS.escape(reviewKey)}"]`)?.closest(".archived-review-group"))
+        || archivedReviewSection;
+      target?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+  }
 }
 
 function renderArchivedReviews() {
@@ -3303,7 +3318,7 @@ function renderArchivedReviews() {
   archivedReviewList.innerHTML = groups
     .map(
       (group) => `
-        <section class="archived-review-group">
+        <section class="archived-review-group" data-review-key="${escapeHtml(group.reviewKey)}">
           <div class="archived-review-head">
             <strong class="archived-review-title">${escapeHtml(group.label)}</strong>
             <span class="archived-review-meta">掲載終了 / ${group.reviews.length}件</span>
