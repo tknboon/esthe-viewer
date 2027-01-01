@@ -1725,6 +1725,24 @@ function getRowStateClass(row) {
   return "";
 }
 
+const revealObserver = (typeof IntersectionObserver === "function")
+  ? new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      }
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 })
+  : null;
+
+function observeReveals(root) {
+  if (!revealObserver || !root) return;
+  root.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => {
+    revealObserver.observe(el);
+  });
+}
+
 function renderMapList() {
   if (!mapList || !mapListCount) return;
   mapListCount.textContent = `${state.filteredRows.length}件`;
@@ -1737,13 +1755,14 @@ function renderMapList() {
   mapList.innerHTML = state.filteredRows
     .map(
       (row) => `
-        <button class="map-list-item${state.selectedRow?.id === row.id ? " is-active" : ""}${getRowStateClass(row)}" type="button" data-focus-id="${row.id}">
+        <button class="map-list-item reveal${state.selectedRow?.id === row.id ? " is-active" : ""}${getRowStateClass(row)}" type="button" data-focus-id="${row.id}">
           <span class="map-list-title">${escapeHtml(row.name)}</span>
           <span class="map-list-meta">${escapeHtml(formatStationDisplay(row) || row.location || "-")}</span>
         </button>
       `
     )
     .join("");
+  observeReveals(mapList);
 }
 
 function renderCards() {
@@ -1756,7 +1775,7 @@ function renderCards() {
   cardsView.innerHTML = state.filteredRows
     .map(
       (row) => `
-        <article class="store-card${getRowStateClass(row)}">
+        <article class="store-card reveal${getRowStateClass(row)}">
           <div class="store-head">
             <div>
               <h2 class="store-title">${escapeHtml(row.name)}</h2>
@@ -1800,6 +1819,7 @@ function renderCards() {
       `
     )
     .join("");
+  observeReveals(cardsView);
 }
 
 function renderTable() {
@@ -3262,7 +3282,7 @@ function renderAllReviews() {
       const archivedMark = row ? "" : `<span class="all-review-archived">掲載終了</span>`;
       return `
         <button
-          class="all-review-item"
+          class="all-review-item reveal"
           type="button"
           data-all-review-key="${escapeHtml(review.reviewKey)}"
           data-all-review-id="${escapeHtml(review.id)}"${focusAttr}
@@ -3282,6 +3302,7 @@ function renderAllReviews() {
       `;
     })
     .join("");
+  observeReveals(allReviewList);
 }
 
 function handleAllReviewClick(event) {
