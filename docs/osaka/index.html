@@ -16,7 +16,7 @@
     <script src="../config/station-normalizer.js?v=97fcbd288417"></script>
     <script src="../config/location-candidate.js?v=b200b1b08dda"></script>
     <script src="../config/location-verification.js?v=caa8fd78940d"></script>
-    <link rel="stylesheet" href="../styles.css?v=4e4652a160b7" />
+    <link rel="stylesheet" href="../styles.css?v=b0f192f910e8" />
   </head>
   <body>
     <div class="app-shell">
@@ -142,6 +142,12 @@
             </div>
             <div id="dailyUpdateHistory" class="daily-update-history">
               <div class="empty-state compact">更新履歴が入るとここに表示されます。</div>
+            </div>
+            <div class="analytics-subhead history-subhead">
+              <span class="mini-label">入力したレビュー一覧</span>
+            </div>
+            <div id="allReviewList" class="all-review-list">
+              <div class="empty-state compact">まだレビューを入力していません。</div>
             </div>
             <div class="analytics-subhead history-subhead">
               <span class="mini-label">掲載終了したレビュー</span>
@@ -411,7 +417,7 @@
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-firestore-compat.js"></script>
-    <script src="../app.js?v=8cd20457b665"></script>
+    <script src="../app.js?v=5b8ae16fdbd3"></script>
     <script
       async
       defer
