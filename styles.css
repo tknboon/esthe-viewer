@@ -1410,6 +1410,13 @@ select {
   font-size: 14px;
 }
 
+.review-item-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.review-edit-button,
 .review-delete-button {
   padding: 8px 10px;
   border: 1px solid var(--line);
@@ -1417,6 +1424,18 @@ select {
   background: rgba(255, 248, 251, 0.05);
   color: var(--muted);
   cursor: pointer;
+}
+
+.review-edit-button:hover,
+.review-delete-button:hover {
+  background: rgba(255, 248, 251, 0.12);
+  color: #fff;
+}
+
+.review-edited-mark {
+  color: var(--muted);
+  font-size: 11px;
+  margin-left: 4px;
 }
 
 .review-comment {

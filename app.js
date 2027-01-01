@@ -4,6 +4,7 @@
   view: "cards",
   appliedKeyword: "",
   selectedRow: null,
+  editingReviewId: null,
   reviewsByStore: {},
   storeProfilesByKey: {},
   favoritesByStore: {},
@@ -2996,6 +2997,12 @@ function setReviewEditing(isEditing, hasRow = Boolean(state.selectedRow)) {
     reviewToggleButton.disabled = !hasRow || !canEdit;
     reviewToggleButton.textContent = !canEdit ? "閲覧専用" : "レビューを書く";
   }
+  if (!isEditing) {
+    state.editingReviewId = null;
+    if (reviewSubmitButton) reviewSubmitButton.textContent = "レビューを保存";
+  } else if (reviewSubmitButton && !state.editingReviewId) {
+    reviewSubmitButton.textContent = "レビューを保存";
+  }
 }
 
 function handleReviewToggle() {
@@ -3101,9 +3108,12 @@ function renderReviewItem(review, reviewKey) {
       <div class="review-item-head">
         <div>
           <strong class="review-author">${escapeHtml(getReviewAuthorLabel(review))}</strong>
-          <div class="review-meta">${renderStars(review.overallRating || 0)} / ${escapeHtml(formatReviewDate(review.createdAt))}</div>
+          <div class="review-meta">${renderStars(review.overallRating || 0)} / ${escapeHtml(formatReviewDate(review.createdAt))}${review.updatedAt ? ` <span class="review-edited-mark">(${escapeHtml(formatReviewDate(review.updatedAt))} 編集)</span>` : ""}</div>
         </div>
-        <button class="review-delete-button" type="button" data-review-id="${review.id}" data-review-key="${escapeHtml(reviewKey)}">削除</button>
+        <div class="review-item-actions">
+          <button class="review-edit-button" type="button" data-review-id="${review.id}" data-review-key="${escapeHtml(reviewKey)}">編集</button>
+          <button class="review-delete-button" type="button" data-review-id="${review.id}" data-review-key="${escapeHtml(reviewKey)}">削除</button>
+        </div>
       </div>
       <div class="review-detail-grid">
         ${renderReviewDetail("訪問日", formatVisitDate(review.visitDate))}
@@ -3160,9 +3170,15 @@ function handleReviewSubmit(event) {
     return;
   }
 
+  const reviewKey = state.selectedRow.reviewKey;
+  const existingId = state.editingReviewId;
+  const existing = existingId
+    ? (state.reviewsByStore[reviewKey] || []).find((item) => item.id === existingId)
+    : null;
+
   const review = {
-    id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-    reviewKey: state.selectedRow.reviewKey,
+    id: existing?.id || `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+    reviewKey,
     storeName: state.selectedRow.name,
     storeStation: state.selectedRow.station,
     storeLocation: state.selectedRow.location,
@@ -3180,13 +3196,21 @@ function handleReviewSubmit(event) {
     serviceRating,
     overallRating,
     comment,
-    createdAt: new Date().toISOString(),
+    createdAt: existing?.createdAt || new Date().toISOString(),
+    ...(existing ? { updatedAt: new Date().toISOString() } : {}),
   };
 
-  if (!state.reviewsByStore[state.selectedRow.reviewKey]) {
-    state.reviewsByStore[state.selectedRow.reviewKey] = [];
+  if (!state.reviewsByStore[reviewKey]) {
+    state.reviewsByStore[reviewKey] = [];
   }
-  state.reviewsByStore[state.selectedRow.reviewKey].push(review);
+  if (existing) {
+    state.reviewsByStore[reviewKey] = state.reviewsByStore[reviewKey].map((item) =>
+      item.id === existing.id ? review : item
+    );
+  } else {
+    state.reviewsByStore[reviewKey].push(review);
+  }
+  state.editingReviewId = null;
   writeReviews();
 
   reviewForm.reset();
@@ -3200,9 +3224,18 @@ function handleReviewSubmit(event) {
 
 function handleReviewDelete(event) {
   if (!canCurrentUserEdit()) return;
-  const button = event.target.closest("[data-review-id]");
-  if (!button) return;
+  const deleteButton = event.target.closest(".review-delete-button");
+  if (deleteButton) {
+    applyReviewDelete(deleteButton);
+    return;
+  }
+  const editButton = event.target.closest(".review-edit-button");
+  if (editButton) {
+    beginReviewEdit(editButton);
+  }
+}
 
+function applyReviewDelete(button) {
   const reviewKey = button.dataset.reviewKey || state.selectedRow?.reviewKey;
   if (!reviewKey) return;
 
@@ -3211,11 +3244,45 @@ function handleReviewDelete(event) {
   if (!state.reviewsByStore[reviewKey].length) {
     delete state.reviewsByStore[reviewKey];
   }
+  if (state.editingReviewId === button.dataset.reviewId) {
+    state.editingReviewId = null;
+    reviewForm.reset();
+    setDefaultReviewValues();
+    setReviewEditing(false, true);
+  }
   writeReviews();
   renderReviewAnalytics();
   renderCards();
   renderSelectedStore();
   syncMapWithFilters();
+}
+
+function beginReviewEdit(button) {
+  const reviewKey = button.dataset.reviewKey || state.selectedRow?.reviewKey;
+  if (!reviewKey) return;
+  const reviews = getReviewsForKey(reviewKey);
+  const review = reviews.find((item) => item.id === button.dataset.reviewId);
+  if (!review) return;
+
+  state.editingReviewId = review.id;
+  reviewVisitDateInput.value = review.visitDate || "";
+  reviewAuthorInput.value = review.author || "";
+  reviewNationalityInput.value = review.nationality || "";
+  reviewDurationInput.value = review.duration ?? "";
+  reviewPriceInput.value = review.price ?? "";
+  reviewShowerInput.value = review.shower || "";
+  reviewMassageInput.value = review.massage || "";
+  reviewFaceRatingInput.value = String(review.faceRating ?? 5);
+  reviewBodyRatingInput.value = String(review.bodyRating ?? 5);
+  reviewPersonalityRatingInput.value = String(review.personalityRating ?? 5);
+  reviewServiceRatingInput.value = String(review.serviceRating ?? 5);
+  reviewOverallRatingInput.value = String(review.overallRating ?? 5);
+  reviewCommentInput.value = review.comment || "";
+
+  reviewSubmitButton.textContent = "レビューを更新";
+  setReviewEditing(true, true);
+  reviewCommentInput.focus();
+  reviewCommentInput.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
 function formatReviewDate(value) {
