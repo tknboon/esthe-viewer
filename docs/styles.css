@@ -16,6 +16,13 @@
   --gold: #f2c26b;
   --shadow: 0 28px 64px rgba(7, 1, 6, 0.42);
   --shadow-soft: 0 14px 34px rgba(7, 1, 6, 0.24);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+  --transition-fast: 140ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --focus-ring: 0 0 0 2px var(--bg-0), 0 0 0 4px var(--accent);
 }
 
 * {
@@ -31,6 +38,11 @@ body {
     linear-gradient(240deg, rgba(242, 194, 107, 0.05), transparent 30%),
     linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 46%, #0c0408 100%);
   font-family: "Yu Gothic UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-feature-settings: "palt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.55;
 }
 
 a {
@@ -41,6 +53,37 @@ button,
 input,
 select {
   font: inherit;
+}
+
+button,
+a,
+summary,
+select,
+input[type="checkbox"],
+input[type="radio"],
+[role="button"],
+[role="tab"] {
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+:where(button, a, summary, select, [role="button"], [role="tab"], input, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }
 
 .app-shell {
@@ -90,7 +133,7 @@ select {
   overflow: hidden;
   padding: 3px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 7px;
+  border-radius: var(--radius-md);
   background: rgba(10, 5, 9, 0.34);
 }
 
@@ -101,7 +144,7 @@ select {
   min-width: 64px;
   min-height: 36px;
   padding: 0 14px;
-  border-radius: 5px;
+  border-radius: var(--radius-sm);
   color: var(--muted);
   font-size: 14px;
   font-weight: 700;
@@ -507,6 +550,24 @@ select {
   box-shadow: 0 14px 28px rgba(216, 61, 117, 0.24);
 }
 
+.primary-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 34px rgba(216, 61, 117, 0.34);
+  border-color: rgba(255, 184, 212, 0.55);
+}
+
+.primary-button:active {
+  transform: translateY(0);
+  box-shadow: 0 10px 22px rgba(216, 61, 117, 0.24);
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 8px 16px rgba(216, 61, 117, 0.14);
+}
+
 .analytics-head {
   display: flex;
   justify-content: space-between;
@@ -657,7 +718,7 @@ select {
   min-height: 34px;
   padding: 6px 8px;
   border: 1px solid rgba(255, 255, 255, 0.09);
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   background: rgba(255, 248, 251, 0.04);
   color: var(--muted);
   font: inherit;
@@ -690,9 +751,9 @@ select {
   align-items: center;
   width: 100%;
   min-height: 34px;
-  padding: 7px 9px;
+  padding: 8px 10px;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   background: rgba(255, 248, 251, 0.04);
   color: var(--text);
   text-align: left;
