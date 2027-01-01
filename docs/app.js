@@ -81,6 +81,7 @@ const locationAuditList = document.querySelector("#locationAuditList");
 const locationAuditHeading = document.querySelector("#locationAuditHeading");
 const locationAuditModeButtons = document.querySelectorAll("[data-location-audit-mode]");
 const archivedReviewList = document.querySelector("#archivedReviewList");
+const allReviewList = document.querySelector("#allReviewList");
 const cardsView = document.querySelector("#cardsView");
 const tableView = document.querySelector("#tableView");
 const tableBody = document.querySelector("#tableBody");
@@ -1243,6 +1244,7 @@ function bindEvents() {
   sidebarTabs.forEach((button) => button.addEventListener("click", handleSidebarTabClick));
   reviewList.addEventListener("click", handleReviewDelete);
   archivedReviewList?.addEventListener("click", handleReviewDelete);
+  allReviewList?.addEventListener("click", handleAllReviewClick);
   dailyUpdateHistory?.addEventListener("click", handleHistoryClick);
   syncAuthButton?.addEventListener("click", handleSyncAuthClick);
   syncBackupButton?.addEventListener("click", handleBackupExport);
@@ -3062,6 +3064,67 @@ function renderReviewList() {
   reviewList.innerHTML = reviews.map((review) => renderReviewItem(review, row.reviewKey)).join("");
 }
 
+function renderAllReviews() {
+  if (!allReviewList) return;
+
+  const storeByKey = new Map(state.rows.map((row) => [row.reviewKey, row]));
+  const flat = Object.entries(state.reviewsByStore)
+    .flatMap(([reviewKey, reviews]) =>
+      (Array.isArray(reviews) ? reviews : []).map((review) => ({ ...review, reviewKey }))
+    )
+    .sort((left, right) => (right.createdAt || "").localeCompare(left.createdAt || ""));
+
+  if (!flat.length) {
+    allReviewList.innerHTML = `<div class="empty-state compact">まだレビューを入力していません。</div>`;
+    return;
+  }
+
+  allReviewList.innerHTML = flat
+    .map((review) => {
+      const row = storeByKey.get(review.reviewKey);
+      const storeName = row?.name || review.storeName || "(店舗不明)";
+      const station = row?.station || review.storeStation || "";
+      const focusAttr = row ? ` data-focus-id="${escapeHtml(row.id)}"` : "";
+      const archivedMark = row ? "" : `<span class="all-review-archived">掲載終了</span>`;
+      return `
+        <button
+          class="all-review-item"
+          type="button"
+          data-all-review-key="${escapeHtml(review.reviewKey)}"
+          data-all-review-id="${escapeHtml(review.id)}"${focusAttr}
+        >
+          <div class="all-review-top">
+            <strong class="all-review-store">${escapeHtml(storeName)}</strong>
+            ${archivedMark}
+            <span class="all-review-date">${escapeHtml(formatReviewDate(review.createdAt))}${review.updatedAt ? " (編集)" : ""}</span>
+          </div>
+          <div class="all-review-mid">
+            <span class="all-review-stars">${renderStars(review.overallRating || 0)}</span>
+            ${station ? `<span class="all-review-station">${escapeHtml(station)}</span>` : ""}
+            ${review.price ? `<span class="all-review-price">${escapeHtml(formatPrice(review.price))}</span>` : ""}
+          </div>
+          ${review.comment ? `<p class="all-review-comment">${escapeHtml(review.comment)}</p>` : ""}
+        </button>
+      `;
+    })
+    .join("");
+}
+
+function handleAllReviewClick(event) {
+  const trigger = event.target.closest("[data-all-review-id]");
+  if (!trigger) return;
+  const focusId = trigger.dataset.focusId;
+  if (focusId) {
+    const row = state.rows.find((item) => item.id === focusId);
+    if (row) {
+      focusRow(row);
+      return;
+    }
+  }
+  // 掲載終了レビューはフォーカスできないので掲載終了セクションへスクロール
+  archivedReviewList?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+
 function renderArchivedReviews() {
   if (!archivedReviewList) return;
 
@@ -3420,6 +3483,7 @@ function getTodayString() {
 function renderReviewAnalytics() {
   const reviews = Object.values(state.reviewsByStore).flat();
   reviewTotalCount.textContent = `${reviews.length}件`;
+  renderAllReviews();
   renderArchivedReviews();
 
   if (!reviews.length) {
