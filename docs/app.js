@@ -9,6 +9,7 @@
   storeProfilesByKey: {},
   favoritesByStore: {},
   excludedByStore: {},
+  candidatesByStore: {},
   map: null,
   infoWindow: null,
   markers: new Map(),
@@ -105,6 +106,7 @@ const selectedPhoneSearchLink = document.querySelector("#selectedPhoneSearchLink
 const selectedMapLink = document.querySelector("#selectedMapLink");
 const selectedListingLink = document.querySelector("#selectedListingLink");
 const favoriteToggleButton = document.querySelector("#favoriteToggleButton");
+const candidateToggleButton = document.querySelector("#candidateToggleButton");
 const excludeToggleButton = document.querySelector("#excludeToggleButton");
 const storeProfileToolbar = document.querySelector("#storeProfileToolbar");
 const storeProfilePanel = document.querySelector("#storeProfilePanel");
@@ -163,6 +165,7 @@ const LOCAL_STORAGE_SUFFIXES = {
   storeProfiles: "store-profiles",
   favorites: "favorites",
   excluded: "excluded",
+  candidates: "candidates",
   geocodeCache: "geocode-cache",
   safetyBackup: "safety-backup",
   backupMeta: "backup-meta",
@@ -172,6 +175,7 @@ const LEGACY_LOCAL_STORAGE_KEYS = {
   storeProfiles: `${LEGACY_LOCAL_STORAGE_PREFIX}-store-profiles`,
   favorites: `${LEGACY_LOCAL_STORAGE_PREFIX}-favorites`,
   excluded: `${LEGACY_LOCAL_STORAGE_PREFIX}-excluded`,
+  candidates: `${LEGACY_LOCAL_STORAGE_PREFIX}-candidates`,
   geocodeCache: `${LEGACY_LOCAL_STORAGE_PREFIX}-geocode-cache`,
   safetyBackup: `${LEGACY_LOCAL_STORAGE_PREFIX}-safety-backup`,
   backupMeta: `${LEGACY_LOCAL_STORAGE_PREFIX}-backup-meta`,
@@ -201,6 +205,7 @@ function init() {
     primeArchivedProfileDetails();
     state.favoritesByStore = readFavorites();
     state.excludedByStore = readExcluded();
+    state.candidatesByStore = readCandidates();
     state.sharedSync.lastBackupAt = readBackupMeta().savedAt || "";
     renderSidebarTabs();
     renderLastUpdated();
@@ -1051,6 +1056,7 @@ function getHistoryTagAccentClass(label, row) {
   if (row) {
     if (isExcludedRow(row)) return "is-state-excluded";
     if (isFavoriteRow(row)) return "is-state-favorite";
+    if (isCandidateRow(row)) return "is-state-candidate";
 
     const profile = getStoreProfile(row);
     const latestReview = getLatestReview(row);
@@ -1253,6 +1259,7 @@ function bindEvents() {
   storeLocationPickButton?.addEventListener("click", handleStoreLocationPick);
   storeLocationClearButton?.addEventListener("click", handleStoreLocationClear);
   favoriteToggleButton?.addEventListener("click", handleFavoriteToggle);
+  candidateToggleButton?.addEventListener("click", handleCandidateToggle);
   excludeToggleButton?.addEventListener("click", handleExcludeToggle);
   reviewToggleButton?.addEventListener("click", handleReviewToggle);
   reviewForm.addEventListener("submit", handleReviewSubmit);
@@ -1691,6 +1698,13 @@ function renderSummary() {
   if (statusText) statusText.textContent = `${state.filteredRows.length}件を表示中`;
 }
 
+function getRowStateClass(row) {
+  if (isExcludedRow(row)) return " is-state-excluded";
+  if (isFavoriteRow(row)) return " is-state-favorite";
+  if (isCandidateRow(row)) return " is-state-candidate";
+  return "";
+}
+
 function renderMapList() {
   if (!mapList || !mapListCount) return;
   mapListCount.textContent = `${state.filteredRows.length}件`;
@@ -1703,7 +1717,7 @@ function renderMapList() {
   mapList.innerHTML = state.filteredRows
     .map(
       (row) => `
-        <button class="map-list-item${state.selectedRow?.id === row.id ? " is-active" : ""}" type="button" data-focus-id="${row.id}">
+        <button class="map-list-item${state.selectedRow?.id === row.id ? " is-active" : ""}${getRowStateClass(row)}" type="button" data-focus-id="${row.id}">
           <span class="map-list-title">${escapeHtml(row.name)}</span>
           <span class="map-list-meta">${escapeHtml(formatStationDisplay(row) || row.location || "-")}</span>
         </button>
@@ -1722,7 +1736,7 @@ function renderCards() {
   cardsView.innerHTML = state.filteredRows
     .map(
       (row) => `
-        <article class="store-card">
+        <article class="store-card${getRowStateClass(row)}">
           <div class="store-head">
             <div>
               <h2 class="store-title">${escapeHtml(row.name)}</h2>
@@ -1801,6 +1815,7 @@ function renderSelectedStore() {
     if (selectedStoreProfileMeta) selectedStoreProfileMeta.textContent = "";
     selectedReviewSummary.textContent = "レビューはまだありません。";
     renderFavoriteToggle(null);
+    renderCandidateToggle(null);
     renderExcludeToggle(null);
     setStreetViewState({
       mode: "empty",
@@ -1825,6 +1840,7 @@ function renderSelectedStore() {
   selectedStoreMeta.innerHTML = addedDayKey ? `追加日: ${escapeHtml(formatHistoryDate(addedDayKey))}` : "";
   selectedReviewSummary.textContent = renderReviewSummaryText(state.selectedRow);
   renderFavoriteToggle(state.selectedRow);
+  renderCandidateToggle(state.selectedRow);
   renderExcludeToggle(state.selectedRow);
   reviewSubmitButton.disabled = false;
   setReviewEditing(false, true);
@@ -1893,6 +1909,10 @@ function isExcludedRow(row) {
   return Boolean(row?.reviewKey && state.excludedByStore[row.reviewKey]);
 }
 
+function isCandidateRow(row) {
+  return Boolean(row?.reviewKey && state.candidatesByStore[row.reviewKey]);
+}
+
 function renderFavoriteToggle(row) {
   if (!favoriteToggleButton) return;
   const active = isFavoriteRow(row);
@@ -1923,6 +1943,41 @@ function handleFavoriteToggle() {
 
   writeFavorites();
   renderFavoriteToggle(row);
+  refreshRowMarkerIcons(row);
+  refreshOpenInfoWindows(row);
+  renderUpdateHistory();
+}
+
+function renderCandidateToggle(row) {
+  if (!candidateToggleButton) return;
+  const active = isCandidateRow(row);
+  candidateToggleButton.disabled = !row || !canCurrentUserEdit();
+  candidateToggleButton.textContent = active ? "♥" : "♡";
+  candidateToggleButton.classList.toggle("is-candidate", active);
+  candidateToggleButton.setAttribute("aria-pressed", active ? "true" : "false");
+  candidateToggleButton.setAttribute("title", active ? "候補解除" : "候補に追加");
+  candidateToggleButton.setAttribute("aria-label", active ? "候補解除" : "候補に追加");
+}
+
+function handleCandidateToggle() {
+  if (!canCurrentUserEdit()) return;
+  const row = state.selectedRow;
+  if (!row?.reviewKey) return;
+  const key = row.reviewKey;
+
+  if (state.candidatesByStore[key]) {
+    delete state.candidatesByStore[key];
+  } else {
+    state.candidatesByStore[key] = {
+      storeName: row.name,
+      storeStation: row.station,
+      listingUrl: row.listingUrl,
+      updatedAt: new Date().toISOString(),
+    };
+  }
+
+  writeCandidates();
+  renderCandidateToggle(row);
   refreshRowMarkerIcons(row);
   refreshOpenInfoWindows(row);
   renderUpdateHistory();
@@ -2249,6 +2304,7 @@ function buildBackupSnapshot() {
     storeProfilesByKey: clonePlainObject(state.storeProfilesByKey),
     favoritesByStore: clonePlainObject(state.favoritesByStore),
     excludedByStore: clonePlainObject(state.excludedByStore),
+    candidatesByStore: clonePlainObject(state.candidatesByStore),
   };
 }
 
@@ -2445,6 +2501,15 @@ function startSharedListeners() {
     syncMapWithFilters();
     syncProfileMap();
   });
+
+  attachSharedDocument("candidates", state.candidatesByStore, (payload) => {
+    state.candidatesByStore = payload;
+    writeRegionalLocalObject("candidates", state.candidatesByStore);
+    renderSelectedStore();
+    renderUpdateHistory();
+    syncMapWithFilters();
+    syncProfileMap();
+  });
 }
 
 function attachSharedDocument(docId, localData, applyRemote) {
@@ -2563,6 +2628,16 @@ function writeExcluded() {
   writeRegionalLocalObject("excluded", state.excludedByStore);
   saveSharedDocument("excluded", state.excludedByStore);
   persistSafetyBackup("excluded");
+}
+
+function readCandidates() {
+  return readRegionalLocalObject("candidates");
+}
+
+function writeCandidates() {
+  writeRegionalLocalObject("candidates", state.candidatesByStore);
+  saveSharedDocument("candidates", state.candidatesByStore);
+  persistSafetyBackup("candidates");
 }
 
 function getStoreProfile(row) {
@@ -3826,6 +3901,9 @@ function buildMarkerIcon(row) {
   } else if (isFavoriteRow(row)) {
     fillColor = isArchived ? "#8fdefa" : "#4ecbff";
     strokeColor = isArchived ? "#eefbff" : "#d7f4ff";
+  } else if (isCandidateRow(row)) {
+    fillColor = isArchived ? "#a7eccb" : "#3ddc84";
+    strokeColor = isArchived ? "#e6faf0" : "#c8f5dd";
   } else if (profile?.guideClarity === "あり") {
     fillColor = isArchived ? "#ff9bbc" : "#ff5d96";
     strokeColor = isArchived ? "#fff0f5" : "#ffe3ee";
@@ -3852,6 +3930,9 @@ function buildProfileMarkerIcon(row) {
   }
   if (isFavoriteRow(row)) {
     return createHeartMarkerIcon(isArchived ? "#8fdefa" : "#4ecbff", isArchived ? "#eefbff" : "#d7f4ff", markerOptions);
+  }
+  if (isCandidateRow(row)) {
+    return createHeartMarkerIcon(isArchived ? "#a7eccb" : "#3ddc84", isArchived ? "#e6faf0" : "#c8f5dd", markerOptions);
   }
   if (profile?.guideClarity === "あり") {
     return createHeartMarkerIcon(isArchived ? "#ff9bbc" : "#ff5d96", isArchived ? "#fff0f5" : "#ffe3ee", markerOptions);
@@ -3987,8 +4068,9 @@ function renderMarkerInfoContent(row) {
   const sharedCursor = canEdit ? "pointer" : "default";
   const sharedOpacity = canEdit ? "1" : "0.5";
   const favoriteButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="favorite" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isFavoriteRow(row) ? "true" : "false"}" title="${canEdit ? (isFavoriteRow(row) ? "確認済み解除" : "確認済み") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isFavoriteRow(row) ? "rgba(78, 203, 255, 0.55)" : "rgba(194,24,91,0.18)"};background:${isFavoriteRow(row) ? "rgba(78, 203, 255, 0.14)" : "#fff7fb"};color:${isFavoriteRow(row) ? "#26aee8" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isFavoriteRow(row) ? "♥" : "♡"}</button>`;
+  const candidateButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="candidate" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isCandidateRow(row) ? "true" : "false"}" title="${canEdit ? (isCandidateRow(row) ? "候補解除" : "候補に追加") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isCandidateRow(row) ? "rgba(61, 220, 132, 0.55)" : "rgba(194,24,91,0.18)"};background:${isCandidateRow(row) ? "rgba(61, 220, 132, 0.14)" : "#fff7fb"};color:${isCandidateRow(row) ? "#1fa55c" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isCandidateRow(row) ? "♥" : "♡"}</button>`;
   const excludeButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="exclude" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isExcludedRow(row) ? "true" : "false"}" title="${canEdit ? (isExcludedRow(row) ? "除外解除" : "除外") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isExcludedRow(row) ? "rgba(170,170,178,0.5)" : "rgba(194,24,91,0.18)"};background:${isExcludedRow(row) ? "rgba(255,255,255,0.06)" : "#fff7fb"};color:${isExcludedRow(row) ? "#1d1d1f" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isExcludedRow(row) ? "♥" : "♡"}</button>`;
-  const actionsHtml = [favoriteButtonHtml, excludeButtonHtml].filter(Boolean).join("");
+  const actionsHtml = [favoriteButtonHtml, candidateButtonHtml, excludeButtonHtml].filter(Boolean).join("");
 
   return `
     <div style="position:relative;color:#28121c;min-width:190px;line-height:1.55;padding-right:26px;">
@@ -4017,6 +4099,8 @@ function bindInfoWindowActions(container, row, infoWindow) {
       state.selectedRow = row;
       if (button.dataset.markerAction === "favorite") {
         handleFavoriteToggle();
+      } else if (button.dataset.markerAction === "candidate") {
+        handleCandidateToggle();
       } else if (button.dataset.markerAction === "exclude") {
         handleExcludeToggle();
       }
