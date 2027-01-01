@@ -47,9 +47,6 @@
     errorMessage: "",
     documentsMeta: {},
     lastBackupAt: "",
-    legacyWriteFailedAt: "",
-    legacyWriteFailedDocId: "",
-    legacyWriteErrorMessage: "",
   },
 };
 
@@ -2207,11 +2204,8 @@ function renderSyncMeta() {
   const backupText = state.sharedSync.lastBackupAt
     ? `バックアップ: ${formatSharedTimestamp(state.sharedSync.lastBackupAt)}`
     : "バックアップ: まだありません";
-  const legacyWarningText = state.sharedSync.legacyWriteFailedAt
-    ? `旧データ保存警告: ${state.sharedSync.legacyWriteFailedDocId || "不明"} / ${formatSharedTimestamp(state.sharedSync.legacyWriteFailedAt)}`
-    : "";
 
-  syncMetaText.textContent = [sharedText, backupText, legacyWarningText].filter(Boolean).join(" / ");
+  syncMetaText.textContent = [sharedText, backupText].filter(Boolean).join(" / ");
 }
 
 function renderEditingAccess() {
@@ -2485,10 +2479,6 @@ function getSharedDocumentRef(docId) {
   return getRegionalSharedDocumentRef(docId);
 }
 
-function getLegacySharedDocumentRef(docId) {
-  return state.sharedSync.db.collection("sharedState").doc(docId);
-}
-
 function getRegionalSharedDocumentRef(docId) {
   return state.sharedSync.db.collection("regions").doc(CURRENT_REGION_ID).collection("sharedState").doc(docId);
 }
@@ -2503,29 +2493,6 @@ async function writeSharedDocumentRefs(docId, data) {
   };
 
   await getSharedDocumentRef(docId).set(payload);
-
-  try {
-    await getLegacySharedDocumentRef(docId).set(payload);
-    clearLegacyWriteFailure();
-  } catch (error) {
-    markLegacyWriteFailure(docId, error);
-    console.warn("legacy shared document save failed", docId, error);
-  }
-}
-
-function markLegacyWriteFailure(docId, error) {
-  state.sharedSync.legacyWriteFailedAt = new Date().toISOString();
-  state.sharedSync.legacyWriteFailedDocId = docId;
-  state.sharedSync.legacyWriteErrorMessage = error?.message || String(error || "");
-  renderSyncMeta();
-}
-
-function clearLegacyWriteFailure() {
-  if (!state.sharedSync.legacyWriteFailedAt) return;
-  state.sharedSync.legacyWriteFailedAt = "";
-  state.sharedSync.legacyWriteFailedDocId = "";
-  state.sharedSync.legacyWriteErrorMessage = "";
-  renderSyncMeta();
 }
 
 function readReviews() {
