@@ -16,7 +16,7 @@
     <script src="../config/station-normalizer.js?v=97fcbd288417"></script>
     <script src="../config/location-candidate.js?v=b200b1b08dda"></script>
     <script src="../config/location-verification.js?v=caa8fd78940d"></script>
-    <link rel="stylesheet" href="../styles.css?v=6e3931043e8c" />
+    <link rel="stylesheet" href="../styles.css?v=cdcc3de8a027" />
   </head>
   <body>
     <div class="app-shell">
@@ -149,11 +149,14 @@
             <div id="allReviewList" class="all-review-list">
               <div class="empty-state compact">まだレビューを入力していません。</div>
             </div>
-            <div class="analytics-subhead history-subhead">
-              <span class="mini-label">掲載終了したレビュー</span>
-            </div>
-            <div id="archivedReviewList" class="archived-review-list">
-              <div class="empty-state compact">掲載終了したレビューはまだありません。</div>
+            <div id="archivedReviewSection" hidden>
+              <div class="analytics-subhead history-subhead archived-review-subhead">
+                <span class="mini-label">掲載終了したレビュー</span>
+                <button id="archivedReviewCloseButton" class="archived-review-close" type="button" aria-label="閉じる" title="閉じる">×</button>
+              </div>
+              <div id="archivedReviewList" class="archived-review-list">
+                <div class="empty-state compact">掲載終了したレビューはまだありません。</div>
+              </div>
             </div>
           </section>
         </aside>
@@ -422,7 +425,7 @@
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-firestore-compat.js"></script>
-    <script src="../app.js?v=ec1b65cb6f5d"></script>
+    <script src="../app.js?v=f1c0922e9358"></script>
     <script
       async
       defer
