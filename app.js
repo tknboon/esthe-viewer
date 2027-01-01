@@ -47,6 +47,9 @@
     errorMessage: "",
     documentsMeta: {},
     lastBackupAt: "",
+    sharedWriteFailedAt: "",
+    sharedWriteFailedDocId: "",
+    sharedWriteErrorMessage: "",
   },
 };
 
@@ -2204,8 +2207,11 @@ function renderSyncMeta() {
   const backupText = state.sharedSync.lastBackupAt
     ? `バックアップ: ${formatSharedTimestamp(state.sharedSync.lastBackupAt)}`
     : "バックアップ: まだありません";
+  const sharedWriteWarningText = state.sharedSync.sharedWriteFailedAt
+    ? `共有保存エラー: ${state.sharedSync.sharedWriteFailedDocId || "不明"} / ${formatSharedTimestamp(state.sharedSync.sharedWriteFailedAt)}`
+    : "";
 
-  syncMetaText.textContent = [sharedText, backupText].filter(Boolean).join(" / ");
+  syncMetaText.textContent = [sharedText, backupText, sharedWriteWarningText].filter(Boolean).join(" / ");
 }
 
 function renderEditingAccess() {
@@ -2492,7 +2498,28 @@ async function writeSharedDocumentRefs(docId, data) {
     updatedByEmail: state.sharedSync.user?.email || "",
   };
 
-  await getSharedDocumentRef(docId).set(payload);
+  try {
+    await getSharedDocumentRef(docId).set(payload);
+    clearSharedWriteFailure();
+  } catch (error) {
+    markSharedWriteFailure(docId, error);
+    throw error;
+  }
+}
+
+function markSharedWriteFailure(docId, error) {
+  state.sharedSync.sharedWriteFailedAt = new Date().toISOString();
+  state.sharedSync.sharedWriteFailedDocId = docId;
+  state.sharedSync.sharedWriteErrorMessage = error?.message || String(error || "");
+  renderSyncMeta();
+}
+
+function clearSharedWriteFailure() {
+  if (!state.sharedSync.sharedWriteFailedAt) return;
+  state.sharedSync.sharedWriteFailedAt = "";
+  state.sharedSync.sharedWriteFailedDocId = "";
+  state.sharedSync.sharedWriteErrorMessage = "";
+  renderSyncMeta();
 }
 
 function readReviews() {
