@@ -193,6 +193,17 @@ const RECOVERED_REMOVED_HISTORY = CURRENT_REGION.recoveredRemovedHistory || {};
 
 const MANUAL_ROOM_LOCATION_OVERRIDES = CURRENT_REGION.roomLocationOverrides || {};
 
+const REVIEW_TAG_CATEGORIES = [
+  { key: "impressionTags", label: "印象", multi: true, options: ["明るい", "よくしゃべる", "積極的", "おとなしめ", "笑顔"] },
+  { key: "looksTags", label: "外見", multi: true, options: ["細身・スタイル良", "標準", "ぽっちゃり", "可愛い系", "きれい系", "年上系", "若い", "高身長"] },
+  { key: "foreplayTags", label: "密着・前戯", multi: true, options: ["密着シャワー", "ディープキス", "乳首舐め", "玉舐め", "パイズリ", "指入れ可", "胸お触り可", "下お触り可", "イチャイチャ"] },
+  { key: "fellatioTags", label: "フェラ", multi: true, options: ["生フェラ", "ゴムフェラ", "フェラなし", "焦らしフェラ", "フェラ上手"] },
+  { key: "intercourseTags", label: "挿入", multi: true, options: ["生挿入", "ゴム挿入", "挿入なし", "素股のみ"] },
+  { key: "finishPosition", label: "フィニッシュ体位", multi: false, options: ["騎乗位", "正常位", "バック", "素股", "パイズリ", "手コキ", "口内", "顔射"] },
+  { key: "massageQuality", label: "マッサージ評価", multi: false, options: ["丁寧", "普通", "痛い", "時短", "なし"] },
+  { key: "language", label: "言語", multi: false, options: ["日本語OK", "カタコト日本語", "英語のみ", "カタコト英語", "翻訳アプリ"] },
+];
+
 init();
 
 function init() {
@@ -3673,17 +3684,6 @@ function setDefaultReviewValues() {
   reviewOverallRatingInput.value = "5";
   resetReviewTagGroups();
 }
-
-const REVIEW_TAG_CATEGORIES = [
-  { key: "impressionTags", label: "印象", multi: true, options: ["明るい", "よくしゃべる", "積極的", "おとなしめ", "笑顔"] },
-  { key: "looksTags", label: "外見", multi: true, options: ["細身・スタイル良", "標準", "ぽっちゃり", "可愛い系", "きれい系", "年上系", "若い", "高身長"] },
-  { key: "foreplayTags", label: "密着・前戯", multi: true, options: ["密着シャワー", "ディープキス", "乳首舐め", "玉舐め", "パイズリ", "指入れ可", "胸お触り可", "下お触り可", "イチャイチャ"] },
-  { key: "fellatioTags", label: "フェラ", multi: true, options: ["生フェラ", "ゴムフェラ", "フェラなし", "焦らしフェラ", "フェラ上手"] },
-  { key: "intercourseTags", label: "挿入", multi: true, options: ["生挿入", "ゴム挿入", "挿入なし", "素股のみ"] },
-  { key: "finishPosition", label: "フィニッシュ体位", multi: false, options: ["騎乗位", "正常位", "バック", "素股", "パイズリ", "手コキ", "口内", "顔射"] },
-  { key: "massageQuality", label: "マッサージ評価", multi: false, options: ["丁寧", "普通", "痛い", "時短", "なし"] },
-  { key: "language", label: "言語", multi: false, options: ["日本語OK", "カタコト日本語", "英語のみ", "カタコト英語", "翻訳アプリ"] },
-];
 
 function initReviewTagGroups() {
   if (!reviewTagGroupsContainer) return;
