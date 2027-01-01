@@ -3229,7 +3229,11 @@ function renderAllReviews() {
     .flatMap(([reviewKey, reviews]) =>
       (Array.isArray(reviews) ? reviews : []).map((review) => ({ ...review, reviewKey }))
     )
-    .sort((left, right) => (right.createdAt || "").localeCompare(left.createdAt || ""));
+    .sort((left, right) => {
+      const leftKey = left.visitDate || left.createdAt || "";
+      const rightKey = right.visitDate || right.createdAt || "";
+      return rightKey.localeCompare(leftKey);
+    });
 
   if (!flat.length) {
     allReviewList.innerHTML = `<div class="empty-state compact">まだレビューを入力していません。</div>`;
@@ -3253,7 +3257,7 @@ function renderAllReviews() {
           <div class="all-review-top">
             <strong class="all-review-store">${escapeHtml(storeName)}</strong>
             ${archivedMark}
-            <span class="all-review-date">${escapeHtml(formatReviewDate(review.createdAt))}${review.updatedAt ? " (編集)" : ""}</span>
+            <span class="all-review-date">${review.visitDate ? escapeHtml(formatVisitDate(review.visitDate)) : "訪問日未設定"}</span>
           </div>
           <div class="all-review-mid">
             <span class="all-review-stars">${renderStars(review.overallRating || 0)}</span>
