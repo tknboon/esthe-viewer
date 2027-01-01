@@ -1930,6 +1930,11 @@ th {
 
   .filters-panel {
     position: static;
+    order: 2;
+  }
+
+  .content-panel {
+    order: 1;
   }
 
   .map-grid {
