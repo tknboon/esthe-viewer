@@ -107,6 +107,7 @@ const selectedMapLink = document.querySelector("#selectedMapLink");
 const selectedListingLink = document.querySelector("#selectedListingLink");
 const favoriteToggleButton = document.querySelector("#favoriteToggleButton");
 const candidateToggleButton = document.querySelector("#candidateToggleButton");
+const centerLocationButton = document.querySelector("#centerLocationButton");
 const excludeToggleButton = document.querySelector("#excludeToggleButton");
 const storeProfileToolbar = document.querySelector("#storeProfileToolbar");
 const storeProfilePanel = document.querySelector("#storeProfilePanel");
@@ -1260,6 +1261,7 @@ function bindEvents() {
   storeLocationClearButton?.addEventListener("click", handleStoreLocationClear);
   favoriteToggleButton?.addEventListener("click", handleFavoriteToggle);
   candidateToggleButton?.addEventListener("click", handleCandidateToggle);
+  centerLocationButton?.addEventListener("click", handleCenterOnCurrentLocation);
   excludeToggleButton?.addEventListener("click", handleExcludeToggle);
   reviewToggleButton?.addEventListener("click", handleReviewToggle);
   reviewForm.addEventListener("submit", handleReviewSubmit);
@@ -1957,6 +1959,81 @@ function renderCandidateToggle(row) {
   candidateToggleButton.setAttribute("aria-pressed", active ? "true" : "false");
   candidateToggleButton.setAttribute("title", active ? "保留を解除" : "保留にする");
   candidateToggleButton.setAttribute("aria-label", active ? "保留を解除" : "保留にする");
+}
+
+function handleCenterOnCurrentLocation() {
+  if (!state.mapReady || !state.map || typeof google === "undefined") {
+    alert("地図の準備ができていません。少し待ってから再度お試しください。");
+    return;
+  }
+  if (!navigator.geolocation) {
+    alert("このブラウザは現在地取得に対応していません。");
+    return;
+  }
+  if (!centerLocationButton) return;
+
+  centerLocationButton.disabled = true;
+  centerLocationButton.classList.add("is-loading");
+  const labelEl = centerLocationButton.querySelector(".map-overlay-label");
+  const originalLabel = labelEl?.textContent || "現在地";
+  if (labelEl) labelEl.textContent = "取得中…";
+
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      const latLng = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      state.map.panTo(latLng);
+      state.map.setZoom(Math.max(state.map.getZoom() || 0, 15));
+
+      if (state.currentLocationMarker) state.currentLocationMarker.setMap(null);
+      if (state.currentLocationAccuracyCircle) state.currentLocationAccuracyCircle.setMap(null);
+
+      state.currentLocationMarker = new google.maps.Marker({
+        position: latLng,
+        map: state.map,
+        icon: {
+          path: google.maps.SymbolPath.CIRCLE,
+          scale: 9,
+          fillColor: "#4285f4",
+          fillOpacity: 0.95,
+          strokeColor: "#ffffff",
+          strokeWeight: 3,
+        },
+        title: "現在地",
+        zIndex: 9999,
+        clickable: false,
+      });
+
+      if (pos.coords.accuracy && pos.coords.accuracy <= 500) {
+        state.currentLocationAccuracyCircle = new google.maps.Circle({
+          strokeColor: "#4285f4",
+          strokeOpacity: 0.35,
+          strokeWeight: 1,
+          fillColor: "#4285f4",
+          fillOpacity: 0.12,
+          map: state.map,
+          center: latLng,
+          radius: pos.coords.accuracy,
+          clickable: false,
+        });
+      }
+
+      centerLocationButton.disabled = false;
+      centerLocationButton.classList.remove("is-loading");
+      if (labelEl) labelEl.textContent = originalLabel;
+    },
+    (err) => {
+      centerLocationButton.disabled = false;
+      centerLocationButton.classList.remove("is-loading");
+      if (labelEl) labelEl.textContent = originalLabel;
+      const messages = {
+        1: "現在地の利用が許可されませんでした。ブラウザ/OS の位置情報設定を確認してください。",
+        2: "現在地を取得できませんでした。電波やネットワークを確認してください。",
+        3: "現在地の取得がタイムアウトしました。もう一度お試しください。",
+      };
+      alert(messages[err.code] || "現在地を取得できませんでした。");
+    },
+    { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+  );
 }
 
 function handleCandidateToggle() {

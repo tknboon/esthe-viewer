@@ -1158,6 +1158,7 @@ input[type="radio"],
 }
 
 .embed-wrap {
+  position: relative;
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
@@ -1291,6 +1292,46 @@ input[type="radio"],
 .store-card.is-state-excluded {
   border-color: rgba(170, 170, 178, 0.28);
   opacity: 0.72;
+}
+
+.map-overlay-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 7, 13, 0.82);
+  backdrop-filter: blur(6px);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.map-overlay-button:hover {
+  background: rgba(36, 16, 24, 0.92);
+  border-color: rgba(255, 184, 212, 0.4);
+}
+
+.map-overlay-button.is-loading {
+  cursor: progress;
+  opacity: 0.8;
+}
+
+.map-overlay-button:disabled {
+  cursor: not-allowed;
+}
+
+.map-overlay-icon {
+  font-size: 14px;
+  line-height: 1;
+  color: #4285f4;
 }
 
 .street-view-panel {
