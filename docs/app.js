@@ -1955,8 +1955,8 @@ function renderCandidateToggle(row) {
   candidateToggleButton.textContent = active ? "♥" : "♡";
   candidateToggleButton.classList.toggle("is-candidate", active);
   candidateToggleButton.setAttribute("aria-pressed", active ? "true" : "false");
-  candidateToggleButton.setAttribute("title", active ? "候補解除" : "候補に追加");
-  candidateToggleButton.setAttribute("aria-label", active ? "候補解除" : "候補に追加");
+  candidateToggleButton.setAttribute("title", active ? "保留を解除" : "保留にする");
+  candidateToggleButton.setAttribute("aria-label", active ? "保留を解除" : "保留にする");
 }
 
 function handleCandidateToggle() {
@@ -4068,7 +4068,7 @@ function renderMarkerInfoContent(row) {
   const sharedCursor = canEdit ? "pointer" : "default";
   const sharedOpacity = canEdit ? "1" : "0.5";
   const favoriteButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="favorite" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isFavoriteRow(row) ? "true" : "false"}" title="${canEdit ? (isFavoriteRow(row) ? "確認済み解除" : "確認済み") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isFavoriteRow(row) ? "rgba(78, 203, 255, 0.55)" : "rgba(194,24,91,0.18)"};background:${isFavoriteRow(row) ? "rgba(78, 203, 255, 0.14)" : "#fff7fb"};color:${isFavoriteRow(row) ? "#26aee8" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isFavoriteRow(row) ? "♥" : "♡"}</button>`;
-  const candidateButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="candidate" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isCandidateRow(row) ? "true" : "false"}" title="${canEdit ? (isCandidateRow(row) ? "候補解除" : "候補に追加") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isCandidateRow(row) ? "rgba(61, 220, 132, 0.55)" : "rgba(194,24,91,0.18)"};background:${isCandidateRow(row) ? "rgba(61, 220, 132, 0.14)" : "#fff7fb"};color:${isCandidateRow(row) ? "#1fa55c" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isCandidateRow(row) ? "♥" : "♡"}</button>`;
+  const candidateButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="candidate" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isCandidateRow(row) ? "true" : "false"}" title="${canEdit ? (isCandidateRow(row) ? "保留を解除" : "保留にする") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isCandidateRow(row) ? "rgba(61, 220, 132, 0.55)" : "rgba(194,24,91,0.18)"};background:${isCandidateRow(row) ? "rgba(61, 220, 132, 0.14)" : "#fff7fb"};color:${isCandidateRow(row) ? "#1fa55c" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isCandidateRow(row) ? "♥" : "♡"}</button>`;
   const excludeButtonHtml = `<button type="button" ${sharedButtonState} data-marker-action="exclude" data-review-key="${escapeHtml(row.reviewKey || "")}" aria-pressed="${isExcludedRow(row) ? "true" : "false"}" title="${canEdit ? (isExcludedRow(row) ? "除外解除" : "除外") : "閲覧専用"}" style="display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 10px;border-radius:999px;border:1px solid ${isExcludedRow(row) ? "rgba(170,170,178,0.5)" : "rgba(194,24,91,0.18)"};background:${isExcludedRow(row) ? "rgba(255,255,255,0.06)" : "#fff7fb"};color:${isExcludedRow(row) ? "#1d1d1f" : "#c2185b"};text-decoration:none;font-weight:700;cursor:${sharedCursor};opacity:${sharedOpacity};">${isExcludedRow(row) ? "♥" : "♡"}</button>`;
   const actionsHtml = [favoriteButtonHtml, candidateButtonHtml, excludeButtonHtml].filter(Boolean).join("");
 
