@@ -206,6 +206,24 @@ const REVIEW_TAG_CATEGORIES = [
   { key: "language", label: "言語", multi: false, options: ["日本語OK", "カタコト日本語", "英語のみ", "カタコト英語", "翻訳アプリ"] },
 ];
 
+const revealObserver = (typeof IntersectionObserver === "function")
+  ? new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      }
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 })
+  : null;
+
+function observeReveals(root) {
+  if (!revealObserver || !root) return;
+  root.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => {
+    revealObserver.observe(el);
+  });
+}
+
 init();
 
 function init() {
@@ -1727,24 +1745,6 @@ function getRowStateClass(row) {
   if (isFavoriteRow(row)) return " is-state-favorite";
   if (isCandidateRow(row)) return " is-state-candidate";
   return "";
-}
-
-const revealObserver = (typeof IntersectionObserver === "function")
-  ? new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          revealObserver.unobserve(entry.target);
-        }
-      }
-    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 })
-  : null;
-
-function observeReveals(root) {
-  if (!revealObserver || !root) return;
-  root.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => {
-    revealObserver.observe(el);
-  });
 }
 
 function renderMapList() {
