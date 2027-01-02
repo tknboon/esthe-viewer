@@ -4282,6 +4282,45 @@ function sanitizePopupNote(note) {
   return text;
 }
 
+function normalizePhoneDigits(phone) {
+  if (!phone) return "";
+  const digits = String(phone).replace(/[^0-9]/g, "");
+  return digits.length >= 9 ? digits : "";
+}
+
+function findStoresSharingPhone(row) {
+  const key = normalizePhoneDigits(row?.phone);
+  if (!key) return [];
+  const rows = Array.isArray(state.rows) ? state.rows : [];
+  const seen = new Set();
+  const matches = [];
+  for (const other of rows) {
+    if (other === row) continue;
+    if (normalizePhoneDigits(other.phone) !== key) continue;
+    const dedupe = `${other.name}__${other.station || ""}`;
+    if (seen.has(dedupe)) continue;
+    seen.add(dedupe);
+    matches.push(other);
+  }
+  return matches;
+}
+
+function renderSharedPhoneHtml(row) {
+  const matches = findStoresSharingPhone(row);
+  if (!matches.length) return "";
+  const items = matches.map((other) => {
+    const name = escapeHtml(other.name || "(名前不明)");
+    const area = escapeHtml(other.station || other.location || "エリア不明");
+    return `<li style="margin:2px 0;">${name} <span style="color:#8d5268;">（${area}）</span></li>`;
+  }).join("");
+  return `
+    <div style="margin-top:6px;padding:6px 8px;border-radius:6px;background:rgba(194,24,91,0.06);">
+      <div style="font-weight:700;color:#c2185b;font-size:12px;">同一電話番号の店舗（${matches.length}件）</div>
+      <ul style="margin:4px 0 0;padding-left:18px;font-size:12px;">${items}</ul>
+    </div>
+  `;
+}
+
 function renderMarkerInfoContent(row) {
   const profile = getStoreProfile(row);
   const canEdit = canCurrentUserEdit();
@@ -4294,6 +4333,7 @@ function renderMarkerInfoContent(row) {
       : (row.notes || "")
   );
   const notesHtml = popupNote ? `<div style="margin-top:4px;">備考: ${escapeHtml(popupNote)}</div>` : "";
+  const sharedPhoneHtml = renderSharedPhoneHtml(row);
   const addedDayKey = findAddedDayKey(row);
   const addedDateHtml = addedDayKey ? `<div style="margin-top:2px;color:#8d5268;">追加日: ${escapeHtml(formatHistoryDate(addedDayKey))}</div>` : "";
   const phoneSearchUrl = row.phone ? `https://www.google.com/search?q=${encodeURIComponent(row.phone)}` : "";
@@ -4323,6 +4363,7 @@ function renderMarkerInfoContent(row) {
       ${addedDateHtml}
       <div style="margin-top:2px;">電話: ${phoneHtml}${phoneSearchHtml}</div>
       ${notesHtml}
+      ${sharedPhoneHtml}
       ${actionsHtml ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">${actionsHtml}</div>` : ""}
     </div>
   `;
