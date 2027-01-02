@@ -10,6 +10,7 @@
   favoritesByStore: {},
   excludedByStore: {},
   candidatesByStore: {},
+  storeSnapshots: {},
   map: null,
   infoWindow: null,
   markers: new Map(),
@@ -173,6 +174,7 @@ const LOCAL_STORAGE_SUFFIXES = {
   geocodeCache: "geocode-cache",
   safetyBackup: "safety-backup",
   backupMeta: "backup-meta",
+  storeSnapshots: "store-snapshots",
 };
 const LEGACY_LOCAL_STORAGE_KEYS = {
   reviews: `${LEGACY_LOCAL_STORAGE_PREFIX}-reviews`,
@@ -221,6 +223,8 @@ function init() {
     state.favoritesByStore = readFavorites();
     state.excludedByStore = readExcluded();
     state.candidatesByStore = readCandidates();
+    state.storeSnapshots = readStoreSnapshots();
+    updateStoreSnapshots();
     state.sharedSync.lastBackupAt = readBackupMeta().savedAt || "";
     renderSidebarTabs();
     renderLastUpdated();
@@ -4288,19 +4292,87 @@ function normalizePhoneDigits(phone) {
   return digits.length >= 9 ? digits : "";
 }
 
+function getStoreSnapshotKey(row) {
+  return row?.listingUrl || row?.reviewKey || `${row?.name || ""}|${row?.station || ""}`;
+}
+
+function readStoreSnapshots() {
+  return readRegionalLocalObject("storeSnapshots") || {};
+}
+
+function writeStoreSnapshots() {
+  writeRegionalLocalObject("storeSnapshots", state.storeSnapshots || {});
+}
+
+function updateStoreSnapshots() {
+  if (!state.storeSnapshots || typeof state.storeSnapshots !== "object") {
+    state.storeSnapshots = {};
+  }
+  const today = todayDayKey();
+  const rows = Array.isArray(state.rows) ? state.rows : [];
+  let changed = false;
+  for (const row of rows) {
+    const key = getStoreSnapshotKey(row);
+    if (!key) continue;
+    const prev = state.storeSnapshots[key];
+    const snap = {
+      name: row.name || "",
+      station: row.station || "",
+      phone: row.phone || "",
+      location: row.location || "",
+      hours: row.hours || "",
+      officialUrl: row.officialUrl || "",
+      listingUrl: row.listingUrl || "",
+      firstSeenDayKey: prev?.firstSeenDayKey || today,
+      lastSeenDayKey: today,
+    };
+    if (!prev || !shallowSnapshotEquals(prev, snap)) {
+      state.storeSnapshots[key] = snap;
+      changed = true;
+    } else {
+      // lastSeenDayKey だけ更新
+      prev.lastSeenDayKey = today;
+      changed = true;
+    }
+  }
+  if (changed) writeStoreSnapshots();
+}
+
+function shallowSnapshotEquals(a, b) {
+  const keys = ["name", "station", "phone", "location", "hours", "officialUrl", "listingUrl"];
+  return keys.every((k) => (a?.[k] || "") === (b?.[k] || ""));
+}
+
+function todayDayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
 function findStoresSharingPhone(row) {
   const key = normalizePhoneDigits(row?.phone);
   if (!key) return [];
   const rows = Array.isArray(state.rows) ? state.rows : [];
   const seen = new Set();
   const matches = [];
+  const currentKeys = new Set(rows.map(getStoreSnapshotKey));
+  const selfKey = getStoreSnapshotKey(row);
   for (const other of rows) {
     if (other === row) continue;
     if (normalizePhoneDigits(other.phone) !== key) continue;
     const dedupe = `${other.name}__${other.station || ""}`;
     if (seen.has(dedupe)) continue;
     seen.add(dedupe);
-    matches.push(other);
+    matches.push({ row: other, closed: false });
+  }
+  const snapshots = state.storeSnapshots || {};
+  for (const [snapKey, snap] of Object.entries(snapshots)) {
+    if (snapKey === selfKey) continue;
+    if (currentKeys.has(snapKey)) continue;
+    if (normalizePhoneDigits(snap.phone) !== key) continue;
+    const dedupe = `${snap.name}__${snap.station || ""}`;
+    if (seen.has(dedupe)) continue;
+    seen.add(dedupe);
+    matches.push({ row: snap, closed: true, lastSeenDayKey: snap.lastSeenDayKey });
   }
   return matches;
 }
@@ -4308,10 +4380,14 @@ function findStoresSharingPhone(row) {
 function renderSharedPhoneHtml(row) {
   const matches = findStoresSharingPhone(row);
   if (!matches.length) return "";
-  const items = matches.map((other) => {
+  const items = matches.map((entry) => {
+    const other = entry.row;
     const name = escapeHtml(other.name || "(名前不明)");
     const area = escapeHtml(other.station || other.location || "エリア不明");
-    return `<li style="margin:2px 0;">${name} <span style="color:#8d5268;">（${area}）</span></li>`;
+    const badge = entry.closed
+      ? `<span style="color:#8a8a92;margin-right:4px;font-size:11px;">(閉店${entry.lastSeenDayKey ? ` 〜${escapeHtml(entry.lastSeenDayKey)}` : ""})</span>`
+      : "";
+    return `<li style="margin:2px 0;">${badge}${name} <span style="color:#8d5268;">（${area}）</span></li>`;
   }).join("");
   return `
     <div style="margin-top:6px;padding:6px 8px;border-radius:6px;background:rgba(194,24,91,0.06);">
