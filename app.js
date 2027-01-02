@@ -155,6 +155,7 @@ const CURRENT_REGION = REGIONS[CURRENT_REGION_ID] || REGIONS.aichi || {};
 const REGION_LABELS = CURRENT_REGION.areaLabels || {};
 const REGION_DISPLAY_ORDER = CURRENT_REGION.areaOrder || Object.keys(REGION_LABELS);
 const REGION_MUNICIPALITIES = CURRENT_REGION.municipalityMap || {};
+const STATION_MUNICIPALITY_MAP = CURRENT_REGION.stationMunicipalityMap || {};
 const REGION_ROOT_LABEL = CURRENT_REGION.rootLabel || "地域";
 const REGION_MAP_CENTER = CURRENT_REGION.mapCenter || { lat: 35, lng: 135 };
 const REGION_MAP_ZOOM = CURRENT_REGION.mapZoom || 12;
@@ -1665,6 +1666,17 @@ function getMunicipalityFromRow(row, regionKey) {
     const root = candidate.replace(/[市町区]$/, "");
     if (root && root.length >= 2 && haystack.includes(root)) {
       return candidate;
+    }
+  }
+
+  // 駅名の手動マッピングを参照
+  const stationCandidates = [row.station, row.stationGroup]
+    .filter(Boolean)
+    .flatMap((s) => String(s).split(/[・／/,、]/).map((x) => x.trim()));
+  for (const stationName of stationCandidates) {
+    const mapped = STATION_MUNICIPALITY_MAP[stationName];
+    if (mapped && candidates.includes(mapped)) {
+      return mapped;
     }
   }
 

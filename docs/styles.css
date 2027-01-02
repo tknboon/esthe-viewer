@@ -2465,3 +2465,22 @@ body::before {
 .update-history-summary {
   color: #3d1426;
 }
+
+/* 統計パネルの数値：旧クリーム色を濃い色に */
+.store-stat-value,
+.location-quality-item strong,
+.location-verification-item strong {
+  color: #3d1426;
+  font-weight: 800;
+}
+
+.location-quality-item span,
+.location-verification-item span {
+  color: #5a1a38;
+}
+
+.store-stat-card,
+.location-quality-item,
+.location-verification-item {
+  background: rgba(255, 255, 255, 0.55);
+}
