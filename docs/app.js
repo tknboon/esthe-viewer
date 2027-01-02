@@ -1649,10 +1649,21 @@ function getMunicipalityFromRow(row, regionKey) {
   }
 
   const candidates = REGION_MUNICIPALITIES[regionKey] || [];
-  const haystack = [row.location, row.notes].filter(Boolean).join(" ");
+  const haystack = [row.location, row.notes, row.station, row.stationGroup, row.address]
+    .filter(Boolean)
+    .join(" ");
 
+  // まず末尾の「市／町／区」付きの完全一致を優先
   for (const candidate of candidates) {
     if (haystack.includes(candidate)) {
+      return candidate;
+    }
+  }
+
+  // 次に市区町村名の「根」部分でマッチ（例: 「刈谷市」→「刈谷」が「東刈谷駅」「三河高浜駅」などにヒット）
+  for (const candidate of candidates) {
+    const root = candidate.replace(/[市町区]$/, "");
+    if (root && root.length >= 2 && haystack.includes(root)) {
       return candidate;
     }
   }

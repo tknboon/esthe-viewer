@@ -2419,3 +2419,49 @@ body::before {
 ::-webkit-scrollbar-track {
   background: rgba(255, 255, 255, 0.4);
 }
+
+/* コントラスト強化 ――― パステル背景に溶けていた文字の視認性を上げる */
+:root {
+  --muted: #5a253f;
+}
+
+.municipality-item,
+.municipality-name,
+.municipality-count {
+  color: #3d1426;
+}
+
+.municipality-count {
+  color: #7a1f4b;
+}
+
+.empty-state,
+.empty-state.compact {
+  color: #3d1426;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.mini-label,
+.field-label,
+.input-label {
+  color: #5a1a38;
+}
+
+.analytics-subhead,
+.history-subhead {
+  color: #3d1426;
+}
+
+.sync-meta-text,
+.last-updated-text {
+  color: #4a1c30;
+}
+
+.station-group-count,
+.daily-update-history,
+.update-history-summary {
+  color: #3d1426;
+}
